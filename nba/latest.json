@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-11-28T0609Z",
-"feed_timestamp": "2026-11-28T06:09:29Z",
+"collected_utc": "2026-11-28T1702Z",
+"feed_timestamp": "2026-11-28T17:02:47Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -41,7 +41,7 @@
 },
 {
 "athlete_id": "3150844",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Left Knee Soreness"
 },
@@ -68,6 +68,12 @@
 "status": "Out",
 "return_date": "2026-12-12",
 "injury": "Left Hamstring Strain"
+},
+{
+"athlete_id": "5176517",
+"status": "Day-To-Day",
+"return_date": "2026-11-28",
+"injury": "Left Lower Leg"
 },
 {
 "athlete_id": "4576060",
@@ -149,7 +155,7 @@
 },
 {
 "athlete_id": "4432166",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Knee"
 },
@@ -179,7 +185,7 @@
 },
 {
 "athlete_id": "4997536",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Knee"
 },
@@ -245,7 +251,7 @@
 },
 {
 "athlete_id": "5108024",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Toe"
 },
@@ -263,7 +269,7 @@
 },
 {
 "athlete_id": "4432810",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Hip Soreness"
 },
@@ -287,7 +293,7 @@
 },
 {
 "athlete_id": "5214640",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Left Ankle"
 },
@@ -311,7 +317,7 @@
 },
 {
 "athlete_id": "4432816",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Left Ankle"
 },
@@ -449,7 +455,7 @@
 },
 {
 "athlete_id": "3912848",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Hamstring"
 },
@@ -485,7 +491,7 @@
 },
 {
 "athlete_id": "6606",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Calf Soreness"
 },
@@ -539,7 +545,7 @@
 },
 {
 "athlete_id": "4684272",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Quadriceps Bruise"
 },
@@ -548,12 +554,6 @@
 "status": "Out",
 "return_date": "2026-12-03",
 "injury": "Left Knee Inflammation"
-},
-{
-"athlete_id": "4432586",
-"status": "Out",
-"return_date": "2026-11-27",
-"injury": "Right Foot Fracture"
 },
 {
 "athlete_id": "4395625",
@@ -575,7 +575,7 @@
 },
 {
 "athlete_id": "4277919",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Illness"
 },
@@ -663,10 +663,10 @@
 "athlete_id": "3150844",
 "name": "Moritz Wagner",
 "team_name": "Brooklyn Nets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Left Knee Soreness",
-"updated": "2026-11-26T21:33Z"
+"updated": "2026-11-28T13:58Z"
 },
 {
 "athlete_id": "5279130",
@@ -703,6 +703,15 @@
 "return_date": "2026-12-12",
 "injury": "Left Hamstring Strain",
 "updated": "2026-11-08T22:31Z"
+},
+{
+"athlete_id": "5176517",
+"name": "Michael Ajayi",
+"team_name": "Charlotte Hornets",
+"status": "Day-To-Day",
+"return_date": "2026-11-28",
+"injury": "Left Lower Leg",
+"updated": "2026-11-28T15:46Z"
 },
 {
 "athlete_id": "4576060",
@@ -825,10 +834,10 @@
 "athlete_id": "4432166",
 "name": "Cade Cunningham",
 "team_name": "Detroit Pistons",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Knee",
-"updated": "2026-11-26T22:25Z"
+"updated": "2026-11-28T16:14Z"
 },
 {
 "athlete_id": "3157465",
@@ -870,10 +879,10 @@
 "athlete_id": "4997536",
 "name": "Gui Santos",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Knee",
-"updated": "2026-11-28T04:19Z"
+"updated": "2026-11-28T16:15Z"
 },
 {
 "athlete_id": "6430",
@@ -945,7 +954,7 @@
 "status": "Out",
 "return_date": "2026-12-13",
 "injury": "Left Hamstring Strain",
-"updated": "2026-11-27T16:20Z"
+"updated": "2026-11-28T15:24Z"
 },
 {
 "athlete_id": "6580",
@@ -969,10 +978,10 @@
 "athlete_id": "5108024",
 "name": "Yanic Konan Niederhauser",
 "team_name": "LA Clippers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Toe",
-"updated": "2026-11-28T04:17Z"
+"updated": "2026-11-28T13:57Z"
 },
 {
 "athlete_id": "5041935",
@@ -996,10 +1005,10 @@
 "athlete_id": "4432810",
 "name": "Isaiah Stewart",
 "team_name": "Memphis Grizzlies",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Hip Soreness",
-"updated": "2026-11-28T00:26Z"
+"updated": "2026-11-28T16:11Z"
 },
 {
 "athlete_id": "2991070",
@@ -1032,10 +1041,10 @@
 "athlete_id": "5214640",
 "name": "Kasparas Jakucionis",
 "team_name": "Milwaukee Bucks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Left Ankle",
-"updated": "2026-11-27T17:58Z"
+"updated": "2026-11-28T13:58Z"
 },
 {
 "athlete_id": "4594268",
@@ -1068,10 +1077,10 @@
 "athlete_id": "4432816",
 "name": "LaMelo Ball",
 "team_name": "Minnesota Timberwolves",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Left Ankle",
-"updated": "2026-11-27T18:52Z"
+"updated": "2026-11-28T16:15Z"
 },
 {
 "athlete_id": "4683634",
@@ -1275,10 +1284,10 @@
 "athlete_id": "3912848",
 "name": "Dean Wade",
 "team_name": "Philadelphia 76ers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-28",
 "injury": "Hamstring",
-"updated": "2026-11-27T23:33Z"
+"updated": "2026-11-28T13:58Z"
 },
 {
 "athlete_id": "3917376",
@@ -1329,10 +1338,10 @@
 "athlete_id": "6606",
 "name": "Damian Lillard",
 "team_name": "Portland Trail Blazers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Calf Soreness",
-"updated": "2026-11-27T18:38Z"
+"updated": "2026-11-28T16:13Z"
 },
 {
 "athlete_id": "4279888",
@@ -1410,10 +1419,10 @@
 "athlete_id": "4684272",
 "name": "Ja'Kobe Walter",
 "team_name": "Toronto Raptors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Quadriceps Bruise",
-"updated": "2026-11-28T02:34Z"
+"updated": "2026-11-28T13:57Z"
 },
 {
 "athlete_id": "6450",
@@ -1423,15 +1432,6 @@
 "return_date": "2026-12-03",
 "injury": "Left Knee Inflammation",
 "updated": "2026-11-24T21:15Z"
-},
-{
-"athlete_id": "4432586",
-"name": "Nate Bittle",
-"team_name": "Toronto Raptors",
-"status": "Out",
-"return_date": "2026-11-27",
-"injury": "Right Foot Fracture",
-"updated": "2026-11-22T21:13Z"
 },
 {
 "athlete_id": "4395625",
@@ -1464,10 +1464,10 @@
 "athlete_id": "4277919",
 "name": "Mo Bamba",
 "team_name": "Utah Jazz",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Illness",
-"updated": "2026-11-28T01:37Z"
+"updated": "2026-11-28T16:11Z"
 },
 {
 "athlete_id": "4606840",
