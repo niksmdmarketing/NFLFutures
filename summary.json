@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-11-28T19:02:44+00:00",
- "last_attempt_at": "2026-11-28T19:02:44+00:00",
+ "generated_at": "2026-11-28T22:02:19+00:00",
+ "last_attempt_at": "2026-11-28T22:02:19+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-11-28T19:02:44+00:00",
- "report_first_seen_at": "2026-11-28T19:02:44+00:00",
+ "last_success_at": "2026-11-28T22:02:19+00:00",
+ "report_first_seen_at": "2026-11-28T22:02:19+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -88,9 +88,9 @@
   "2026-11-30"
  ],
  "status_counts": {
-  "No game status": 196,
+  "No game status": 197,
   "Out": 84,
-  "Questionable": 70,
+  "Questionable": 69,
   "Doubtful": 3
  },
  "rows": [
@@ -919,9 +919,9 @@
    "player_id": "raheim-sanders",
    "player": "Raheim Sanders",
    "position": "RB",
-   "injury": "Hip",
+   "injury": null,
    "practice_status": "Limited Participation in Practice",
-   "game_status": "Questionable",
+   "game_status": null,
    "player_url": "https://www.nfl.com/players/raheim-sanders/"
   },
   {
@@ -3627,6 +3627,34 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-11-28T22:02:19+00:00",
+   "season": 2026,
+   "week": 12,
+   "team": "CLE",
+   "player_id": "raheim-sanders",
+   "kind": "updated",
+   "before": {
+    "team": "CLE",
+    "player_id": "raheim-sanders",
+    "player": "Raheim Sanders",
+    "position": "RB",
+    "injury": "Hip",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/raheim-sanders/"
+   },
+   "after": {
+    "team": "CLE",
+    "player_id": "raheim-sanders",
+    "player": "Raheim Sanders",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/raheim-sanders/"
+   }
+  },
+  {
    "observed_at": "2026-11-28T19:02:44+00:00",
    "season": 2026,
    "week": 12,
@@ -4690,38 +4718,10 @@
     "game_status": "Out",
     "player_url": "https://www.nfl.com/players/brock-purdy/"
    }
-  },
-  {
-   "observed_at": "2026-11-28T06:02:55+00:00",
-   "season": 2026,
-   "week": 12,
-   "team": "SF",
-   "player_id": "austen-pleasants",
-   "kind": "updated",
-   "before": {
-    "team": "SF",
-    "player_id": "austen-pleasants",
-    "player": "Austen Pleasants",
-    "position": "T",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/austen-pleasants/"
-   },
-   "after": {
-    "team": "SF",
-    "player_id": "austen-pleasants",
-    "player": "Austen Pleasants",
-    "position": "T",
-    "injury": "Knee",
-    "practice_status": "Full Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/austen-pleasants/"
-   }
   }
  ],
- "distinct_reports": 61,
- "checks": 527,
+ "distinct_reports": 62,
+ "checks": 528,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
