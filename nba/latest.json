@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-11-29T0606Z",
-"feed_timestamp": "2026-11-29T06:06:50Z",
+"collected_utc": "2026-11-29T1701Z",
+"feed_timestamp": "2026-11-29T17:01:37Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -41,7 +41,7 @@
 },
 {
 "athlete_id": "3150844",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Left Knee Soreness"
 },
@@ -96,7 +96,7 @@
 {
 "athlete_id": "4432158",
 "status": "Out",
-"return_date": "2026-11-29",
+"return_date": "2026-12-01",
 "injury": "Left Toe Sprain"
 },
 {
@@ -119,7 +119,7 @@
 },
 {
 "athlete_id": "6442",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Left Knee Not Specified"
 },
@@ -287,8 +287,8 @@
 },
 {
 "athlete_id": "4600663",
-"status": "Day-To-Day",
-"return_date": "2026-11-29",
+"status": "Out",
+"return_date": "2026-12-01",
 "injury": "Left Ankle Soreness"
 },
 {
@@ -346,6 +346,12 @@
 "injury": "Left Ankle"
 },
 {
+"athlete_id": "5157587",
+"status": "Day-To-Day",
+"return_date": "2026-12-04",
+"injury": "Left Ankle Sprain"
+},
+{
 "athlete_id": "3032976",
 "status": "Day-To-Day",
 "return_date": "2026-11-29",
@@ -360,7 +366,7 @@
 {
 "athlete_id": "3907497",
 "status": "Out",
-"return_date": "2026-11-29",
+"return_date": "2026-12-07",
 "injury": "Ankle"
 },
 {
@@ -397,7 +403,7 @@
 "athlete_id": "3934719",
 "status": "Out",
 "return_date": "2026-11-29",
-"injury": "Left Calf Soreness"
+"injury": "Left Calf Strain"
 },
 {
 "athlete_id": "5174983",
@@ -735,10 +741,10 @@
 "athlete_id": "3150844",
 "name": "Moritz Wagner",
 "team_name": "Brooklyn Nets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Left Knee Soreness",
-"updated": "2026-11-28T18:05Z"
+"updated": "2026-11-29T16:07Z"
 },
 {
 "athlete_id": "5279130",
@@ -817,7 +823,7 @@
 "name": "Evan Mobley",
 "team_name": "Cleveland Cavaliers",
 "status": "Out",
-"return_date": "2026-11-29",
+"return_date": "2026-12-01",
 "injury": "Left Toe Sprain",
 "updated": "2026-11-16T22:06Z"
 },
@@ -852,10 +858,10 @@
 "athlete_id": "6442",
 "name": "Kyrie Irving",
 "team_name": "Dallas Mavericks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Left Knee Not Specified",
-"updated": "2026-11-28T00:30Z"
+"updated": "2026-11-29T16:06Z"
 },
 {
 "athlete_id": "5279129",
@@ -918,7 +924,7 @@
 "status": "Out",
 "return_date": "2026-11-30",
 "injury": "Right Hamstring Strain",
-"updated": "2026-11-26T15:31Z"
+"updated": "2026-11-29T15:33Z"
 },
 {
 "athlete_id": "2990962",
@@ -1104,10 +1110,10 @@
 "athlete_id": "4600663",
 "name": "Zach Edey",
 "team_name": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"return_date": "2026-11-29",
+"status": "Out",
+"return_date": "2026-12-01",
 "injury": "Left Ankle Soreness",
-"updated": "2026-11-28T23:12Z"
+"updated": "2026-11-29T16:04Z"
 },
 {
 "athlete_id": "4432848",
@@ -1191,6 +1197,15 @@
 "updated": "2026-11-29T01:13Z"
 },
 {
+"athlete_id": "5157587",
+"name": "Rocco Zikarsky",
+"team_name": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"return_date": "2026-12-04",
+"injury": "Left Ankle Sprain",
+"updated": "2026-11-29T16:43Z"
+},
+{
 "athlete_id": "3032976",
 "name": "Rudy Gobert",
 "team_name": "Minnesota Timberwolves",
@@ -1213,7 +1228,7 @@
 "name": "Dejounte Murray",
 "team_name": "New Orleans Pelicans",
 "status": "Out",
-"return_date": "2026-11-29",
+"return_date": "2026-12-07",
 "injury": "Ankle",
 "updated": "2026-11-13T20:19Z"
 },
@@ -1268,8 +1283,8 @@
 "team_name": "New York Knicks",
 "status": "Out",
 "return_date": "2026-11-29",
-"injury": "Left Calf Soreness",
-"updated": "2026-11-27T18:20Z"
+"injury": "Left Calf Strain",
+"updated": "2026-11-29T16:14Z"
 },
 {
 "athlete_id": "5174983",
