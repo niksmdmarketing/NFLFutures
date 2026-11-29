@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-11-28T2351Z",
-"feed_timestamp": "2026-11-28T23:50:54Z",
+"collected_utc": "2026-11-29T0105Z",
+"feed_timestamp": "2026-11-29T01:05:15Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -143,8 +143,8 @@
 },
 {
 "athlete_id": "4432166",
-"status": "Day-To-Day",
-"return_date": "2026-11-29",
+"status": "Out",
+"return_date": "2026-11-30",
 "injury": "Knee"
 },
 {
@@ -224,12 +224,6 @@
 "status": "Out",
 "return_date": "2026-12-01",
 "injury": "Personal"
-},
-{
-"athlete_id": "2530530",
-"status": "Out",
-"return_date": "2026-11-28",
-"injury": "Left Hamstring"
 },
 {
 "athlete_id": "4396993",
@@ -437,7 +431,7 @@
 },
 {
 "athlete_id": "4712849",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Back"
 },
@@ -455,7 +449,7 @@
 },
 {
 "athlete_id": "4397140",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Not Injury Related"
 },
@@ -500,12 +494,6 @@
 "status": "Out",
 "return_date": "2026-12-01",
 "injury": "Right Foot Plantar Fasciitis"
-},
-{
-"athlete_id": "2581018",
-"status": "Day-To-Day",
-"return_date": "2026-11-28",
-"injury": "Left Hand Sprain"
 },
 {
 "athlete_id": "1966",
@@ -586,6 +574,18 @@
 "injury": "Left Calf Strain"
 },
 {
+"athlete_id": "5093267",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Left Knee Bruise"
+},
+{
+"athlete_id": "4395724",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Right Foot Soreness"
+},
+{
 "athlete_id": "4684272",
 "status": "Day-To-Day",
 "return_date": "2026-11-29",
@@ -622,8 +622,14 @@
 "injury": "Illness"
 },
 {
+"athlete_id": "3133602",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Left Calf Strain"
+},
+{
 "athlete_id": "6583",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Illness"
 },
@@ -864,10 +870,10 @@
 "athlete_id": "4432166",
 "name": "Cade Cunningham",
 "team_name": "Detroit Pistons",
-"status": "Day-To-Day",
-"return_date": "2026-11-29",
+"status": "Out",
+"return_date": "2026-11-30",
 "injury": "Knee",
-"updated": "2026-11-28T16:14Z"
+"updated": "2026-11-29T00:27Z"
 },
 {
 "athlete_id": "3157465",
@@ -876,7 +882,7 @@
 "status": "Out",
 "return_date": "2026-11-29",
 "injury": "Left Quadriceps Strain",
-"updated": "2026-11-26T22:26Z"
+"updated": "2026-11-29T00:31Z"
 },
 {
 "athlete_id": "5258459",
@@ -985,15 +991,6 @@
 "return_date": "2026-12-01",
 "injury": "Personal",
 "updated": "2026-11-28T19:12Z"
-},
-{
-"athlete_id": "2530530",
-"name": "T.J. McConnell",
-"team_name": "Indiana Pacers",
-"status": "Out",
-"return_date": "2026-11-28",
-"injury": "Left Hamstring",
-"updated": "2026-11-28T19:07Z"
 },
 {
 "athlete_id": "4396993",
@@ -1305,10 +1302,10 @@
 "athlete_id": "4712849",
 "name": "Anthony Black",
 "team_name": "Orlando Magic",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Back",
-"updated": "2026-11-28T20:31Z"
+"updated": "2026-11-29T00:52Z"
 },
 {
 "athlete_id": "5107251",
@@ -1332,10 +1329,10 @@
 "athlete_id": "4397140",
 "name": "Kevin Porter Jr.",
 "team_name": "Orlando Magic",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Not Injury Related",
-"updated": "2026-11-27T21:08Z"
+"updated": "2026-11-29T00:52Z"
 },
 {
 "athlete_id": "5214637",
@@ -1399,15 +1396,6 @@
 "return_date": "2026-12-01",
 "injury": "Right Foot Plantar Fasciitis",
 "updated": "2026-11-28T17:33Z"
-},
-{
-"athlete_id": "2581018",
-"name": "Kentavious Caldwell-Pope",
-"team_name": "Philadelphia 76ers",
-"status": "Day-To-Day",
-"return_date": "2026-11-28",
-"injury": "Left Hand Sprain",
-"updated": "2026-11-28T19:21Z"
 },
 {
 "athlete_id": "1966",
@@ -1527,13 +1515,31 @@
 "updated": "2026-11-16T19:26Z"
 },
 {
+"athlete_id": "5093267",
+"name": "Collin Murray-Boyles",
+"team_name": "Toronto Raptors",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Left Knee Bruise",
+"updated": "2026-11-29T00:32Z"
+},
+{
+"athlete_id": "4395724",
+"name": "Immanuel Quickley",
+"team_name": "Toronto Raptors",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Right Foot Soreness",
+"updated": "2026-11-29T00:36Z"
+},
+{
 "athlete_id": "4684272",
 "name": "Ja'Kobe Walter",
 "team_name": "Toronto Raptors",
 "status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Right Quadriceps Bruise",
-"updated": "2026-11-28T13:57Z"
+"updated": "2026-11-29T00:31Z"
 },
 {
 "athlete_id": "6450",
@@ -1578,16 +1584,25 @@
 "status": "Day-To-Day",
 "return_date": "2026-11-29",
 "injury": "Illness",
-"updated": "2026-11-28T16:11Z"
+"updated": "2026-11-29T00:00Z"
+},
+{
+"athlete_id": "3133602",
+"name": "Svi Mykhailiuk",
+"team_name": "Utah Jazz",
+"status": "Day-To-Day",
+"return_date": "2026-11-29",
+"injury": "Left Calf Strain",
+"updated": "2026-11-28T23:59Z"
 },
 {
 "athlete_id": "6583",
 "name": "Anthony Davis",
 "team_name": "Washington Wizards",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-11-30",
 "injury": "Illness",
-"updated": "2026-11-28T21:09Z"
+"updated": "2026-11-29T00:53Z"
 },
 {
 "athlete_id": "4606840",
