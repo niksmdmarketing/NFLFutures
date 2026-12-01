@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-01T1308Z",
-"feed_timestamp": "2026-12-01T13:08:00Z",
+"collected_utc": "2026-12-01T1906Z",
+"feed_timestamp": "2026-12-01T19:06:56Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -32,6 +32,12 @@
 "status": "Out",
 "return_date": "2026-12-12",
 "injury": "Left Foot Fracture"
+},
+{
+"athlete_id": "4278039",
+"status": "Day-To-Day",
+"return_date": "2026-12-01",
+"injury": "Not Specified Illness"
 },
 {
 "athlete_id": "4251",
@@ -68,12 +74,6 @@
 "status": "Out",
 "return_date": "2026-12-13",
 "injury": "Right Hand"
-},
-{
-"athlete_id": "4871145",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
-"injury": "Right Ankle Soreness"
 },
 {
 "athlete_id": "5044385",
@@ -155,7 +155,7 @@
 },
 {
 "athlete_id": "4592427",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-02",
 "injury": "Left Thumb Sprain"
 },
@@ -236,6 +236,12 @@
 "status": "Out",
 "return_date": "2026-12-07",
 "injury": "Right Abdomen"
+},
+{
+"athlete_id": "2991230",
+"status": "Day-To-Day",
+"return_date": "2026-12-01",
+"injury": "Rest"
 },
 {
 "athlete_id": "4592857",
@@ -419,14 +425,14 @@
 },
 {
 "athlete_id": "2528426",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
+"status": "Out",
+"return_date": "2026-12-02",
 "injury": "Right Foot"
 },
 {
 "athlete_id": "3062679",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
+"status": "Out",
+"return_date": "2026-12-02",
 "injury": "Left Calf"
 },
 {
@@ -723,6 +729,15 @@
 "updated": "2026-11-13T00:06Z"
 },
 {
+"athlete_id": "4278039",
+"name": "Nickeil Alexander-Walker",
+"team_name": "Atlanta Hawks",
+"status": "Day-To-Day",
+"return_date": "2026-12-01",
+"injury": "Not Specified Illness",
+"updated": "2026-12-01T18:09Z"
+},
+{
 "athlete_id": "4251",
 "name": "Paul George",
 "team_name": "Boston Celtics",
@@ -775,15 +790,6 @@
 "return_date": "2026-12-13",
 "injury": "Right Hand",
 "updated": "2026-11-12T21:35Z"
-},
-{
-"athlete_id": "4871145",
-"name": "Josh Giddey",
-"team_name": "Chicago Bulls",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
-"injury": "Right Ankle Soreness",
-"updated": "2026-11-30T20:36Z"
 },
 {
 "athlete_id": "5044385",
@@ -906,10 +912,10 @@
 "athlete_id": "4592427",
 "name": "Spencer Jones",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-02",
 "injury": "Left Thumb Sprain",
-"updated": "2026-11-30T18:32Z"
+"updated": "2026-12-01T14:46Z"
 },
 {
 "athlete_id": "4432166",
@@ -1027,6 +1033,15 @@
 "return_date": "2026-12-07",
 "injury": "Right Abdomen",
 "updated": "2026-11-30T20:31Z"
+},
+{
+"athlete_id": "2991230",
+"name": "Fred VanVleet",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-01",
+"injury": "Rest",
+"updated": "2026-12-01T14:42Z"
 },
 {
 "athlete_id": "4592857",
@@ -1170,7 +1185,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-01",
 "injury": "Left Lower Leg Not Specified",
-"updated": "2026-11-30T22:21Z"
+"updated": "2026-12-01T18:10Z"
 },
 {
 "athlete_id": "4601025",
@@ -1302,19 +1317,19 @@
 "athlete_id": "2528426",
 "name": "Jordan Clarkson",
 "team_name": "New York Knicks",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
+"status": "Out",
+"return_date": "2026-12-02",
 "injury": "Right Foot",
-"updated": "2026-12-01T01:40Z"
+"updated": "2026-12-01T18:24Z"
 },
 {
 "athlete_id": "3062679",
 "name": "Josh Hart",
 "team_name": "New York Knicks",
-"status": "Day-To-Day",
-"return_date": "2026-12-01",
+"status": "Out",
+"return_date": "2026-12-02",
 "injury": "Left Calf",
-"updated": "2026-11-30T21:49Z"
+"updated": "2026-12-01T18:42Z"
 },
 {
 "athlete_id": "5174983",
