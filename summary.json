@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-03T13:02:49+00:00",
- "last_attempt_at": "2026-12-03T13:02:49+00:00",
+ "generated_at": "2026-12-03T18:15:25+00:00",
+ "last_attempt_at": "2026-12-03T18:15:25+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-03T13:02:49+00:00",
- "report_first_seen_at": "2026-12-03T01:02:38+00:00",
+ "last_success_at": "2026-12-03T18:15:25+00:00",
+ "report_first_seen_at": "2026-12-03T18:15:25+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -79,7 +79,7 @@
   "2026-12-07"
  ],
  "status_counts": {
-  "No game status": 272,
+  "No game status": 277,
   "Out": 5,
   "Questionable": 2
  },
@@ -2396,6 +2396,16 @@
   },
   {
    "team": "SF",
+   "player_id": "christian-mccaffrey",
+   "player": "Christian McCaffrey",
+   "position": "RB",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/christian-mccaffrey/"
+  },
+  {
+   "team": "SF",
    "player_id": "cj-west",
    "player": "C.J. West",
    "position": "DT",
@@ -2436,6 +2446,26 @@
   },
   {
    "team": "SF",
+   "player_id": "dre-greenlaw-x9042",
+   "player": "Dre Greenlaw",
+   "position": "LB",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/dre-greenlaw-x9042/"
+  },
+  {
+   "team": "SF",
+   "player_id": "ji-ayir-brown",
+   "player": "Ji'Ayir Brown",
+   "position": "S",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/ji-ayir-brown/"
+  },
+  {
+   "team": "SF",
    "player_id": "jordan-watkins",
    "player": "Jordan Watkins",
    "position": "WR",
@@ -2443,6 +2473,16 @@
    "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jordan-watkins/"
+  },
+  {
+   "team": "SF",
+   "player_id": "keenan-allen",
+   "player": "Keenan Allen",
+   "position": "WR",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/keenan-allen/"
   },
   {
    "team": "SF",
@@ -2483,6 +2523,16 @@
    "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/siran-neal/"
+  },
+  {
+   "team": "SF",
+   "player_id": "trent-williams",
+   "player": "Trent Williams",
+   "position": "T",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/trent-williams/"
   },
   {
    "team": "SF",
@@ -2876,6 +2926,101 @@
   }
  ],
  "recent_changes": [
+  {
+   "observed_at": "2026-12-03T18:15:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "SF",
+   "player_id": "trent-williams",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "SF",
+    "player_id": "trent-williams",
+    "player": "Trent Williams",
+    "position": "T",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/trent-williams/"
+   }
+  },
+  {
+   "observed_at": "2026-12-03T18:15:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "SF",
+   "player_id": "keenan-allen",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "SF",
+    "player_id": "keenan-allen",
+    "player": "Keenan Allen",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/keenan-allen/"
+   }
+  },
+  {
+   "observed_at": "2026-12-03T18:15:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "SF",
+   "player_id": "ji-ayir-brown",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "SF",
+    "player_id": "ji-ayir-brown",
+    "player": "Ji'Ayir Brown",
+    "position": "S",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/ji-ayir-brown/"
+   }
+  },
+  {
+   "observed_at": "2026-12-03T18:15:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "SF",
+   "player_id": "dre-greenlaw-x9042",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "SF",
+    "player_id": "dre-greenlaw-x9042",
+    "player": "Dre Greenlaw",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/dre-greenlaw-x9042/"
+   }
+  },
+  {
+   "observed_at": "2026-12-03T18:15:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "SF",
+   "player_id": "christian-mccaffrey",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "SF",
+    "player_id": "christian-mccaffrey",
+    "player": "Christian McCaffrey",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/christian-mccaffrey/"
+   }
+  },
   {
    "observed_at": "2026-12-03T01:02:38+00:00",
    "season": 2026,
@@ -3540,105 +3685,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/christian-rozeboom/"
    }
-  },
-  {
-   "observed_at": "2026-12-03T01:02:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "TB",
-   "player_id": "calijah-kancey",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "calijah-kancey",
-    "player": "Calijah Kancey",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/calijah-kancey/"
-   }
-  },
-  {
-   "observed_at": "2026-12-03T01:02:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "TB",
-   "player_id": "cade-otton",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "cade-otton",
-    "player": "Cade Otton",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cade-otton/"
-   }
-  },
-  {
-   "observed_at": "2026-12-03T01:02:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "TB",
-   "player_id": "antoine-winfield-jr",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "antoine-winfield-jr",
-    "player": "Antoine Winfield Jr.",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/antoine-winfield-jr/"
-   }
-  },
-  {
-   "observed_at": "2026-12-03T01:02:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "SF",
-   "player_id": "upton-stout",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "SF",
-    "player_id": "upton-stout",
-    "player": "Upton Stout",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/upton-stout/"
-   }
-  },
-  {
-   "observed_at": "2026-12-03T01:02:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "SF",
-   "player_id": "siran-neal",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "SF",
-    "player_id": "siran-neal",
-    "player": "Siran Neal",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/siran-neal/"
-   }
   }
  ],
- "distinct_reports": 65,
- "checks": 559,
+ "distinct_reports": 66,
+ "checks": 560,
  "failed_checks": 0,
  "warnings": [
   "2 team(s) playing this week are not on the report yet (DAL, SEA). Teams usually appear as their game approaches; absence does not mean healthy."
