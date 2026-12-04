@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-04T19:26:37+00:00",
- "last_attempt_at": "2026-12-04T19:26:37+00:00",
+ "generated_at": "2026-12-04T22:02:25+00:00",
+ "last_attempt_at": "2026-12-04T22:02:25+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-04T19:26:37+00:00",
- "report_first_seen_at": "2026-12-04T19:26:37+00:00",
+ "last_success_at": "2026-12-04T22:02:25+00:00",
+ "report_first_seen_at": "2026-12-04T22:02:25+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -109,7 +109,7 @@
    "player": "Carson Beck",
    "position": "QB",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/carson-beck/"
   },
@@ -209,7 +209,7 @@
    "player": "Zaven Collins",
    "position": "LB",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/zaven-collins/"
   },
@@ -3446,6 +3446,62 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-12-04T22:02:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "ARI",
+   "player_id": "zaven-collins",
+   "kind": "updated",
+   "before": {
+    "team": "ARI",
+    "player_id": "zaven-collins",
+    "player": "Zaven Collins",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/zaven-collins/"
+   },
+   "after": {
+    "team": "ARI",
+    "player_id": "zaven-collins",
+    "player": "Zaven Collins",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/zaven-collins/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T22:02:25+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "ARI",
+   "player_id": "carson-beck",
+   "kind": "updated",
+   "before": {
+    "team": "ARI",
+    "player_id": "carson-beck",
+    "player": "Carson Beck",
+    "position": "QB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/carson-beck/"
+   },
+   "after": {
+    "team": "ARI",
+    "player_id": "carson-beck",
+    "player": "Carson Beck",
+    "position": "QB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/carson-beck/"
+   }
+  },
+  {
    "observed_at": "2026-12-04T19:26:37+00:00",
    "season": 2026,
    "week": 13,
@@ -4346,48 +4402,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/calijah-kancey/"
    }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "t-j-watt",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "t-j-watt",
-    "player": "T.J. Watt",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/t-j-watt/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "pat-freiermuth",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "pat-freiermuth",
-    "player": "Pat Freiermuth",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/pat-freiermuth/"
-   }
   }
  ],
- "distinct_reports": 69,
- "checks": 568,
+ "distinct_reports": 70,
+ "checks": 569,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
