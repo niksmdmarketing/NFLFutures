@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-04T19:02:45+00:00",
- "last_attempt_at": "2026-12-04T19:02:45+00:00",
+ "generated_at": "2026-12-04T19:26:37+00:00",
+ "last_attempt_at": "2026-12-04T19:26:37+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-04T19:02:45+00:00",
- "report_first_seen_at": "2026-12-04T19:02:45+00:00",
+ "last_success_at": "2026-12-04T19:26:37+00:00",
+ "report_first_seen_at": "2026-12-04T19:26:37+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -78,9 +78,9 @@
   "2026-12-07"
  ],
  "status_counts": {
-  "No game status": 328,
-  "Out": 5,
-  "Questionable": 2
+  "No game status": 324,
+  "Out": 7,
+  "Questionable": 5
  },
  "rows": [
   {
@@ -1938,9 +1938,9 @@
    "player_id": "blake-cashman",
    "player": "Blake Cashman",
    "position": "LB",
-   "injury": null,
+   "injury": "Back",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/blake-cashman/"
   },
   {
@@ -1958,19 +1958,29 @@
    "player_id": "christian-darrisaw",
    "player": "Christian Darrisaw",
    "position": "T",
+   "injury": "Shoulder",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
+   "player_url": "https://www.nfl.com/players/christian-darrisaw/"
+  },
+  {
+   "team": "MIN",
+   "player_id": "harrison-smith",
+   "player": "Harrison Smith",
+   "position": "S",
    "injury": null,
    "practice_status": "Limited Participation in Practice",
    "game_status": null,
-   "player_url": "https://www.nfl.com/players/christian-darrisaw/"
+   "player_url": "https://www.nfl.com/players/harrison-smith/"
   },
   {
    "team": "MIN",
    "player_id": "isaiah-rodgers",
    "player": "Isaiah Rodgers",
    "position": "CB",
-   "injury": null,
+   "injury": "Thigh",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/isaiah-rodgers/"
   },
   {
@@ -1988,9 +1998,9 @@
    "player_id": "jordan-addison",
    "player": "Jordan Addison",
    "position": "WR",
-   "injury": null,
+   "injury": "Thumb",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jordan-addison/"
   },
   {
@@ -2018,9 +2028,9 @@
    "player_id": "myles-price",
    "player": "Myles Price",
    "position": "WR",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Groin",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/myles-price/"
   },
   {
@@ -3436,6 +3446,165 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "myles-price",
+   "kind": "updated",
+   "before": {
+    "team": "MIN",
+    "player_id": "myles-price",
+    "player": "Myles Price",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/myles-price/"
+   },
+   "after": {
+    "team": "MIN",
+    "player_id": "myles-price",
+    "player": "Myles Price",
+    "position": "WR",
+    "injury": "Groin",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/myles-price/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "jordan-addison",
+   "kind": "updated",
+   "before": {
+    "team": "MIN",
+    "player_id": "jordan-addison",
+    "player": "Jordan Addison",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jordan-addison/"
+   },
+   "after": {
+    "team": "MIN",
+    "player_id": "jordan-addison",
+    "player": "Jordan Addison",
+    "position": "WR",
+    "injury": "Thumb",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/jordan-addison/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "isaiah-rodgers",
+   "kind": "updated",
+   "before": {
+    "team": "MIN",
+    "player_id": "isaiah-rodgers",
+    "player": "Isaiah Rodgers",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/isaiah-rodgers/"
+   },
+   "after": {
+    "team": "MIN",
+    "player_id": "isaiah-rodgers",
+    "player": "Isaiah Rodgers",
+    "position": "CB",
+    "injury": "Thigh",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/isaiah-rodgers/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "harrison-smith",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "MIN",
+    "player_id": "harrison-smith",
+    "player": "Harrison Smith",
+    "position": "S",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/harrison-smith/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "christian-darrisaw",
+   "kind": "updated",
+   "before": {
+    "team": "MIN",
+    "player_id": "christian-darrisaw",
+    "player": "Christian Darrisaw",
+    "position": "T",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/christian-darrisaw/"
+   },
+   "after": {
+    "team": "MIN",
+    "player_id": "christian-darrisaw",
+    "player": "Christian Darrisaw",
+    "position": "T",
+    "injury": "Shoulder",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/christian-darrisaw/"
+   }
+  },
+  {
+   "observed_at": "2026-12-04T19:26:37+00:00",
+   "season": 2026,
+   "week": 13,
+   "team": "MIN",
+   "player_id": "blake-cashman",
+   "kind": "updated",
+   "before": {
+    "team": "MIN",
+    "player_id": "blake-cashman",
+    "player": "Blake Cashman",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/blake-cashman/"
+   },
+   "after": {
+    "team": "MIN",
+    "player_id": "blake-cashman",
+    "player": "Blake Cashman",
+    "position": "LB",
+    "injury": "Back",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/blake-cashman/"
+   }
+  },
+  {
    "observed_at": "2026-12-04T19:02:45+00:00",
    "season": 2026,
    "week": 13,
@@ -4215,142 +4384,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/pat-freiermuth/"
    }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "michael-pittman-2",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "michael-pittman-2",
-    "player": "Michael Pittman",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/michael-pittman-2/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "jaylen-warren",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "jaylen-warren",
-    "player": "Jaylen Warren",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jaylen-warren/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "jalen-ramsey",
-   "kind": "updated",
-   "before": {
-    "team": "PIT",
-    "player_id": "jalen-ramsey",
-    "player": "Jalen Ramsey",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jalen-ramsey/"
-   },
-   "after": {
-    "team": "PIT",
-    "player_id": "jalen-ramsey",
-    "player": "Jalen Ramsey",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jalen-ramsey/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "darnell-washington",
-   "kind": "updated",
-   "before": {
-    "team": "PIT",
-    "player_id": "darnell-washington",
-    "player": "Darnell Washington",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darnell-washington/"
-   },
-   "after": {
-    "team": "PIT",
-    "player_id": "darnell-washington",
-    "player": "Darnell Washington",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darnell-washington/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PIT",
-   "player_id": "d-k-metcalf",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "d-k-metcalf",
-    "player": "DK Metcalf",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/d-k-metcalf/"
-   }
-  },
-  {
-   "observed_at": "2026-12-04T01:03:38+00:00",
-   "season": 2026,
-   "week": 13,
-   "team": "PHI",
-   "player_id": "moro-ojomo",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PHI",
-    "player_id": "moro-ojomo",
-    "player": "Moro Ojomo",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/moro-ojomo/"
-   }
   }
  ],
- "distinct_reports": 68,
- "checks": 567,
+ "distinct_reports": 69,
+ "checks": 568,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
