@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-05T2201Z",
-"feed_timestamp": "2026-12-05T22:01:04Z",
+"collected_utc": "2026-12-05T2221Z",
+"feed_timestamp": "2026-12-05T22:21:47Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -74,6 +74,12 @@
 "status": "Out",
 "return_date": "2026-12-10",
 "injury": "Left Toe Sprain"
+},
+{
+"athlete_id": "4066328",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Right Oblique Strain"
 },
 {
 "athlete_id": "5106268",
@@ -306,14 +312,8 @@
 {
 "athlete_id": "4432816",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain"
-},
-{
-"athlete_id": "3032976",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Foot"
 },
 {
 "athlete_id": "4683634",
@@ -340,12 +340,6 @@
 "injury": "Right Knee"
 },
 {
-"athlete_id": "6585",
-"status": "Out",
-"return_date": "2026-12-06",
-"injury": "Concussion Not Specified"
-},
-{
 "athlete_id": "4683730",
 "status": "Day-To-Day",
 "return_date": "2026-12-06",
@@ -353,15 +347,15 @@
 },
 {
 "athlete_id": "2528426",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Foot"
+"status": "Out",
+"return_date": "2026-12-10",
+"injury": "Right Foot Plantar Fasciitis"
 },
 {
-"athlete_id": "3136195",
+"athlete_id": "3934719",
 "status": "Day-To-Day",
 "return_date": "2026-12-06",
-"injury": "Right Achilles Soreness"
+"injury": "Right Hamstring Soreness"
 },
 {
 "athlete_id": "4900671",
@@ -688,6 +682,15 @@
 "return_date": "2026-12-10",
 "injury": "Left Toe Sprain",
 "updated": "2026-11-30T18:11Z"
+},
+{
+"athlete_id": "4066328",
+"name": "Jarrett Allen",
+"team_name": "Cleveland Cavaliers",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Right Oblique Strain",
+"updated": "2026-12-05T22:07Z"
 },
 {
 "athlete_id": "5106268",
@@ -1036,18 +1039,9 @@
 "name": "LaMelo Ball",
 "team_name": "Minnesota Timberwolves",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-02T15:51Z"
-},
-{
-"athlete_id": "3032976",
-"name": "Rudy Gobert",
-"team_name": "Minnesota Timberwolves",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Foot",
-"updated": "2026-12-03T06:04Z"
+"updated": "2026-12-05T22:10Z"
 },
 {
 "athlete_id": "4683634",
@@ -1086,15 +1080,6 @@
 "updated": "2026-11-25T16:11Z"
 },
 {
-"athlete_id": "6585",
-"name": "Andre Drummond",
-"team_name": "New York Knicks",
-"status": "Out",
-"return_date": "2026-12-06",
-"injury": "Concussion Not Specified",
-"updated": "2026-12-05T18:36Z"
-},
-{
 "athlete_id": "4683730",
 "name": "Jaden Akins",
 "team_name": "New York Knicks",
@@ -1107,19 +1092,19 @@
 "athlete_id": "2528426",
 "name": "Jordan Clarkson",
 "team_name": "New York Knicks",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Foot",
-"updated": "2026-12-05T18:38Z"
+"status": "Out",
+"return_date": "2026-12-10",
+"injury": "Right Foot Plantar Fasciitis",
+"updated": "2026-12-05T22:12Z"
 },
 {
-"athlete_id": "3136195",
-"name": "Karl-Anthony Towns",
+"athlete_id": "3934719",
+"name": "OG Anunoby",
 "team_name": "New York Knicks",
 "status": "Day-To-Day",
 "return_date": "2026-12-06",
-"injury": "Right Achilles Soreness",
-"updated": "2026-12-05T18:36Z"
+"injury": "Right Hamstring Soreness",
+"updated": "2026-12-05T22:06Z"
 },
 {
 "athlete_id": "4900671",
