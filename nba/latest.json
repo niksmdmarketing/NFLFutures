@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-05T0106Z",
-"feed_timestamp": "2026-12-05T01:06:51Z",
+"collected_utc": "2026-12-05T0236Z",
+"feed_timestamp": "2026-12-05T02:35:52Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -20,6 +20,12 @@
 "status": "Out",
 "return_date": "2027-07-01",
 "injury": "Right Knee"
+},
+{
+"athlete_id": "4397020",
+"status": "Out",
+"return_date": "2026-12-12",
+"injury": "Left Shoulder Bruise"
 },
 {
 "athlete_id": "4712863",
@@ -83,8 +89,8 @@
 },
 {
 "athlete_id": "3138160",
-"status": "Day-To-Day",
-"return_date": "2026-12-04",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -95,8 +101,8 @@
 },
 {
 "athlete_id": "4432107",
-"status": "Day-To-Day",
-"return_date": "2026-12-04",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Leg"
 },
 {
@@ -110,12 +116,6 @@
 "status": "Out",
 "return_date": "2026-12-19",
 "injury": "Right Heel Inflammation"
-},
-{
-"athlete_id": "5106040",
-"status": "Out",
-"return_date": "2026-12-04",
-"injury": "Right Groin Strain"
 },
 {
 "athlete_id": "4592427",
@@ -462,8 +462,14 @@
 {
 "athlete_id": "6606",
 "status": "Out",
-"return_date": "2026-12-05",
+"return_date": "2026-12-12",
 "injury": "Right Calf Soreness"
+},
+{
+"athlete_id": "3995",
+"status": "Day-To-Day",
+"return_date": "2026-12-05",
+"injury": "Left Shoulder Soreness"
 },
 {
 "athlete_id": "4066211",
@@ -486,7 +492,7 @@
 {
 "athlete_id": "5217746",
 "status": "Out",
-"return_date": "2026-12-05",
+"return_date": "2026-12-12",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -627,6 +633,15 @@
 "updated": "2026-09-21T19:50Z"
 },
 {
+"athlete_id": "4397020",
+"name": "Luguentz Dort",
+"team_name": "Atlanta Hawks",
+"status": "Out",
+"return_date": "2026-12-12",
+"injury": "Left Shoulder Bruise",
+"updated": "2026-12-05T01:32Z"
+},
+{
 "athlete_id": "4712863",
 "name": "Mouhamed Gueye",
 "team_name": "Atlanta Hawks",
@@ -720,10 +735,10 @@
 "athlete_id": "3138160",
 "name": "Caleb Martin",
 "team_name": "Dallas Mavericks",
-"status": "Day-To-Day",
-"return_date": "2026-12-04",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-03T22:50Z"
+"updated": "2026-12-05T01:43Z"
 },
 {
 "athlete_id": "4683688",
@@ -738,10 +753,10 @@
 "athlete_id": "4432107",
 "name": "Marcus Sasser",
 "team_name": "Dallas Mavericks",
-"status": "Day-To-Day",
-"return_date": "2026-12-04",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Leg",
-"updated": "2026-12-03T22:51Z"
+"updated": "2026-12-05T01:44Z"
 },
 {
 "athlete_id": "5279129",
@@ -760,15 +775,6 @@
 "return_date": "2026-12-19",
 "injury": "Right Heel Inflammation",
 "updated": "2026-12-01T23:22Z"
-},
-{
-"athlete_id": "5106040",
-"name": "Tobi Lawal",
-"team_name": "Dallas Mavericks",
-"status": "Out",
-"return_date": "2026-12-04",
-"injury": "Right Groin Strain",
-"updated": "2026-12-03T22:48Z"
 },
 {
 "athlete_id": "4592427",
@@ -1288,9 +1294,18 @@
 "name": "Damian Lillard",
 "team_name": "Portland Trail Blazers",
 "status": "Out",
-"return_date": "2026-12-05",
+"return_date": "2026-12-12",
 "injury": "Right Calf Soreness",
-"updated": "2026-12-03T01:11Z"
+"updated": "2026-12-05T01:06Z"
+},
+{
+"athlete_id": "3995",
+"name": "Jrue Holiday",
+"team_name": "Portland Trail Blazers",
+"status": "Day-To-Day",
+"return_date": "2026-12-05",
+"injury": "Left Shoulder Soreness",
+"updated": "2026-12-05T01:09Z"
 },
 {
 "athlete_id": "4066211",
@@ -1299,7 +1314,7 @@
 "status": "Out",
 "return_date": "2026-12-05",
 "injury": "Illness",
-"updated": "2026-12-03T21:05Z"
+"updated": "2026-12-05T01:10Z"
 },
 {
 "athlete_id": "4914336",
@@ -1324,9 +1339,9 @@
 "name": "Yang Hansen",
 "team_name": "Portland Trail Blazers",
 "status": "Out",
-"return_date": "2026-12-05",
+"return_date": "2026-12-12",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-03T01:15Z"
+"updated": "2026-12-05T01:11Z"
 },
 {
 "athlete_id": "3907387",
