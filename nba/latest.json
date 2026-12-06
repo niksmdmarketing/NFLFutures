@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-06T0609Z",
-"feed_timestamp": "2026-12-06T06:09:29Z",
+"collected_utc": "2026-12-06T1909Z",
+"feed_timestamp": "2026-12-06T19:09:24Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -82,6 +82,12 @@
 "injury": "Right Oblique Strain"
 },
 {
+"athlete_id": "5041951",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness"
+},
+{
 "athlete_id": "5106268",
 "status": "Out",
 "return_date": "2026-12-15",
@@ -96,7 +102,7 @@
 {
 "athlete_id": "3138160",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -108,7 +114,7 @@
 {
 "athlete_id": "4432107",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-10",
 "injury": "Left Leg"
 },
 {
@@ -132,19 +138,19 @@
 {
 "athlete_id": "4432166",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-10",
 "injury": "Right Knee"
 },
 {
 "athlete_id": "4433621",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain"
 },
 {
 "athlete_id": "2596112",
-"status": "Out",
-"return_date": "2026-12-13",
+"status": "Day-To-Day",
+"return_date": "2026-12-10",
 "injury": "Left Groin"
 },
 {
@@ -252,7 +258,7 @@
 {
 "athlete_id": "2991070",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Left Calf Not Specified"
 },
 {
@@ -264,7 +270,7 @@
 {
 "athlete_id": "4431785",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Back Soreness"
 },
 {
@@ -296,6 +302,12 @@
 "status": "Out",
 "return_date": "2027-01-03",
 "injury": "Right Achilles Surgery"
+},
+{
+"athlete_id": "4431671",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness"
 },
 {
 "athlete_id": "4432247",
@@ -414,7 +426,7 @@
 {
 "athlete_id": "3912848",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Left Hamstring"
 },
 {
@@ -438,13 +450,13 @@
 {
 "athlete_id": "6606",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Right Calf Soreness"
 },
 {
 "athlete_id": "3995",
-"status": "Out",
-"return_date": "2026-12-08",
+"status": "Day-To-Day",
+"return_date": "2026-12-10",
 "injury": "Left Shoulder Soreness"
 },
 {
@@ -462,7 +474,7 @@
 {
 "athlete_id": "5217746",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -533,8 +545,8 @@
 },
 {
 "athlete_id": "4278129",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
+"status": "Out",
+"return_date": "2026-12-10",
 "injury": "Illness"
 },
 {
@@ -681,6 +693,15 @@
 "updated": "2026-12-05T22:07Z"
 },
 {
+"athlete_id": "5041951",
+"name": "Meleek Thomas",
+"team_name": "Cleveland Cavaliers",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness",
+"updated": "2026-12-06T17:49Z"
+},
+{
 "athlete_id": "5106268",
 "name": "Nae'Qwan Tomlin",
 "team_name": "Cleveland Cavaliers",
@@ -703,7 +724,7 @@
 "name": "Caleb Martin",
 "team_name": "Dallas Mavericks",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-05T01:43Z"
 },
@@ -721,7 +742,7 @@
 "name": "Marcus Sasser",
 "team_name": "Dallas Mavericks",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-10",
 "injury": "Left Leg",
 "updated": "2026-12-05T01:44Z"
 },
@@ -757,7 +778,7 @@
 "name": "Cade Cunningham",
 "team_name": "Detroit Pistons",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-10",
 "injury": "Right Knee",
 "updated": "2026-12-04T22:19Z"
 },
@@ -766,7 +787,7 @@
 "name": "Jalen Duren",
 "team_name": "Detroit Pistons",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-02T20:03Z"
 },
@@ -774,10 +795,10 @@
 "athlete_id": "2596112",
 "name": "Javonte Green",
 "team_name": "Detroit Pistons",
-"status": "Out",
-"return_date": "2026-12-13",
+"status": "Day-To-Day",
+"return_date": "2026-12-10",
 "injury": "Left Groin",
-"updated": "2026-12-06T02:03Z"
+"updated": "2026-12-06T14:59Z"
 },
 {
 "athlete_id": "4278562",
@@ -937,7 +958,7 @@
 "name": "Jerami Grant",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Left Calf Not Specified",
 "updated": "2026-11-23T04:04Z"
 },
@@ -955,7 +976,7 @@
 "name": "Scotty Pippen Jr.",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Back Soreness",
 "updated": "2026-11-24T23:04Z"
 },
@@ -1003,6 +1024,15 @@
 "return_date": "2027-01-03",
 "injury": "Right Achilles Surgery",
 "updated": "2026-11-24T17:10Z"
+},
+{
+"athlete_id": "4431671",
+"name": "Jaden McDaniels",
+"team_name": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness",
+"updated": "2026-12-06T17:27Z"
 },
 {
 "athlete_id": "4432247",
@@ -1180,7 +1210,7 @@
 "name": "Dean Wade",
 "team_name": "Philadelphia 76ers",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Left Hamstring",
 "updated": "2026-12-03T22:07Z"
 },
@@ -1216,7 +1246,7 @@
 "name": "Damian Lillard",
 "team_name": "Portland Trail Blazers",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Right Calf Soreness",
 "updated": "2026-12-05T01:06Z"
 },
@@ -1224,10 +1254,10 @@
 "athlete_id": "3995",
 "name": "Jrue Holiday",
 "team_name": "Portland Trail Blazers",
-"status": "Out",
-"return_date": "2026-12-08",
+"status": "Day-To-Day",
+"return_date": "2026-12-10",
 "injury": "Left Shoulder Soreness",
-"updated": "2026-12-05T21:00Z"
+"updated": "2026-12-06T15:16Z"
 },
 {
 "athlete_id": "4914336",
@@ -1252,7 +1282,7 @@
 "name": "Yang Hansen",
 "team_name": "Portland Trail Blazers",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-10",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-05T01:11Z"
 },
@@ -1290,7 +1320,7 @@
 "status": "Out",
 "return_date": "2026-12-08",
 "injury": "Left Calf Strain",
-"updated": "2026-12-04T15:06Z"
+"updated": "2026-12-06T18:52Z"
 },
 {
 "athlete_id": "6450",
@@ -1359,10 +1389,10 @@
 "athlete_id": "4278129",
 "name": "Deandre Ayton",
 "team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
+"status": "Out",
+"return_date": "2026-12-10",
 "injury": "Illness",
-"updated": "2026-12-05T21:48Z"
+"updated": "2026-12-06T17:18Z"
 },
 {
 "athlete_id": "5105841",
