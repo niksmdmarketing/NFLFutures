@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-05T2221Z",
-"feed_timestamp": "2026-12-05T22:21:47Z",
+"collected_utc": "2026-12-06T0108Z",
+"feed_timestamp": "2026-12-06T01:08:18Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -172,6 +172,18 @@
 "injury": "Right Abdomen"
 },
 {
+"athlete_id": "4592857",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Left Knee"
+},
+{
+"athlete_id": "4433192",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness"
+},
+{
 "athlete_id": "4433076",
 "status": "Out",
 "return_date": "2027-01-02",
@@ -232,12 +244,6 @@
 "injury": "Right Toe Soreness"
 },
 {
-"athlete_id": "3907498",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Ribs"
-},
-{
 "athlete_id": "5041935",
 "status": "Out",
 "return_date": "2026-12-21",
@@ -272,12 +278,6 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-07",
 "injury": "Right Ankle Sprain"
-},
-{
-"athlete_id": "4397114",
-"status": "Day-To-Day",
-"return_date": "2026-12-05",
-"injury": "Left Ankle Soreness"
 },
 {
 "athlete_id": "5214640",
@@ -358,12 +358,6 @@
 "injury": "Right Hamstring Soreness"
 },
 {
-"athlete_id": "4900671",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Undisclosed"
-},
-{
 "athlete_id": "4683692",
 "status": "Out",
 "return_date": "2027-03-02",
@@ -439,7 +433,7 @@
 "athlete_id": "3907497",
 "status": "Out",
 "return_date": "2026-12-06",
-"injury": "Ankle"
+"injury": "Not Injury Related"
 },
 {
 "athlete_id": "4701232",
@@ -540,7 +534,7 @@
 {
 "athlete_id": "3133602",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Left Calf Strain"
 },
 {
@@ -828,6 +822,24 @@
 "updated": "2026-12-05T21:07Z"
 },
 {
+"athlete_id": "4592857",
+"name": "Isaiah Crawford",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Left Knee",
+"updated": "2026-12-05T23:18Z"
+},
+{
+"athlete_id": "4433192",
+"name": "Tari Eason",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-06",
+"injury": "Illness",
+"updated": "2026-12-05T23:21Z"
+},
+{
 "athlete_id": "4433076",
 "name": "Ben Sheppard",
 "team_name": "Indiana Pacers",
@@ -918,15 +930,6 @@
 "updated": "2026-12-04T20:51Z"
 },
 {
-"athlete_id": "3907498",
-"name": "Matisse Thybulle",
-"team_name": "Los Angeles Lakers",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Ribs",
-"updated": "2026-12-03T05:42Z"
-},
-{
 "athlete_id": "5041935",
 "name": "Cameron Boozer",
 "team_name": "Memphis Grizzlies",
@@ -981,22 +984,13 @@
 "updated": "2026-12-05T17:41Z"
 },
 {
-"athlete_id": "4397114",
-"name": "Cormac Ryan",
-"team_name": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"return_date": "2026-12-05",
-"injury": "Left Ankle Soreness",
-"updated": "2026-12-02T16:01Z"
-},
-{
 "athlete_id": "5214640",
 "name": "Kasparas Jakucionis",
 "team_name": "Milwaukee Bucks",
 "status": "Out",
 "return_date": "2026-12-06",
 "injury": "Coach's Decision",
-"updated": "2026-12-03T15:34Z"
+"updated": "2026-12-05T23:55Z"
 },
 {
 "athlete_id": "3133628",
@@ -1095,7 +1089,7 @@
 "status": "Out",
 "return_date": "2026-12-10",
 "injury": "Right Foot Plantar Fasciitis",
-"updated": "2026-12-05T22:12Z"
+"updated": "2026-12-05T22:13Z"
 },
 {
 "athlete_id": "3934719",
@@ -1105,15 +1099,6 @@
 "return_date": "2026-12-06",
 "injury": "Right Hamstring Soreness",
 "updated": "2026-12-05T22:06Z"
-},
-{
-"athlete_id": "4900671",
-"name": "Ajay Mitchell",
-"team_name": "Oklahoma City Thunder",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Undisclosed",
-"updated": "2026-12-03T04:05Z"
 },
 {
 "athlete_id": "4683692",
@@ -1229,8 +1214,8 @@
 "team_name": "Phoenix Suns",
 "status": "Out",
 "return_date": "2026-12-06",
-"injury": "Ankle",
-"updated": "2026-12-03T05:32Z"
+"injury": "Not Injury Related",
+"updated": "2026-12-05T23:29Z"
 },
 {
 "athlete_id": "4701232",
@@ -1381,9 +1366,9 @@
 "name": "Svi Mykhailiuk",
 "team_name": "Utah Jazz",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Left Calf Strain",
-"updated": "2026-12-03T01:05Z"
+"updated": "2026-12-06T00:07Z"
 },
 {
 "athlete_id": "4278129",
