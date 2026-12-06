@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-06T0108Z",
-"feed_timestamp": "2026-12-06T01:08:18Z",
+"collected_utc": "2026-12-06T0322Z",
+"feed_timestamp": "2026-12-06T03:21:53Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -142,6 +142,18 @@
 "injury": "Left Ankle Sprain"
 },
 {
+"athlete_id": "2596112",
+"status": "Out",
+"return_date": "2026-12-13",
+"injury": "Left Groin"
+},
+{
+"athlete_id": "4278562",
+"status": "Day-To-Day",
+"return_date": "2026-12-05",
+"injury": "Right Ankle"
+},
+{
 "athlete_id": "2990962",
 "status": "Out",
 "return_date": "2026-12-26",
@@ -210,32 +222,14 @@
 {
 "athlete_id": "6580",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Right Knee Inflammation"
-},
-{
-"athlete_id": "3913176",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Achilles"
-},
-{
-"athlete_id": "4396907",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Groin Soreness"
 },
 {
 "athlete_id": "4396818",
 "status": "Out",
 "return_date": "2027-03-02",
 "injury": "Left Shoulder Surgery"
-},
-{
-"athlete_id": "4066648",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Hamstring"
 },
 {
 "athlete_id": "5108024",
@@ -777,6 +771,24 @@
 "updated": "2026-12-02T20:03Z"
 },
 {
+"athlete_id": "2596112",
+"name": "Javonte Green",
+"team_name": "Detroit Pistons",
+"status": "Out",
+"return_date": "2026-12-13",
+"injury": "Left Groin",
+"updated": "2026-12-06T02:03Z"
+},
+{
+"athlete_id": "4278562",
+"name": "Paul Reed",
+"team_name": "Detroit Pistons",
+"status": "Day-To-Day",
+"return_date": "2026-12-05",
+"injury": "Right Ankle",
+"updated": "2026-12-06T02:16Z"
+},
+{
 "athlete_id": "2990962",
 "name": "Taurean Prince",
 "team_name": "Detroit Pistons",
@@ -880,27 +892,9 @@
 "name": "Bradley Beal",
 "team_name": "LA Clippers",
 "status": "Out",
-"return_date": "2026-12-06",
+"return_date": "2026-12-10",
 "injury": "Right Knee Inflammation",
 "updated": "2026-10-15T01:03Z"
-},
-{
-"athlete_id": "3913176",
-"name": "Brandon Ingram",
-"team_name": "LA Clippers",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Achilles",
-"updated": "2026-12-03T06:04Z"
-},
-{
-"athlete_id": "4396907",
-"name": "Darius Garland",
-"team_name": "LA Clippers",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Right Groin Soreness",
-"updated": "2026-12-03T15:05Z"
 },
 {
 "athlete_id": "4396818",
@@ -910,15 +904,6 @@
 "return_date": "2027-03-02",
 "injury": "Left Shoulder Surgery",
 "updated": "2026-08-26T20:04Z"
-},
-{
-"athlete_id": "4066648",
-"name": "Rui Hachimura",
-"team_name": "LA Clippers",
-"status": "Day-To-Day",
-"return_date": "2026-12-06",
-"injury": "Hamstring",
-"updated": "2026-12-03T06:04Z"
 },
 {
 "athlete_id": "5108024",
