@@ -1,6 +1,6 @@
 {
   "rule": "research/NFL_FUTURES_PAPER_BET_RULE.md",
-  "updated_utc": "2026-12-03T15:16:49.247809+00:00",
+  "updated_utc": "2026-12-08T23:44:53.811067+00:00",
   "note": "Proxy test against Polymarket executable prices; not bookmaker profit. Backfill seasons were used in earlier benchmark work.",
   "missing_checkpoints_2026": [
     {
@@ -203,13 +203,13 @@
         "wins": 21
       },
       "2026 live": {
-        "bets": 12,
+        "bets": 22,
         "settled": 0,
-        "pending": 12,
+        "pending": 22,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 274.97589776098437,
+        "expected_profit_model": 669.0608995730885,
         "wins": 0
       },
       "2026 retrospective": {
@@ -273,23 +273,23 @@
         "wins": 5
       },
       "2026 div": {
-        "bets": 19,
+        "bets": 24,
         "settled": 0,
-        "pending": 19,
+        "pending": 24,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 1048.3087516228088,
+        "expected_profit_model": 1302.1374034022958,
         "wins": 0
       },
       "2026 playoff": {
-        "bets": 16,
+        "bets": 21,
         "settled": 0,
-        "pending": 16,
+        "pending": 21,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 752.255025344918,
+        "expected_profit_model": 892.511375377535,
         "wins": 0
       },
       "2024 w4": {
@@ -370,6 +370,16 @@
         "profit": 0.0,
         "return_on_stake": null,
         "expected_profit_model": 274.97589776098437,
+        "wins": 0
+      },
+      "2026 w13": {
+        "bets": 10,
+        "settled": 0,
+        "pending": 10,
+        "staked": 0.0,
+        "profit": 0.0,
+        "return_on_stake": null,
+        "expected_profit_model": 394.0850018121041,
         "wins": 0
       }
     },
@@ -507,13 +517,13 @@
         "wins": 0
       },
       "2026 live": {
-        "bets": 10,
+        "bets": 20,
         "settled": 0,
-        "pending": 10,
+        "pending": 20,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 150.33508451253408,
+        "expected_profit_model": 436.8639834304973,
         "wins": 0
       },
       "2026 retrospective": {
@@ -527,23 +537,23 @@
         "wins": 0
       },
       "2026 div": {
-        "bets": 15,
+        "bets": 20,
         "settled": 0,
-        "pending": 15,
+        "pending": 20,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 782.5768125285986,
+        "expected_profit_model": 974.6538572265257,
         "wins": 0
       },
       "2026 playoff": {
-        "bets": 13,
+        "bets": 18,
         "settled": 0,
-        "pending": 13,
+        "pending": 18,
         "staked": 0.0,
         "profit": 0.0,
         "return_on_stake": null,
-        "expected_profit_model": 462.30095602263344,
+        "expected_profit_model": 556.7528102426696,
         "wins": 0
       },
       "2026 w4": {
@@ -564,6 +574,16 @@
         "profit": 0.0,
         "return_on_stake": null,
         "expected_profit_model": 150.33508451253408,
+        "wins": 0
+      },
+      "2026 w13": {
+        "bets": 10,
+        "settled": 0,
+        "pending": 10,
+        "staked": 0.0,
+        "profit": 0.0,
+        "return_on_stake": null,
+        "expected_profit_model": 286.5288989179632,
         "wins": 0
       }
     },
