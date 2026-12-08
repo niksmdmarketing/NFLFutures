@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-08T1309Z",
-"feed_timestamp": "2026-12-08T13:09:33Z",
+"collected_utc": "2026-12-08T1840Z",
+"feed_timestamp": "2026-12-08T18:40:30Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -167,7 +167,7 @@
 },
 {
 "athlete_id": "3134903",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Knee"
 },
@@ -263,9 +263,9 @@
 },
 {
 "athlete_id": "4065733",
-"status": "Day-To-Day",
-"return_date": "2026-12-08",
-"injury": "Hamstring"
+"status": "Out",
+"return_date": "2026-12-11",
+"injury": "Right Hamstring Strain"
 },
 {
 "athlete_id": "3032977",
@@ -317,7 +317,7 @@
 },
 {
 "athlete_id": "4683634",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Foot"
 },
@@ -329,7 +329,7 @@
 },
 {
 "athlete_id": "4997538",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Achilles Soreness"
 },
@@ -415,7 +415,7 @@
 "athlete_id": "3912848",
 "status": "Out",
 "return_date": "2026-12-10",
-"injury": "Not Specified Illness"
+"injury": "Not Specified Hamstring"
 },
 {
 "athlete_id": "3917376",
@@ -482,6 +482,12 @@
 "status": "Out",
 "return_date": "2026-12-13",
 "injury": "Right Knee Surgery"
+},
+{
+"athlete_id": "3064560",
+"status": "Out",
+"return_date": "2026-12-13",
+"injury": "Personal"
 },
 {
 "athlete_id": "6440",
@@ -810,10 +816,10 @@
 "athlete_id": "3134903",
 "name": "Gary Payton II",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Knee",
-"updated": "2026-12-07T14:59Z"
+"updated": "2026-12-08T15:41Z"
 },
 {
 "athlete_id": "6430",
@@ -954,10 +960,10 @@
 "athlete_id": "4065733",
 "name": "Ty Jerome",
 "team_name": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"return_date": "2026-12-08",
-"injury": "Hamstring",
-"updated": "2026-12-07T23:07Z"
+"status": "Out",
+"return_date": "2026-12-11",
+"injury": "Right Hamstring Strain",
+"updated": "2026-12-08T17:55Z"
 },
 {
 "athlete_id": "3032977",
@@ -1035,10 +1041,10 @@
 "athlete_id": "4683634",
 "name": "Bennedict Mathurin",
 "team_name": "New Orleans Pelicans",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Foot",
-"updated": "2026-12-07T17:38Z"
+"updated": "2026-12-08T15:13Z"
 },
 {
 "athlete_id": "4683742",
@@ -1053,10 +1059,10 @@
 "athlete_id": "4997538",
 "name": "Karlo Matkovic",
 "team_name": "New Orleans Pelicans",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-10",
 "injury": "Left Achilles Soreness",
-"updated": "2026-12-07T17:38Z"
+"updated": "2026-12-08T15:13Z"
 },
 {
 "athlete_id": "4897943",
@@ -1181,8 +1187,8 @@
 "team_name": "Philadelphia 76ers",
 "status": "Out",
 "return_date": "2026-12-10",
-"injury": "Not Specified Illness",
-"updated": "2026-12-07T17:57Z"
+"injury": "Not Specified Hamstring",
+"updated": "2026-12-08T17:50Z"
 },
 {
 "athlete_id": "3917376",
@@ -1191,7 +1197,7 @@
 "status": "Out",
 "return_date": "2026-12-10",
 "injury": "Left Hamstring",
-"updated": "2026-12-07T17:56Z"
+"updated": "2026-12-08T17:45Z"
 },
 {
 "athlete_id": "3907497",
@@ -1282,6 +1288,15 @@
 "return_date": "2026-12-13",
 "injury": "Right Knee Surgery",
 "updated": "2026-12-03T23:20Z"
+},
+{
+"athlete_id": "3064560",
+"name": "Luke Kornet",
+"team_name": "San Antonio Spurs",
+"status": "Out",
+"return_date": "2026-12-13",
+"injury": "Personal",
+"updated": "2026-12-08T18:19Z"
 },
 {
 "athlete_id": "6440",
