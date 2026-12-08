@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-07T2209Z",
-"feed_timestamp": "2026-12-07T22:09:33Z",
+"collected_utc": "2026-12-08T0105Z",
+"feed_timestamp": "2026-12-08T01:05:10Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -46,12 +46,6 @@
 "injury": "Right Hamstring Strain"
 },
 {
-"athlete_id": "4395651",
-"status": "Day-To-Day",
-"return_date": "2026-12-07",
-"injury": "Back Soreness"
-},
-{
 "athlete_id": "5061575",
 "status": "Out",
 "return_date": "2026-12-12",
@@ -62,6 +56,12 @@
 "status": "Out",
 "return_date": "2026-12-13",
 "injury": "Right Hand"
+},
+{
+"athlete_id": "4871145",
+"status": "Out",
+"return_date": "2026-12-10",
+"injury": "Hamstring"
 },
 {
 "athlete_id": "2595516",
@@ -190,12 +190,6 @@
 "injury": "Left Knee Surgery"
 },
 {
-"athlete_id": "3975",
-"status": "Out",
-"return_date": "2026-12-07",
-"injury": "Right Abdomen"
-},
-{
 "athlete_id": "4433076",
 "status": "Out",
 "return_date": "2027-01-02",
@@ -238,6 +232,12 @@
 "injury": "Right Ankle Sprain"
 },
 {
+"athlete_id": "4903027",
+"status": "Day-To-Day",
+"return_date": "2026-12-08",
+"injury": "Right Calf Soreness"
+},
+{
 "athlete_id": "5105550",
 "status": "Out",
 "return_date": "2027-01-18",
@@ -246,8 +246,8 @@
 {
 "athlete_id": "2991070",
 "status": "Out",
-"return_date": "2026-12-12",
-"injury": "Left Calf Not Specified"
+"return_date": "2026-12-08",
+"injury": "Left Calf Strain"
 },
 {
 "athlete_id": "5105462",
@@ -258,20 +258,20 @@
 {
 "athlete_id": "4431785",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Back Soreness"
 },
 {
-"athlete_id": "3032977",
+"athlete_id": "4065733",
 "status": "Day-To-Day",
-"return_date": "2026-12-07",
-"injury": "Left Toe Soreness"
+"return_date": "2026-12-08",
+"injury": "Hamstring"
 },
 {
-"athlete_id": "4601025",
-"status": "Day-To-Day",
-"return_date": "2026-12-07",
-"injury": "Right Ankle Sprain"
+"athlete_id": "3032977",
+"status": "Out",
+"return_date": "2026-12-10",
+"injury": "Left Toe Soreness"
 },
 {
 "athlete_id": "3133628",
@@ -480,7 +480,7 @@
 {
 "athlete_id": "6440",
 "status": "Out",
-"return_date": "2026-12-08",
+"return_date": "2026-12-13",
 "injury": "Left Calf Strain"
 },
 {
@@ -492,8 +492,8 @@
 {
 "athlete_id": "4395625",
 "status": "Out",
-"return_date": "2026-12-07",
-"injury": "Right Hamstring Strain"
+"return_date": "2026-12-10",
+"injury": "Not Specified Hamstring"
 },
 {
 "athlete_id": "4431684",
@@ -621,15 +621,6 @@
 "updated": "2026-11-23T15:22Z"
 },
 {
-"athlete_id": "4395651",
-"name": "Coby White",
-"team_name": "Charlotte Hornets",
-"status": "Day-To-Day",
-"return_date": "2026-12-07",
-"injury": "Back Soreness",
-"updated": "2026-12-06T22:22Z"
-},
-{
 "athlete_id": "5061575",
 "name": "Kon Knueppel",
 "team_name": "Charlotte Hornets",
@@ -646,6 +637,15 @@
 "return_date": "2026-12-13",
 "injury": "Right Hand",
 "updated": "2026-11-12T21:35Z"
+},
+{
+"athlete_id": "4871145",
+"name": "Josh Giddey",
+"team_name": "Chicago Bulls",
+"status": "Out",
+"return_date": "2026-12-10",
+"injury": "Hamstring",
+"updated": "2026-12-07T23:30Z"
 },
 {
 "athlete_id": "2595516",
@@ -837,15 +837,6 @@
 "updated": "2026-10-16T16:14Z"
 },
 {
-"athlete_id": "3975",
-"name": "Stephen Curry",
-"team_name": "Golden State Warriors",
-"status": "Out",
-"return_date": "2026-12-07",
-"injury": "Right Abdomen",
-"updated": "2026-12-05T21:07Z"
-},
-{
 "athlete_id": "4433076",
 "name": "Ben Sheppard",
 "team_name": "Indiana Pacers",
@@ -909,6 +900,15 @@
 "updated": "2026-11-23T23:07Z"
 },
 {
+"athlete_id": "4903027",
+"name": "Cedric Coward",
+"team_name": "Memphis Grizzlies",
+"status": "Day-To-Day",
+"return_date": "2026-12-08",
+"injury": "Right Calf Soreness",
+"updated": "2026-12-07T23:14Z"
+},
+{
 "athlete_id": "5105550",
 "name": "GG Jackson",
 "team_name": "Memphis Grizzlies",
@@ -922,9 +922,9 @@
 "name": "Jerami Grant",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2026-12-12",
-"injury": "Left Calf Not Specified",
-"updated": "2026-11-23T04:04Z"
+"return_date": "2026-12-08",
+"injury": "Left Calf Strain",
+"updated": "2026-12-07T23:09Z"
 },
 {
 "athlete_id": "5105462",
@@ -940,27 +940,27 @@
 "name": "Scotty Pippen Jr.",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-08",
 "injury": "Back Soreness",
-"updated": "2026-11-24T23:04Z"
+"updated": "2026-12-07T23:08Z"
+},
+{
+"athlete_id": "4065733",
+"name": "Ty Jerome",
+"team_name": "Memphis Grizzlies",
+"status": "Day-To-Day",
+"return_date": "2026-12-08",
+"injury": "Hamstring",
+"updated": "2026-12-07T23:07Z"
 },
 {
 "athlete_id": "3032977",
 "name": "Giannis Antetokounmpo",
 "team_name": "Miami Heat",
-"status": "Day-To-Day",
-"return_date": "2026-12-07",
+"status": "Out",
+"return_date": "2026-12-10",
 "injury": "Left Toe Soreness",
-"updated": "2026-12-06T20:51Z"
-},
-{
-"athlete_id": "4601025",
-"name": "Pelle Larsson",
-"team_name": "Miami Heat",
-"status": "Day-To-Day",
-"return_date": "2026-12-07",
-"injury": "Right Ankle Sprain",
-"updated": "2026-12-07T16:23Z"
+"updated": "2026-12-07T23:03Z"
 },
 {
 "athlete_id": "3133628",
@@ -1273,9 +1273,9 @@
 "name": "Tobias Harris",
 "team_name": "San Antonio Spurs",
 "status": "Out",
-"return_date": "2026-12-08",
+"return_date": "2026-12-13",
 "injury": "Left Calf Strain",
-"updated": "2026-12-06T18:52Z"
+"updated": "2026-12-07T22:59Z"
 },
 {
 "athlete_id": "6450",
@@ -1291,9 +1291,9 @@
 "name": "RJ Barrett",
 "team_name": "Toronto Raptors",
 "status": "Out",
-"return_date": "2026-12-07",
-"injury": "Right Hamstring Strain",
-"updated": "2026-12-06T21:14Z"
+"return_date": "2026-12-10",
+"injury": "Not Specified Hamstring",
+"updated": "2026-12-07T22:57Z"
 },
 {
 "athlete_id": "4431684",
