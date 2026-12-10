@@ -1,4 +1,4 @@
-# Model vs Polymarket — 2026-12-09
+# Model vs Polymarket — 2026-12-10
 
 Private scorecard. Not betting advice; the model never uses these prices.
 
@@ -7,50 +7,50 @@ Back-test vs Polymarket (2024-25): the market was more accurate before the seaso
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| CHI | 6.3% | 11.6% | -5.2% |
-| JAX | 10.5% | 6.7% | +3.8% |
-| DET | 6.9% | 3.9% | +3.1% |
-| PIT | 3.1% | 1.2% | +1.9% |
-| LA | 4.7% | 2.9% | +1.8% |
-| MIN | 3.7% | 5.2% | -1.5% |
-| SEA | 2.5% | 3.8% | -1.3% |
-| BUF | 13.7% | 14.5% | -0.8% |
+| CHI | 6.5% | 11.5% | -4.9% |
+| DET | 6.6% | 3.7% | +2.9% |
+| JAX | 10.0% | 7.2% | +2.9% |
+| PIT | 3.1% | 1.3% | +1.9% |
+| LA | 5.0% | 3.4% | +1.6% |
+| SEA | 2.6% | 3.8% | -1.2% |
+| DEN | 4.0% | 4.8% | -0.8% |
+| MIN | 3.5% | 4.2% | -0.7% |
 
 ## NFL — Pro Football: 2027 AFC Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| PIT | 7.3% | 2.7% | +4.6% |
-| JAX | 20.6% | 17.0% | +3.6% |
-| CIN | 10.0% | 13.1% | -3.1% |
-| DEN | 9.7% | 12.0% | -2.3% |
-| KC | 18.4% | 19.5% | -1.1% |
-| CLE | 0.9% | 1.7% | -0.8% |
+| PIT | 7.4% | 2.6% | +4.8% |
+| CIN | 9.0% | 12.9% | -3.9% |
+| JAX | 19.8% | 17.2% | +2.6% |
+| BUF | 29.0% | 30.9% | -1.8% |
+| DEN | 9.7% | 11.1% | -1.4% |
+| NE | 3.4% | 2.2% | +1.2% |
 | BAL | 0.1% | 0.8% | -0.7% |
-| NE | 3.4% | 2.8% | +0.6% |
+| CLE | 0.9% | 1.2% | -0.3% |
 
 ## NFL — Pro Football: 2027 NFC Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| CHI | 13.0% | 20.7% | -7.8% |
-| DET | 13.4% | 8.2% | +5.1% |
-| SF | 41.7% | 39.0% | +2.7% |
-| LA | 8.1% | 5.6% | +2.5% |
-| MIN | 8.1% | 9.8% | -1.6% |
-| SEA | 4.8% | 6.2% | -1.4% |
-| NYG | 3.1% | 4.3% | -1.2% |
-| TB | 1.1% | 0.3% | +0.8% |
+| CHI | 13.4% | 21.0% | -7.7% |
+| DET | 12.9% | 7.7% | +5.2% |
+| LA | 8.5% | 5.6% | +2.8% |
+| MIN | 7.7% | 10.3% | -2.6% |
+| SF | 41.6% | 39.5% | +2.1% |
+| SEA | 5.0% | 7.0% | -2.0% |
+| CAR | 3.1% | 1.8% | +1.2% |
+| TB | 1.2% | 0.3% | +0.9% |
 
 ## NFL — Pro Football: AFC East Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| NE | 2.3% | 1.8% | +0.5% |
-| BUF | 97.7% | 98.0% | -0.3% |
+| NE | 2.3% | 1.5% | +0.7% |
+| BUF | 97.7% | 98.3% | -0.5% |
 | MIA | 0.0% | 0.1% | -0.1% |
 | NYJ | 0.0% | 0.0% | -0.0% |
 
@@ -59,179 +59,179 @@ Back-test vs Polymarket (2024-25): the market was more accurate before the seaso
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| PIT | 42.2% | 26.8% | +15.4% |
-| CIN | 48.7% | 60.3% | -11.6% |
-| CLE | 9.0% | 11.8% | -2.7% |
-| BAL | 0.2% | 1.2% | -1.0% |
+| PIT | 43.6% | 27.3% | +16.3% |
+| CIN | 46.9% | 60.2% | -13.3% |
+| CLE | 9.3% | 11.6% | -2.3% |
+| BAL | 0.2% | 0.9% | -0.7% |
 
 ## NFL — Pro Football: AFC South Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| HOU | 6.0% | 5.3% | +0.7% |
+| HOU | 6.5% | 4.8% | +1.7% |
+| JAX | 93.5% | 94.4% | -0.9% |
 | IND | 0.0% | 0.7% | -0.7% |
 | TEN | 0.0% | 0.0% | -0.0% |
-| JAX | 94.0% | 93.9% | +0.0% |
 
 ## NFL — Pro Football: AFC West Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| KC | 55.5% | 54.3% | +1.2% |
-| LV | 0.1% | 1.1% | -1.0% |
-| LAC | 0.0% | 0.1% | -0.1% |
-| DEN | 44.5% | 44.4% | +0.0% |
+| KC | 56.5% | 55.2% | +1.2% |
+| LV | 0.1% | 0.9% | -0.9% |
+| DEN | 43.5% | 43.7% | -0.2% |
+| LAC | 0.0% | 0.2% | -0.2% |
 
 ## NFL — Pro Football: NFC East Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| NYG | 81.8% | 85.0% | -3.3% |
-| WAS | 14.4% | 11.4% | +3.0% |
-| DAL | 3.5% | 2.6% | +0.9% |
-| PHI | 0.4% | 1.0% | -0.6% |
+| NYG | 81.4% | 85.6% | -4.2% |
+| WAS | 14.6% | 12.3% | +2.3% |
+| DAL | 3.7% | 1.6% | +2.1% |
+| PHI | 0.3% | 0.5% | -0.2% |
 
 ## NFL — Pro Football: NFC North Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| DET | 29.5% | 17.4% | +12.1% |
-| CHI | 43.8% | 51.1% | -7.3% |
-| MIN | 26.2% | 30.7% | -4.4% |
-| GB | 0.4% | 0.9% | -0.4% |
+| DET | 28.9% | 17.6% | +11.3% |
+| MIN | 25.7% | 31.2% | -5.5% |
+| CHI | 44.9% | 50.3% | -5.4% |
+| GB | 0.5% | 0.9% | -0.4% |
 
 ## NFL — Pro Football: NFC South Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| CAR | 75.6% | 83.5% | -7.8% |
-| ATL | 7.1% | 2.5% | +4.5% |
-| TB | 14.6% | 12.0% | +2.6% |
-| NO | 2.7% | 2.0% | +0.7% |
+| CAR | 74.8% | 84.4% | -9.6% |
+| ATL | 7.1% | 1.4% | +5.7% |
+| TB | 14.7% | 12.1% | +2.6% |
+| NO | 3.3% | 2.0% | +1.3% |
 
 ## NFL — Pro Football: NFC West Champion
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| SF | 99.6% | 98.2% | +1.4% |
-| SEA | 0.0% | 0.9% | -0.9% |
+| SF | 99.6% | 98.6% | +1.0% |
+| SEA | 0.0% | 0.8% | -0.8% |
 | ARI | 0.0% | 0.2% | -0.2% |
-| LA | 0.4% | 0.6% | -0.2% |
+| LA | 0.4% | 0.3% | +0.0% |
 
 ## NFL — Pro Football: Team to Make Postseason
 Back-test vs Polymarket (2024-25): the market was more accurate before the season; from about week 4 the model matched or beat it on divisions and playoffs, but not on the Super Bowl.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| NE | 74.4% | 58.6% | +15.9% |
-| CLE | 38.2% | 49.8% | -11.6% |
-| LA | 46.9% | 36.0% | +10.9% |
-| SEA | 42.7% | 51.0% | -8.3% |
-| PIT | 88.5% | 80.5% | +8.0% |
-| CAR | 75.7% | 83.5% | -7.8% |
-| GB | 25.1% | 32.0% | -6.9% |
-| DET | 92.2% | 85.5% | +6.7% |
+| NE | 74.4% | 57.2% | +17.1% |
+| CLE | 38.1% | 49.9% | -11.7% |
+| LA | 47.2% | 36.5% | +10.7% |
+| SEA | 43.4% | 52.0% | -8.7% |
+| PIT | 88.7% | 80.5% | +8.2% |
+| CAR | 74.8% | 83.0% | -8.2% |
+| GB | 24.7% | 32.0% | -7.3% |
+| DET | 92.0% | 85.5% | +6.5% |
 
 ## NBA — NBA: 2027 Champion
 Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate before the season; from about 40% of the season the model beat it on the title, not on conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| SA | 47.7% | 25.3% | +22.5% |
-| MEM | 10.7% | 0.7% | +10.0% |
-| MIN | 0.4% | 8.8% | -8.5% |
-| PHI | 1.8% | 9.2% | -7.4% |
-| NY | 2.2% | 6.2% | -4.0% |
-| OKC | 5.6% | 9.1% | -3.5% |
-| TOR | 0.3% | 3.0% | -2.7% |
-| LAL | 1.5% | 4.1% | -2.6% |
+| SA | 50.7% | 25.7% | +25.0% |
+| MIN | 0.3% | 8.6% | -8.3% |
+| PHI | 1.5% | 9.5% | -8.0% |
+| MEM | 8.1% | 0.6% | +7.5% |
+| BOS | 11.8% | 7.0% | +4.8% |
+| NY | 2.0% | 6.1% | -4.1% |
+| OKC | 5.0% | 8.9% | -3.9% |
+| LAL | 1.4% | 4.0% | -2.7% |
 
 ## NBA — NBA: 2027 Eastern Conference Champion
 Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate before the season; from about 40% of the season the model beat it on the title, not on conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| DET | 23.5% | 10.6% | +12.9% |
-| PHI | 10.1% | 22.7% | -12.6% |
-| BOS | 30.5% | 18.6% | +11.9% |
-| TOR | 2.3% | 7.6% | -5.3% |
-| NY | 11.4% | 16.6% | -5.2% |
-| IND | 0.3% | 3.8% | -3.5% |
-| MIA | 6.5% | 9.6% | -3.0% |
-| ATL | 7.7% | 4.9% | +2.8% |
+| BOS | 37.9% | 18.9% | +19.1% |
+| PHI | 8.8% | 23.0% | -14.2% |
+| DET | 21.6% | 10.7% | +10.9% |
+| NY | 10.4% | 15.8% | -5.4% |
+| TOR | 2.0% | 7.2% | -5.2% |
+| IND | 0.3% | 3.9% | -3.6% |
+| MIA | 5.8% | 9.2% | -3.4% |
+| CLE | 5.4% | 3.3% | +2.1% |
 
 ## NBA — NBA: 2027 Western Conference Champion
 Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate before the season; from about 40% of the season the model beat it on the title, not on conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| SA | 55.3% | 35.7% | +19.7% |
-| MEM | 14.5% | 2.4% | +12.1% |
-| MIN | 0.9% | 12.6% | -11.7% |
-| LAL | 2.8% | 6.9% | -4.2% |
-| GS | 0.0% | 3.7% | -3.6% |
-| OKC | 8.1% | 11.6% | -3.5% |
-| HOU | 10.2% | 13.6% | -3.4% |
-| DEN | 2.1% | 4.5% | -2.5% |
+| SA | 59.5% | 36.2% | +23.3% |
+| MIN | 0.9% | 12.4% | -11.6% |
+| MEM | 11.7% | 2.3% | +9.4% |
+| LAL | 2.6% | 7.5% | -4.9% |
+| HOU | 9.7% | 13.5% | -3.8% |
+| GS | 0.0% | 3.8% | -3.8% |
+| OKC | 7.6% | 10.9% | -3.3% |
+| DEN | 1.9% | 4.5% | -2.5% |
 
 ## NHL — NHL: 2027 Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| COL | 29.8% | 8.3% | +21.5% |
-| EDM | 3.1% | 12.2% | -9.1% |
-| TBL | 13.7% | 6.4% | +7.4% |
-| MIN | 3.2% | 9.3% | -6.1% |
-| FLA | 0.7% | 5.9% | -5.1% |
-| NJD | 1.2% | 5.9% | -4.7% |
-| MTL | 1.1% | 5.0% | -3.9% |
-| OTT | 6.3% | 3.5% | +2.8% |
+| COL | 29.1% | 8.3% | +20.8% |
+| EDM | 3.2% | 12.2% | -9.1% |
+| TBL | 14.1% | 6.4% | +7.7% |
+| MIN | 3.2% | 9.2% | -6.0% |
+| NJD | 1.2% | 6.3% | -5.1% |
+| FLA | 0.8% | 5.9% | -5.1% |
+| MTL | 1.2% | 5.0% | -3.8% |
+| OTT | 6.4% | 3.5% | +3.0% |
 
 ## NHL — NHL: 2027 Eastern Conference Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| TBL | 28.5% | 11.5% | +17.0% |
-| FLA | 2.5% | 17.0% | -14.5% |
-| OTT | 15.2% | 10.4% | +4.7% |
-| MTL | 3.3% | 7.1% | -3.8% |
-| CAR | 32.6% | 29.1% | +3.5% |
+| TBL | 28.7% | 11.6% | +17.0% |
+| FLA | 2.6% | 15.5% | -12.9% |
+| MTL | 3.3% | 8.2% | -4.9% |
+| OTT | 15.4% | 10.5% | +4.9% |
 | BOS | 1.5% | 4.7% | -3.1% |
+| CAR | 31.9% | 29.4% | +2.5% |
 | PIT | 1.4% | 3.8% | -2.4% |
-| NYI | 1.0% | 2.9% | -1.8% |
+| NYI | 1.2% | 2.9% | -1.7% |
 
 ## NHL — NHL: 2027 Western Conference Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| COL | 56.0% | 20.2% | +35.8% |
-| MIN | 8.9% | 24.5% | -15.6% |
-| EDM | 9.0% | 22.6% | -13.6% |
-| SJS | 0.1% | 2.8% | -2.7% |
-| UTA | 4.1% | 6.1% | -2.1% |
-| STL | 1.2% | 2.9% | -1.7% |
-| LAK | 3.9% | 3.0% | +0.9% |
-| DAL | 14.8% | 15.3% | -0.5% |
+| COL | 55.0% | 19.9% | +35.1% |
+| MIN | 8.9% | 24.1% | -15.2% |
+| EDM | 9.1% | 21.7% | -12.6% |
+| STL | 1.3% | 5.4% | -4.0% |
+| SJS | 0.1% | 2.7% | -2.6% |
+| UTA | 4.0% | 6.0% | -2.0% |
+| LAK | 4.1% | 2.8% | +1.3% |
+| DAL | 15.4% | 15.0% | +0.3% |
 
 ## NHL — Which teams will make the NHL Playoffs?
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| UTA | 44.9% | 69.5% | -24.6% |
-| MTL | 50.3% | 70.5% | -20.2% |
-| FLA | 73.0% | 86.0% | -13.0% |
-| SJS | 2.8% | 14.0% | -11.2% |
-| BOS | 72.1% | 61.0% | +11.1% |
-| NSH | 63.2% | 54.0% | +9.2% |
-| SEA | 34.4% | 25.5% | +8.9% |
-| LAK | 44.4% | 53.0% | -8.6% |
+| UTA | 43.5% | 67.0% | -23.5% |
+| MTL | 46.3% | 68.0% | -21.7% |
+| SJS | 2.5% | 13.0% | -10.5% |
+| SEA | 32.3% | 22.5% | +9.8% |
+| NSH | 55.3% | 47.0% | +8.3% |
+| OTT | 96.5% | 89.0% | +7.5% |
+| COL | 99.3% | 92.7% | +6.6% |
+| BOS | 65.9% | 59.5% | +6.4% |
