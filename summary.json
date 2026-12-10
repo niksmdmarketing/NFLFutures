@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-10T19:02:27+00:00",
- "last_attempt_at": "2026-12-10T19:02:27+00:00",
+ "generated_at": "2026-12-10T22:02:54+00:00",
+ "last_attempt_at": "2026-12-10T22:02:54+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-10T19:02:27+00:00",
- "report_first_seen_at": "2026-12-10T19:02:27+00:00",
+ "last_success_at": "2026-12-10T22:02:54+00:00",
+ "report_first_seen_at": "2026-12-10T22:02:54+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -83,7 +83,7 @@
   "2026-12-14"
  ],
  "status_counts": {
-  "No game status": 263,
+  "No game status": 264,
   "Out": 4,
   "Questionable": 1
  },
@@ -944,7 +944,7 @@
    "player": "Andrew Ogletree",
    "position": "TE",
    "injury": null,
-   "practice_status": "Full Participation in Practice",
+   "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/andrew-ogletree/"
   },
@@ -967,6 +967,16 @@
    "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/charvarius-ward/"
+  },
+  {
+   "team": "IND",
+   "player_id": "grover-stewart",
+   "player": "Grover Stewart",
+   "position": "DT",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/grover-stewart/"
   },
   {
    "team": "IND",
@@ -1004,7 +1014,7 @@
    "player": "Seth McGowan",
    "position": "RB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/seth-mcgowan/"
   },
@@ -2771,6 +2781,81 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-12-10T22:02:54+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "IND",
+   "player_id": "seth-mcgowan",
+   "kind": "updated",
+   "before": {
+    "team": "IND",
+    "player_id": "seth-mcgowan",
+    "player": "Seth McGowan",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/seth-mcgowan/"
+   },
+   "after": {
+    "team": "IND",
+    "player_id": "seth-mcgowan",
+    "player": "Seth McGowan",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/seth-mcgowan/"
+   }
+  },
+  {
+   "observed_at": "2026-12-10T22:02:54+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "IND",
+   "player_id": "grover-stewart",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "IND",
+    "player_id": "grover-stewart",
+    "player": "Grover Stewart",
+    "position": "DT",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/grover-stewart/"
+   }
+  },
+  {
+   "observed_at": "2026-12-10T22:02:54+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "IND",
+   "player_id": "andrew-ogletree",
+   "kind": "updated",
+   "before": {
+    "team": "IND",
+    "player_id": "andrew-ogletree",
+    "player": "Andrew Ogletree",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/andrew-ogletree/"
+   },
+   "after": {
+    "team": "IND",
+    "player_id": "andrew-ogletree",
+    "player": "Andrew Ogletree",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/andrew-ogletree/"
+   }
+  },
+  {
    "observed_at": "2026-12-10T19:02:27+00:00",
    "season": 2026,
    "week": 14,
@@ -3472,67 +3557,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/nikko-remigio/"
    }
-  },
-  {
-   "observed_at": "2026-12-10T19:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "HOU",
-   "player_id": "kayden-mcdonald",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "HOU",
-    "player_id": "kayden-mcdonald",
-    "player": "Kayden McDonald",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/kayden-mcdonald/"
-   }
-  },
-  {
-   "observed_at": "2026-12-10T19:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "HOU",
-   "player_id": "kamari-lassiter",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "HOU",
-    "player_id": "kamari-lassiter",
-    "player": "Kamari Lassiter",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/kamari-lassiter/"
-   }
-  },
-  {
-   "observed_at": "2026-12-10T19:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "HOU",
-   "player_id": "jake-hansen",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "HOU",
-    "player_id": "jake-hansen",
-    "player": "Jake Hansen",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jake-hansen/"
-   }
   }
  ],
- "distinct_reports": 75,
- "checks": 607,
+ "distinct_reports": 76,
+ "checks": 608,
  "failed_checks": 0,
  "warnings": [
   "2 team(s) playing this week are not on the report yet (JAX, PIT). Teams usually appear as their game approaches; absence does not mean healthy."
