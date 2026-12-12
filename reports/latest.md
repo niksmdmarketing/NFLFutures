@@ -1,4 +1,4 @@
-# Model vs Polymarket — 2026-12-11
+# Model vs Polymarket — 2026-12-12
 
 Private scorecard. Not betting advice; the model never uses these prices.
 
@@ -143,95 +143,95 @@ Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate be
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| SA | 50.7% | 25.7% | +25.0% |
-| MIN | 0.3% | 8.6% | -8.3% |
-| PHI | 1.5% | 9.5% | -8.0% |
-| MEM | 8.1% | 0.6% | +7.5% |
-| BOS | 11.8% | 7.0% | +4.8% |
-| NY | 2.0% | 6.1% | -4.1% |
-| OKC | 5.0% | 8.9% | -3.9% |
-| LAL | 1.4% | 4.0% | -2.7% |
+| SA | 51.5% | 25.7% | +25.8% |
+| MIN | 0.2% | 8.6% | -8.4% |
+| PHI | 1.2% | 9.5% | -8.3% |
+| MEM | 7.9% | 0.6% | +7.3% |
+| BOS | 11.4% | 7.0% | +4.4% |
+| NY | 1.7% | 6.1% | -4.4% |
+| OKC | 5.7% | 8.9% | -3.2% |
+| DET | 6.4% | 3.5% | +2.9% |
 
 ## NBA — NBA: 2027 Eastern Conference Champion
 Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate before the season; from about 40% of the season the model beat it on the title, not on conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| BOS | 37.9% | 18.9% | +19.1% |
-| PHI | 8.8% | 23.0% | -14.2% |
-| DET | 21.6% | 10.7% | +10.9% |
-| NY | 10.4% | 15.8% | -5.4% |
-| TOR | 2.0% | 7.2% | -5.2% |
-| IND | 0.3% | 3.9% | -3.6% |
-| MIA | 5.8% | 9.2% | -3.4% |
-| CLE | 5.4% | 3.3% | +2.1% |
+| BOS | 37.3% | 18.9% | +18.4% |
+| PHI | 6.9% | 23.0% | -16.1% |
+| DET | 24.4% | 10.7% | +13.7% |
+| NY | 9.3% | 15.8% | -6.5% |
+| TOR | 1.9% | 7.2% | -5.3% |
+| IND | 0.2% | 3.9% | -3.7% |
+| MIA | 10.3% | 9.2% | +1.1% |
+| ORL | 1.0% | 1.9% | -0.9% |
 
 ## NBA — NBA: 2027 Western Conference Champion
 Back-test vs Polymarket (2024-25, 2025-26): the market was much more accurate before the season; from about 40% of the season the model beat it on the title, not on conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| SA | 59.5% | 36.2% | +23.3% |
-| MIN | 0.9% | 12.4% | -11.6% |
-| MEM | 11.7% | 2.3% | +9.4% |
-| LAL | 2.6% | 7.5% | -4.9% |
-| HOU | 9.7% | 13.5% | -3.8% |
-| GS | 0.0% | 3.8% | -3.8% |
-| OKC | 7.6% | 10.9% | -3.3% |
-| DEN | 1.9% | 4.5% | -2.5% |
+| SA | 60.9% | 36.2% | +24.6% |
+| MIN | 0.6% | 12.4% | -11.8% |
+| MEM | 11.5% | 2.3% | +9.2% |
+| LAL | 2.7% | 7.5% | -4.8% |
+| GS | 0.1% | 3.8% | -3.8% |
+| HOU | 10.3% | 13.5% | -3.2% |
+| DEN | 1.4% | 4.5% | -3.1% |
+| OKC | 8.6% | 10.9% | -2.3% |
 
 ## NHL — NHL: 2027 Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| COL | 29.8% | 8.3% | +21.5% |
-| EDM | 3.2% | 12.2% | -9.0% |
-| TBL | 13.8% | 6.4% | +7.5% |
+| COL | 29.6% | 8.3% | +21.3% |
+| EDM | 3.3% | 12.2% | -8.9% |
+| TBL | 13.4% | 6.4% | +7.0% |
 | MIN | 3.3% | 9.2% | -5.9% |
-| FLA | 0.7% | 5.9% | -5.2% |
-| NJD | 1.1% | 6.3% | -5.1% |
-| MTL | 1.0% | 5.0% | -4.0% |
-| OTT | 6.7% | 3.5% | +3.2% |
+| FLA | 0.8% | 5.9% | -5.1% |
+| NJD | 1.2% | 6.3% | -5.0% |
+| MTL | 1.1% | 5.0% | -4.0% |
+| OTT | 6.6% | 3.5% | +3.1% |
 
 ## NHL — NHL: 2027 Eastern Conference Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| TBL | 28.5% | 11.6% | +16.9% |
-| FLA | 2.6% | 15.5% | -13.0% |
-| OTT | 15.7% | 10.5% | +5.2% |
-| MTL | 3.3% | 8.2% | -4.9% |
+| TBL | 28.0% | 11.6% | +16.4% |
+| FLA | 2.7% | 15.5% | -12.8% |
+| OTT | 16.0% | 10.5% | +5.5% |
+| MTL | 3.0% | 8.2% | -5.2% |
 | BOS | 1.4% | 4.7% | -3.2% |
-| CAR | 32.2% | 29.4% | +2.8% |
-| PIT | 1.4% | 3.8% | -2.4% |
-| NYI | 1.2% | 2.9% | -1.7% |
+| PIT | 1.3% | 3.8% | -2.5% |
+| CAR | 31.7% | 29.4% | +2.3% |
+| WSH | 8.9% | 6.7% | +2.3% |
 
 ## NHL — NHL: 2027 Western Conference Champion
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| COL | 55.3% | 19.9% | +35.5% |
-| MIN | 8.7% | 24.1% | -15.4% |
-| EDM | 9.4% | 21.7% | -12.2% |
+| COL | 55.0% | 19.9% | +35.1% |
+| MIN | 8.8% | 24.1% | -15.3% |
+| EDM | 9.5% | 21.7% | -12.2% |
 | STL | 1.2% | 5.4% | -4.1% |
-| SJS | 0.1% | 2.7% | -2.6% |
-| UTA | 4.0% | 6.0% | -2.0% |
-| LAK | 3.9% | 2.8% | +1.2% |
-| WPG | 2.3% | 2.5% | -0.2% |
+| SJS | 0.0% | 2.7% | -2.7% |
+| UTA | 4.3% | 6.0% | -1.8% |
+| LAK | 4.1% | 2.8% | +1.3% |
+| WPG | 2.2% | 2.5% | -0.2% |
 
 ## NHL — Which teams will make the NHL Playoffs?
 Back-test vs Polymarket (2025-26): the market was slightly more accurate before the season; after about 20 games the model was more accurate on the Cup and conferences.
 
 | Team | Model | Market | Gap |
 |---|---|---|---|
-| MTL | 44.6% | 68.0% | -23.4% |
-| UTA | 46.5% | 67.0% | -20.5% |
-| BOS | 73.5% | 59.5% | +14.0% |
-| NSH | 61.0% | 47.0% | +14.0% |
-| CBJ | 29.4% | 18.0% | +11.4% |
-| SJS | 2.3% | 13.0% | -10.7% |
-| OTT | 97.9% | 89.0% | +8.9% |
-| COL | 99.1% | 92.7% | +6.4% |
+| MTL | 43.6% | 68.0% | -24.4% |
+| UTA | 48.0% | 67.0% | -19.0% |
+| NSH | 60.7% | 47.0% | +13.7% |
+| BOS | 72.8% | 59.5% | +13.3% |
+| SJS | 2.0% | 13.0% | -11.0% |
+| CBJ | 27.2% | 18.0% | +9.2% |
+| WSH | 71.2% | 62.5% | +8.7% |
+| OTT | 97.6% | 89.0% | +8.6% |
