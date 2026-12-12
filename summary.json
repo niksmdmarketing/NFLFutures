@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-12T01:09:36+00:00",
- "last_attempt_at": "2026-12-12T01:09:36+00:00",
+ "generated_at": "2026-12-12T06:02:59+00:00",
+ "last_attempt_at": "2026-12-12T06:02:59+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-12T01:09:36+00:00",
- "report_first_seen_at": "2026-12-12T01:09:36+00:00",
+ "last_success_at": "2026-12-12T06:02:59+00:00",
+ "report_first_seen_at": "2026-12-12T06:02:59+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -83,8 +83,8 @@
  ],
  "status_counts": {
   "Out": 51,
-  "No game status": 211,
-  "Questionable": 61,
+  "No game status": 212,
+  "Questionable": 60,
   "Doubtful": 6
  },
  "rows": [
@@ -2203,9 +2203,9 @@
    "player_id": "colton-hood",
    "player": "Colton Hood",
    "position": "CB",
-   "injury": "Concussion",
+   "injury": null,
    "practice_status": "Full Participation in Practice",
-   "game_status": "Questionable",
+   "game_status": null,
    "player_url": "https://www.nfl.com/players/colton-hood/"
   },
   {
@@ -3381,6 +3381,34 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-12-12T06:02:59+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "NYG",
+   "player_id": "colton-hood",
+   "kind": "updated",
+   "before": {
+    "team": "NYG",
+    "player_id": "colton-hood",
+    "player": "Colton Hood",
+    "position": "CB",
+    "injury": "Concussion",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/colton-hood/"
+   },
+   "after": {
+    "team": "NYG",
+    "player_id": "colton-hood",
+    "player": "Colton Hood",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/colton-hood/"
+   }
+  },
+  {
    "observed_at": "2026-12-12T01:09:36+00:00",
    "season": 2026,
    "week": 14,
@@ -4444,38 +4472,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/rico-dowdle/"
    }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PIT",
-   "player_id": "jack-sawyer",
-   "kind": "updated",
-   "before": {
-    "team": "PIT",
-    "player_id": "jack-sawyer",
-    "player": "Jack Sawyer",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jack-sawyer/"
-   },
-   "after": {
-    "team": "PIT",
-    "player_id": "jack-sawyer",
-    "player": "Jack Sawyer",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jack-sawyer/"
-   }
   }
  ],
- "distinct_reports": 80,
- "checks": 616,
+ "distinct_reports": 81,
+ "checks": 617,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
