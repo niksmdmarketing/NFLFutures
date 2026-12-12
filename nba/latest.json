@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-12T1306Z",
-"feed_timestamp": "2026-12-12T13:06:15Z",
+"collected_utc": "2026-12-12T1906Z",
+"feed_timestamp": "2026-12-12T19:06:48Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -94,6 +94,12 @@
 "injury": "Right Foot Surgery"
 },
 {
+"athlete_id": "6442",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Thumb Not Specified"
+},
+{
 "athlete_id": "5279129",
 "status": "Out",
 "return_date": "2026-12-14",
@@ -155,9 +161,9 @@
 },
 {
 "athlete_id": "6589",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
-"injury": "Not Specified Neck Not Specified"
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Right Shoulder Not Specified"
 },
 {
 "athlete_id": "6430",
@@ -239,8 +245,8 @@
 },
 {
 "athlete_id": "4601025",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Ankle"
 },
 {
@@ -292,16 +298,16 @@
 "injury": "Left Ankle Sprain"
 },
 {
+"athlete_id": "4432847",
+"status": "Day-To-Day",
+"return_date": "2026-12-12",
+"injury": "Left Wrist Bruise"
+},
+{
 "athlete_id": "4683634",
 "status": "Out",
 "return_date": "2026-12-13",
 "injury": "Left Foot"
-},
-{
-"athlete_id": "4683742",
-"status": "Day-To-Day",
-"return_date": "2026-12-11",
-"injury": "Right Knee"
 },
 {
 "athlete_id": "4997538",
@@ -360,7 +366,7 @@
 {
 "athlete_id": "4593034",
 "status": "Day-To-Day",
-"return_date": "2026-12-12",
+"return_date": "2026-12-13",
 "injury": "Left Thumb Sprain"
 },
 {
@@ -520,10 +526,10 @@
 "injury": "Left Calf Strain"
 },
 {
-"athlete_id": "5105841",
-"status": "Suspension",
+"athlete_id": "4278129",
+"status": "Day-To-Day",
 "return_date": "2026-12-12",
-"injury": "Suspension"
+"injury": "Achilles"
 },
 {
 "athlete_id": "4606840",
@@ -681,6 +687,15 @@
 "updated": "2026-12-07T15:11Z"
 },
 {
+"athlete_id": "6442",
+"name": "Kyrie Irving",
+"team_name": "Dallas Mavericks",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Thumb Not Specified",
+"updated": "2026-12-12T18:25Z"
+},
+{
 "athlete_id": "5279129",
 "name": "Sergio de Larrea",
 "team_name": "Dallas Mavericks",
@@ -768,16 +783,16 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-12",
 "injury": "Not Specified Back Spasms",
-"updated": "2026-12-11T18:39Z"
+"updated": "2026-12-12T17:50Z"
 },
 {
 "athlete_id": "6589",
 "name": "Draymond Green",
 "team_name": "Golden State Warriors",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
-"injury": "Not Specified Neck Not Specified",
-"updated": "2026-12-11T18:33Z"
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Right Shoulder Not Specified",
+"updated": "2026-12-12T17:43Z"
 },
 {
 "athlete_id": "6430",
@@ -900,10 +915,10 @@
 "athlete_id": "4601025",
 "name": "Pelle Larsson",
 "team_name": "Miami Heat",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Ankle",
-"updated": "2026-12-11T21:52Z"
+"updated": "2026-12-12T17:58Z"
 },
 {
 "athlete_id": "4277843",
@@ -978,6 +993,15 @@
 "updated": "2026-12-11T23:40Z"
 },
 {
+"athlete_id": "4432847",
+"name": "Terrence Shannon Jr.",
+"team_name": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"return_date": "2026-12-12",
+"injury": "Left Wrist Bruise",
+"updated": "2026-12-12T18:10Z"
+},
+{
 "athlete_id": "4683634",
 "name": "Bennedict Mathurin",
 "team_name": "New Orleans Pelicans",
@@ -985,15 +1009,6 @@
 "return_date": "2026-12-13",
 "injury": "Left Foot",
 "updated": "2026-12-10T23:34Z"
-},
-{
-"athlete_id": "4683742",
-"name": "Julian Reese",
-"team_name": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"return_date": "2026-12-11",
-"injury": "Right Knee",
-"updated": "2026-11-25T16:11Z"
 },
 {
 "athlete_id": "4997538",
@@ -1081,7 +1096,7 @@
 "name": "Alex Morales",
 "team_name": "Orlando Magic",
 "status": "Day-To-Day",
-"return_date": "2026-12-12",
+"return_date": "2026-12-13",
 "injury": "Left Thumb Sprain",
 "updated": "2026-12-11T22:36Z"
 },
@@ -1155,7 +1170,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-12",
 "injury": "Back",
-"updated": "2026-12-12T13:01Z"
+"updated": "2026-12-12T18:33Z"
 },
 {
 "athlete_id": "4701232",
@@ -1272,7 +1287,7 @@
 "status": "Out",
 "return_date": "2026-12-22",
 "injury": "Left Knee Inflammation",
-"updated": "2026-12-11T04:28Z"
+"updated": "2026-12-12T17:10Z"
 },
 {
 "athlete_id": "4431684",
@@ -1320,13 +1335,13 @@
 "updated": "2026-12-12T00:14Z"
 },
 {
-"athlete_id": "5105841",
-"name": "Felix Okpara",
+"athlete_id": "4278129",
+"name": "Deandre Ayton",
 "team_name": "Washington Wizards",
-"status": "Suspension",
+"status": "Day-To-Day",
 "return_date": "2026-12-12",
-"injury": "Suspension",
-"updated": "2026-11-29T22:24Z"
+"injury": "Achilles",
+"updated": "2026-12-12T17:33Z"
 },
 {
 "athlete_id": "4606840",
