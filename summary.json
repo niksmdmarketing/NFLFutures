@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-11T23:37:01+00:00",
- "last_attempt_at": "2026-12-11T23:37:01+00:00",
+ "generated_at": "2026-12-12T01:09:36+00:00",
+ "last_attempt_at": "2026-12-12T01:09:36+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-11T23:37:01+00:00",
- "report_first_seen_at": "2026-12-11T22:02:27+00:00",
+ "last_success_at": "2026-12-12T01:09:36+00:00",
+ "report_first_seen_at": "2026-12-12T01:09:36+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -83,9 +83,9 @@
  ],
  "status_counts": {
   "Out": 51,
-  "No game status": 215,
-  "Questionable": 58,
-  "Doubtful": 5
+  "No game status": 211,
+  "Questionable": 61,
+  "Doubtful": 6
  },
  "rows": [
   {
@@ -1465,7 +1465,7 @@
    "position": "CB",
    "injury": "Hamstring",
    "practice_status": "Limited Participation in Practice",
-   "game_status": "Questionable",
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/josh-wallace/"
   },
   {
@@ -2903,9 +2903,9 @@
    "player_id": "deebo-samuel",
    "player": "Deebo Samuel Sr.",
    "position": "WR",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/deebo-samuel/"
   },
   {
@@ -2913,9 +2913,9 @@
    "player_id": "dominick-puni",
    "player": "Dominick Puni",
    "position": "G",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Knee",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/dominick-puni/"
   },
   {
@@ -2954,7 +2954,7 @@
    "player": "Mac Jones",
    "position": "QB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/mac-jones/"
   },
@@ -2963,9 +2963,9 @@
    "player_id": "mike-evans",
    "player": "Mike Evans",
    "position": "WR",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Achilles",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/mike-evans/"
   },
   {
@@ -2993,9 +2993,9 @@
    "player_id": "upton-stout",
    "player": "Upton Stout",
    "position": "CB",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/upton-stout/"
   },
   {
@@ -3380,6 +3380,174 @@
   }
  ],
  "recent_changes": [
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "SF",
+   "player_id": "upton-stout",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "upton-stout",
+    "player": "Upton Stout",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/upton-stout/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "upton-stout",
+    "player": "Upton Stout",
+    "position": "CB",
+    "injury": "Shoulder",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/upton-stout/"
+   }
+  },
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "SF",
+   "player_id": "mike-evans",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "mike-evans",
+    "player": "Mike Evans",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mike-evans/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "mike-evans",
+    "player": "Mike Evans",
+    "position": "WR",
+    "injury": "Achilles",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/mike-evans/"
+   }
+  },
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "SF",
+   "player_id": "mac-jones",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "mac-jones",
+    "player": "Mac Jones",
+    "position": "QB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mac-jones/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "mac-jones",
+    "player": "Mac Jones",
+    "position": "QB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mac-jones/"
+   }
+  },
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "SF",
+   "player_id": "dominick-puni",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "dominick-puni",
+    "player": "Dominick Puni",
+    "position": "G",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/dominick-puni/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "dominick-puni",
+    "player": "Dominick Puni",
+    "position": "G",
+    "injury": "Knee",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/dominick-puni/"
+   }
+  },
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "SF",
+   "player_id": "deebo-samuel",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "deebo-samuel",
+    "player": "Deebo Samuel Sr.",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/deebo-samuel/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "deebo-samuel",
+    "player": "Deebo Samuel Sr.",
+    "position": "WR",
+    "injury": "Shoulder",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/deebo-samuel/"
+   }
+  },
+  {
+   "observed_at": "2026-12-12T01:09:36+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "LA",
+   "player_id": "josh-wallace",
+   "kind": "updated",
+   "before": {
+    "team": "LA",
+    "player_id": "josh-wallace",
+    "player": "Josh Wallace",
+    "position": "CB",
+    "injury": "Hamstring",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/josh-wallace/"
+   },
+   "after": {
+    "team": "LA",
+    "player_id": "josh-wallace",
+    "player": "Josh Wallace",
+    "position": "CB",
+    "injury": "Hamstring",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Doubtful",
+    "player_url": "https://www.nfl.com/players/josh-wallace/"
+   }
+  },
   {
    "observed_at": "2026-12-11T22:02:27+00:00",
    "season": 2026,
@@ -4304,169 +4472,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/jack-sawyer/"
    }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PIT",
-   "player_id": "donte-kent",
-   "kind": "updated",
-   "before": {
-    "team": "PIT",
-    "player_id": "donte-kent",
-    "player": "Donte Kent",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/donte-kent/"
-   },
-   "after": {
-    "team": "PIT",
-    "player_id": "donte-kent",
-    "player": "Donte Kent",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/donte-kent/"
-   }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PIT",
-   "player_id": "darnell-washington",
-   "kind": "updated",
-   "before": {
-    "team": "PIT",
-    "player_id": "darnell-washington",
-    "player": "Darnell Washington",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darnell-washington/"
-   },
-   "after": {
-    "team": "PIT",
-    "player_id": "darnell-washington",
-    "player": "Darnell Washington",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darnell-washington/"
-   }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PIT",
-   "player_id": "cameron-heyward",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "cameron-heyward",
-    "player": "Cameron Heyward",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cameron-heyward/"
-   }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PHI",
-   "player_id": "tariq-woolen",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "tariq-woolen",
-    "player": "Riq Woolen",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/tariq-woolen/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "tariq-woolen",
-    "player": "Riq Woolen",
-    "position": "CB",
-    "injury": "Quadricep",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/tariq-woolen/"
-   }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PHI",
-   "player_id": "tank-bigsby",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "tank-bigsby",
-    "player": "Tank Bigsby",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/tank-bigsby/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "tank-bigsby",
-    "player": "Tank Bigsby",
-    "position": "RB",
-    "injury": "Abdomen",
-    "practice_status": "Full Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/tank-bigsby/"
-   }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "PHI",
-   "player_id": "quinyon-mitchell",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "quinyon-mitchell",
-    "player": "Quinyon Mitchell",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/quinyon-mitchell/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "quinyon-mitchell",
-    "player": "Quinyon Mitchell",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/quinyon-mitchell/"
-   }
   }
  ],
- "distinct_reports": 79,
- "checks": 615,
+ "distinct_reports": 80,
+ "checks": 616,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
