@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-13T0606Z",
-"feed_timestamp": "2026-12-13T06:06:49Z",
+"collected_utc": "2026-12-13T1906Z",
+"feed_timestamp": "2026-12-13T19:06:08Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -23,7 +23,7 @@
 },
 {
 "athlete_id": "4701230",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Ankle Not Specified"
 },
@@ -41,15 +41,21 @@
 },
 {
 "athlete_id": "4397424",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Rest"
 },
 {
 "athlete_id": "4251",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Rest"
+},
+{
+"athlete_id": "4066354",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Personal"
 },
 {
 "athlete_id": "4702670",
@@ -83,8 +89,8 @@
 },
 {
 "athlete_id": "5044385",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Illness"
 },
 {
@@ -110,6 +116,12 @@
 "status": "Out",
 "return_date": "2026-12-22",
 "injury": "Right Foot Surgery"
+},
+{
+"athlete_id": "5105806",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Right Knee"
 },
 {
 "athlete_id": "6442",
@@ -144,7 +156,7 @@
 {
 "athlete_id": "4433621",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -194,6 +206,12 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Left Knee"
+},
+{
+"athlete_id": "5157066",
+"status": "Out",
+"return_date": "2026-12-16",
+"injury": "Knee"
 },
 {
 "athlete_id": "4592829",
@@ -371,7 +389,7 @@
 },
 {
 "athlete_id": "4566434",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Ankle Sprain"
 },
@@ -582,10 +600,10 @@
 "athlete_id": "4701230",
 "name": "Jalen Johnson",
 "team_name": "Atlanta Hawks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Ankle Not Specified",
-"updated": "2026-12-13T04:08Z"
+"updated": "2026-12-13T15:52Z"
 },
 {
 "athlete_id": "4397020",
@@ -609,19 +627,28 @@
 "athlete_id": "4397424",
 "name": "Neemias Queta",
 "team_name": "Boston Celtics",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Rest",
-"updated": "2026-12-12T21:16Z"
+"updated": "2026-12-13T18:50Z"
 },
 {
 "athlete_id": "4251",
 "name": "Paul George",
 "team_name": "Boston Celtics",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Rest",
-"updated": "2026-12-12T21:20Z"
+"updated": "2026-12-13T18:54Z"
+},
+{
+"athlete_id": "4066354",
+"name": "Payton Pritchard",
+"team_name": "Boston Celtics",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Personal",
+"updated": "2026-12-13T15:25Z"
 },
 {
 "athlete_id": "4702670",
@@ -672,10 +699,10 @@
 "athlete_id": "5044385",
 "name": "Leonard Miller",
 "team_name": "Chicago Bulls",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Illness",
-"updated": "2026-12-12T20:40Z"
+"updated": "2026-12-13T18:07Z"
 },
 {
 "athlete_id": "2595516",
@@ -712,6 +739,15 @@
 "return_date": "2026-12-22",
 "injury": "Right Foot Surgery",
 "updated": "2026-12-07T15:11Z"
+},
+{
+"athlete_id": "5105806",
+"name": "Jett Howard",
+"team_name": "Dallas Mavericks",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Right Knee",
+"updated": "2026-12-13T16:32Z"
 },
 {
 "athlete_id": "6442",
@@ -763,7 +799,7 @@
 "name": "Jalen Duren",
 "team_name": "Detroit Pistons",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-12T21:40Z"
 },
@@ -838,6 +874,15 @@
 "return_date": "2027-01-02",
 "injury": "Left Knee",
 "updated": "2026-10-28T21:41Z"
+},
+{
+"athlete_id": "5157066",
+"name": "Johnny Furphy",
+"team_name": "Indiana Pacers",
+"status": "Out",
+"return_date": "2026-12-16",
+"injury": "Knee",
+"updated": "2026-12-13T16:16Z"
 },
 {
 "athlete_id": "4592829",
@@ -1104,10 +1149,10 @@
 "athlete_id": "4566434",
 "name": "Franz Wagner",
 "team_name": "Orlando Magic",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-13T02:33Z"
+"updated": "2026-12-13T15:52Z"
 },
 {
 "athlete_id": "5107251",
@@ -1179,7 +1224,7 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Back",
-"updated": "2026-12-13T05:00Z"
+"updated": "2026-12-13T18:50Z"
 },
 {
 "athlete_id": "4701232",
