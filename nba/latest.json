@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-13T0106Z",
-"feed_timestamp": "2026-12-13T01:06:13Z",
+"collected_utc": "2026-12-13T0606Z",
+"feed_timestamp": "2026-12-13T06:06:49Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -20,6 +20,12 @@
 "status": "Out",
 "return_date": "2027-07-01",
 "injury": "Right Knee"
+},
+{
+"athlete_id": "4701230",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Not Specified"
 },
 {
 "athlete_id": "4397020",
@@ -52,12 +58,6 @@
 "injury": "Right Ankle Sprain"
 },
 {
-"athlete_id": "4277956",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Not Injury Related"
-},
-{
 "athlete_id": "3150844",
 "status": "Out",
 "return_date": "2026-12-18",
@@ -68,12 +68,6 @@
 "status": "Out",
 "return_date": "2027-01-27",
 "injury": "Right Hamstring Strain"
-},
-{
-"athlete_id": "4397688",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Undisclosed"
 },
 {
 "athlete_id": "5061575",
@@ -305,8 +299,8 @@
 },
 {
 "athlete_id": "5279133",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Knee Soreness"
 },
 {
@@ -376,6 +370,12 @@
 "injury": "Left Thumb Sprain"
 },
 {
+"athlete_id": "4566434",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Sprain"
+},
+{
 "athlete_id": "5107251",
 "status": "Out",
 "return_date": "2027-01-01",
@@ -419,8 +419,8 @@
 },
 {
 "athlete_id": "3913174",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Back"
 },
 {
@@ -432,7 +432,7 @@
 {
 "athlete_id": "6606",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-15",
 "injury": "Right Calf Soreness"
 },
 {
@@ -460,10 +460,10 @@
 "injury": "Right Achilles Surgery"
 },
 {
-"athlete_id": "3064440",
-"status": "Out",
-"return_date": "2026-12-16",
-"injury": "Right Knee Soreness"
+"athlete_id": "4594327",
+"status": "Day-To-Day",
+"return_date": "2026-12-13",
+"injury": "Left Ankle"
 },
 {
 "athlete_id": "4066259",
@@ -532,18 +532,6 @@
 "injury": "Right Ankle Sprain"
 },
 {
-"athlete_id": "3102530",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
-"injury": "Illness"
-},
-{
-"athlete_id": "3133602",
-"status": "Out",
-"return_date": "2026-12-12",
-"injury": "Left Calf Strain"
-},
-{
 "athlete_id": "4606840",
 "status": "Out",
 "return_date": "2027-04-02",
@@ -591,6 +579,15 @@
 "updated": "2026-09-21T19:50Z"
 },
 {
+"athlete_id": "4701230",
+"name": "Jalen Johnson",
+"team_name": "Atlanta Hawks",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Not Specified",
+"updated": "2026-12-13T04:08Z"
+},
+{
 "athlete_id": "4397020",
 "name": "Luguentz Dort",
 "team_name": "Atlanta Hawks",
@@ -636,15 +633,6 @@
 "updated": "2026-12-12T21:49Z"
 },
 {
-"athlete_id": "4277956",
-"name": "Jordan Poole",
-"team_name": "Brooklyn Nets",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Not Injury Related",
-"updated": "2026-12-12T21:59Z"
-},
-{
 "athlete_id": "3150844",
 "name": "Moritz Wagner",
 "team_name": "Brooklyn Nets",
@@ -661,15 +649,6 @@
 "return_date": "2027-01-27",
 "injury": "Right Hamstring Strain",
 "updated": "2026-11-23T15:22Z"
-},
-{
-"athlete_id": "4397688",
-"name": "Trey Murphy III",
-"team_name": "Brooklyn Nets",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Undisclosed",
-"updated": "2026-12-12T21:53Z"
 },
 {
 "athlete_id": "5061575",
@@ -1017,10 +996,10 @@
 "athlete_id": "5279133",
 "name": "Joan Beringer",
 "team_name": "Minnesota Timberwolves",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Left Knee Soreness",
-"updated": "2026-12-12T00:11Z"
+"updated": "2026-12-13T01:15Z"
 },
 {
 "athlete_id": "4432816",
@@ -1122,6 +1101,15 @@
 "updated": "2026-12-12T23:04Z"
 },
 {
+"athlete_id": "4566434",
+"name": "Franz Wagner",
+"team_name": "Orlando Magic",
+"status": "Out",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-13T02:33Z"
+},
+{
 "athlete_id": "5107251",
 "name": "Izaiyah Nelson",
 "team_name": "Orlando Magic",
@@ -1188,10 +1176,10 @@
 "athlete_id": "3913174",
 "name": "Luke Kennard",
 "team_name": "Phoenix Suns",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
+"status": "Out",
+"return_date": "2026-12-14",
 "injury": "Back",
-"updated": "2026-12-13T00:43Z"
+"updated": "2026-12-13T05:00Z"
 },
 {
 "athlete_id": "4701232",
@@ -1207,9 +1195,9 @@
 "name": "Damian Lillard",
 "team_name": "Portland Trail Blazers",
 "status": "Out",
-"return_date": "2026-12-12",
+"return_date": "2026-12-15",
 "injury": "Right Calf Soreness",
-"updated": "2026-12-12T01:16Z"
+"updated": "2026-12-13T01:56Z"
 },
 {
 "athlete_id": "3995",
@@ -1248,13 +1236,13 @@
 "updated": "2026-10-21T04:22Z"
 },
 {
-"athlete_id": "3064440",
-"name": "Zach LaVine",
+"athlete_id": "4594327",
+"name": "Keegan Murray",
 "team_name": "Sacramento Kings",
-"status": "Out",
-"return_date": "2026-12-16",
-"injury": "Right Knee Soreness",
-"updated": "2026-12-02T22:46Z"
+"status": "Day-To-Day",
+"return_date": "2026-12-13",
+"injury": "Left Ankle",
+"updated": "2026-12-13T01:11Z"
 },
 {
 "athlete_id": "4066259",
@@ -1354,24 +1342,6 @@
 "return_date": "2026-12-16",
 "injury": "Right Ankle Sprain",
 "updated": "2026-12-05T21:34Z"
-},
-{
-"athlete_id": "3102530",
-"name": "Jusuf Nurkic",
-"team_name": "Utah Jazz",
-"status": "Day-To-Day",
-"return_date": "2026-12-12",
-"injury": "Illness",
-"updated": "2026-12-12T00:10Z"
-},
-{
-"athlete_id": "3133602",
-"name": "Svi Mykhailiuk",
-"team_name": "Utah Jazz",
-"status": "Out",
-"return_date": "2026-12-12",
-"injury": "Left Calf Strain",
-"updated": "2026-12-12T00:14Z"
 },
 {
 "athlete_id": "4606840",
