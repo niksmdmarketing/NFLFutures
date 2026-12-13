@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-12T22:02:37+00:00",
- "last_attempt_at": "2026-12-12T22:02:37+00:00",
+ "generated_at": "2026-12-13T01:02:39+00:00",
+ "last_attempt_at": "2026-12-13T01:02:39+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-12T22:02:37+00:00",
- "report_first_seen_at": "2026-12-12T22:02:37+00:00",
+ "last_success_at": "2026-12-13T01:02:39+00:00",
+ "report_first_seen_at": "2026-12-13T01:02:39+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -83,8 +83,8 @@
  ],
  "status_counts": {
   "Out": 55,
-  "No game status": 206,
-  "Questionable": 62,
+  "No game status": 207,
+  "Questionable": 61,
   "Doubtful": 6
  },
  "rows": [
@@ -2323,9 +2323,9 @@
    "player_id": "tyrone-tracy-jr",
    "player": "Tyrone Tracy Jr.",
    "position": "RB",
-   "injury": "Hamstring",
+   "injury": null,
    "practice_status": "Limited Participation in Practice",
-   "game_status": "Questionable",
+   "game_status": null,
    "player_url": "https://www.nfl.com/players/tyrone-tracy-jr/"
   },
   {
@@ -3380,6 +3380,34 @@
   }
  ],
  "recent_changes": [
+  {
+   "observed_at": "2026-12-13T01:02:39+00:00",
+   "season": 2026,
+   "week": 14,
+   "team": "NYG",
+   "player_id": "tyrone-tracy-jr",
+   "kind": "updated",
+   "before": {
+    "team": "NYG",
+    "player_id": "tyrone-tracy-jr",
+    "player": "Tyrone Tracy Jr.",
+    "position": "RB",
+    "injury": "Hamstring",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/tyrone-tracy-jr/"
+   },
+   "after": {
+    "team": "NYG",
+    "player_id": "tyrone-tracy-jr",
+    "player": "Tyrone Tracy Jr.",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/tyrone-tracy-jr/"
+   }
+  },
   {
    "observed_at": "2026-12-12T22:02:37+00:00",
    "season": 2026,
@@ -4453,38 +4481,10 @@
     "game_status": "Questionable",
     "player_url": "https://www.nfl.com/players/chris-godwin/"
    }
-  },
-  {
-   "observed_at": "2026-12-11T22:02:27+00:00",
-   "season": 2026,
-   "week": 14,
-   "team": "TB",
-   "player_id": "bucky-irving",
-   "kind": "updated",
-   "before": {
-    "team": "TB",
-    "player_id": "bucky-irving",
-    "player": "Bucky Irving",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/bucky-irving/"
-   },
-   "after": {
-    "team": "TB",
-    "player_id": "bucky-irving",
-    "player": "Bucky Irving",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/bucky-irving/"
-   }
   }
  ],
- "distinct_reports": 82,
- "checks": 621,
+ "distinct_reports": 83,
+ "checks": 622,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
