@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-13T2207Z",
-"feed_timestamp": "2026-12-13T22:06:56Z",
+"collected_utc": "2026-12-13T2358Z",
+"feed_timestamp": "2026-12-13T23:58:19Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -130,9 +130,15 @@
 "injury": "Left Thumb Not Specified"
 },
 {
+"athlete_id": "4701208",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Right Shoulder Sprain"
+},
+{
 "athlete_id": "5279129",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-16",
 "injury": "Right Knee Strain"
 },
 {
@@ -179,9 +185,15 @@
 },
 {
 "athlete_id": "6589",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Right Shoulder Not Specified"
+},
+{
+"athlete_id": "3134903",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Knee Inflammation"
 },
 {
 "athlete_id": "6430",
@@ -275,21 +287,21 @@
 },
 {
 "athlete_id": "4601025",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Ankle"
 },
 {
 "athlete_id": "4277843",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Groin Soreness"
 },
 {
 "athlete_id": "3134907",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
-"injury": "Not Specified Groin"
+"injury": "Right Groin Soreness"
 },
 {
 "athlete_id": "3133628",
@@ -388,12 +400,6 @@
 "injury": "Knee"
 },
 {
-"athlete_id": "4593034",
-"status": "Out",
-"return_date": "2026-12-14",
-"injury": "Left Thumb Sprain"
-},
-{
 "athlete_id": "4566434",
 "status": "Out",
 "return_date": "2026-12-28",
@@ -432,13 +438,19 @@
 {
 "athlete_id": "3912848",
 "status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Hamstring"
+},
+{
+"athlete_id": "4870562",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
-"injury": "Not Specified Hamstring"
+"injury": "Right Knee Sprain"
 },
 {
 "athlete_id": "3917376",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-17",
 "injury": "Left Hamstring"
 },
 {
@@ -497,8 +509,8 @@
 },
 {
 "athlete_id": "5037871",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-15",
 "injury": "Right Ankle Soreness"
 },
 {
@@ -512,18 +524,6 @@
 "status": "Out",
 "return_date": "2027-01-01",
 "injury": "Right Hamstring Strain"
-},
-{
-"athlete_id": "6440",
-"status": "Out",
-"return_date": "2026-12-13",
-"injury": "Left Calf Strain"
-},
-{
-"athlete_id": "5104157",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Left Hip Bruise"
 },
 {
 "athlete_id": "5093267",
@@ -566,6 +566,12 @@
 "status": "Out",
 "return_date": "2027-02-25",
 "injury": "Right Foot Not Specified"
+},
+{
+"athlete_id": "5174563",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Wrist Bruise"
 },
 {
 "athlete_id": "4997537",
@@ -762,16 +768,25 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Thumb Not Specified",
-"updated": "2026-12-12T18:25Z"
+"updated": "2026-12-13T23:28Z"
+},
+{
+"athlete_id": "4701208",
+"name": "Moussa Cisse",
+"team_name": "Dallas Mavericks",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Right Shoulder Sprain",
+"updated": "2026-12-13T23:25Z"
 },
 {
 "athlete_id": "5279129",
 "name": "Sergio de Larrea",
 "team_name": "Dallas Mavericks",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-16",
 "injury": "Right Knee Strain",
-"updated": "2026-11-26T23:59Z"
+"updated": "2026-12-13T23:22Z"
 },
 {
 "athlete_id": "5148538",
@@ -840,10 +855,19 @@
 "athlete_id": "6589",
 "name": "Draymond Green",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Right Shoulder Not Specified",
-"updated": "2026-12-12T17:43Z"
+"updated": "2026-12-13T22:26Z"
+},
+{
+"athlete_id": "3134903",
+"name": "Gary Payton II",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Knee Inflammation",
+"updated": "2026-12-13T22:35Z"
 },
 {
 "athlete_id": "6430",
@@ -984,28 +1008,28 @@
 "athlete_id": "4601025",
 "name": "Pelle Larsson",
 "team_name": "Miami Heat",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Ankle",
-"updated": "2026-12-12T17:58Z"
+"updated": "2026-12-13T22:14Z"
 },
 {
 "athlete_id": "4277843",
 "name": "Gary Trent Jr.",
 "team_name": "Milwaukee Bucks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Groin Soreness",
-"updated": "2026-12-12T21:18Z"
+"updated": "2026-12-13T23:33Z"
 },
 {
 "athlete_id": "3134907",
 "name": "Kyle Kuzma",
 "team_name": "Milwaukee Bucks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
-"injury": "Not Specified Groin",
-"updated": "2026-12-11T21:36Z"
+"injury": "Right Groin Soreness",
+"updated": "2026-12-13T23:30Z"
 },
 {
 "athlete_id": "3133628",
@@ -1152,15 +1176,6 @@
 "updated": "2026-11-18T00:01Z"
 },
 {
-"athlete_id": "4593034",
-"name": "Alex Morales",
-"team_name": "Orlando Magic",
-"status": "Out",
-"return_date": "2026-12-14",
-"injury": "Left Thumb Sprain",
-"updated": "2026-12-12T23:04Z"
-},
-{
 "athlete_id": "4566434",
 "name": "Franz Wagner",
 "team_name": "Orlando Magic",
@@ -1219,18 +1234,27 @@
 "name": "Dean Wade",
 "team_name": "Philadelphia 76ers",
 "status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Hamstring",
+"updated": "2026-12-13T22:13Z"
+},
+{
+"athlete_id": "4870562",
+"name": "Dominick Barlow",
+"team_name": "Philadelphia 76ers",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
-"injury": "Not Specified Hamstring",
-"updated": "2026-12-11T22:13Z"
+"injury": "Right Knee Sprain",
+"updated": "2026-12-13T22:16Z"
 },
 {
 "athlete_id": "3917376",
 "name": "Jaylen Brown",
 "team_name": "Philadelphia 76ers",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-17",
 "injury": "Left Hamstring",
-"updated": "2026-12-11T22:06Z"
+"updated": "2026-12-13T22:14Z"
 },
 {
 "athlete_id": "3913174",
@@ -1239,7 +1263,7 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Back",
-"updated": "2026-12-13T21:58Z"
+"updated": "2026-12-13T23:50Z"
 },
 {
 "athlete_id": "4701232",
@@ -1317,10 +1341,10 @@
 "athlete_id": "5037871",
 "name": "Dylan Harper",
 "team_name": "San Antonio Spurs",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
+"status": "Out",
+"return_date": "2026-12-15",
 "injury": "Right Ankle Soreness",
-"updated": "2026-12-12T23:30Z"
+"updated": "2026-12-13T23:17Z"
 },
 {
 "athlete_id": "5101845",
@@ -1339,24 +1363,6 @@
 "return_date": "2027-01-01",
 "injury": "Right Hamstring Strain",
 "updated": "2026-12-10T16:22Z"
-},
-{
-"athlete_id": "6440",
-"name": "Tobias Harris",
-"team_name": "San Antonio Spurs",
-"status": "Out",
-"return_date": "2026-12-13",
-"injury": "Left Calf Strain",
-"updated": "2026-12-12T23:24Z"
-},
-{
-"athlete_id": "5104157",
-"name": "Victor Wembanyama",
-"team_name": "San Antonio Spurs",
-"status": "Day-To-Day",
-"return_date": "2026-12-13",
-"injury": "Left Hip Bruise",
-"updated": "2026-12-12T23:27Z"
 },
 {
 "athlete_id": "5093267",
@@ -1420,6 +1426,15 @@
 "return_date": "2027-02-25",
 "injury": "Right Foot Not Specified",
 "updated": "2026-10-28T18:38Z"
+},
+{
+"athlete_id": "5174563",
+"name": "Kyshawn George",
+"team_name": "Washington Wizards",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Wrist Bruise",
+"updated": "2026-12-13T21:58Z"
 },
 {
 "athlete_id": "4997537",
