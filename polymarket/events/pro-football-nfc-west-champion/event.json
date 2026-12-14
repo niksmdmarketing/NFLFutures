@@ -4,8 +4,8 @@
  "title": "Pro Football: NFC West Champion  ",
  "startDate": "2026-03-02T23:40:53.162487Z",
  "endDate": "2027-01-18T04:59:00Z",
- "closed": false,
- "volume": 80237.703133,
+ "closed": true,
+ "volume": 85992.844133,
  "markets": [
   {
    "id": "1448022",
@@ -30,18 +30,18 @@
    "id": "1448023",
    "question": "Will Los Angeles Rams win the 2026 NFC West?",
    "groupItemTitle": "Los Angeles Rams",
-   "closed": false,
+   "closed": true,
    "active": true,
    "startDate": "2026-03-02T23:40:58.003186Z",
    "endDate": "2027-01-18T04:59:00Z",
-   "volume": "25340.442022",
+   "volume": "27724.562022000002",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    "0.0025",
-    "0.9975"
+    "0",
+    "1"
    ],
    "token_yes": "67651919563628648241257296002300369771574695624731917225285448721651815913470"
   },
@@ -49,18 +49,18 @@
    "id": "1448024",
    "question": "Will San Francisco 49ers win the 2026 NFC West?",
    "groupItemTitle": "San Francisco 49ers",
-   "closed": false,
+   "closed": true,
    "active": true,
    "startDate": "2026-03-02T23:41:07.319762Z",
    "endDate": "2027-01-18T04:59:00Z",
-   "volume": "27943.961711",
+   "volume": "30484.042711000002",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    "0.9855",
-    "0.0145"
+    "1",
+    "0"
    ],
    "token_yes": "20734616218413918253286841848141420674435836328813320092973103482360094595226"
   },
@@ -68,18 +68,18 @@
    "id": "1448025",
    "question": "Will Seattle Seahawks win the 2026 NFC West?",
    "groupItemTitle": "Seattle Seahawks",
-   "closed": false,
+   "closed": true,
    "active": true,
    "startDate": "2026-03-02T23:41:13.504115Z",
    "endDate": "2027-01-18T04:59:00Z",
-   "volume": "19298.609198000002",
+   "volume": "20129.549197999997",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    "0.0055",
-    "0.9945"
+    "0",
+    "1"
    ],
    "token_yes": "82271942242710769570803784095231328067346679435915271504441012044356319382263"
   },
@@ -87,7 +87,7 @@
    "id": "1448026",
    "question": "Will another team win the 2026 NFC West?",
    "groupItemTitle": "Other",
-   "closed": false,
+   "closed": true,
    "active": false,
    "startDate": "2026-03-02T23:41:20.332759Z",
    "endDate": "2027-01-04T00:00:00Z",
@@ -96,7 +96,10 @@
     "Yes",
     "No"
    ],
-   "prices": [],
+   "prices": [
+    "0",
+    "1"
+   ],
    "token_yes": "36549108248624398993945372848429614069179259819701097520817695601301163534334"
   }
  ]
