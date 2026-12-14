@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-13T2358Z",
-"feed_timestamp": "2026-12-13T23:58:19Z",
+"collected_utc": "2026-12-14T0109Z",
+"feed_timestamp": "2026-12-14T01:09:33Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -23,14 +23,14 @@
 },
 {
 "athlete_id": "4701230",
-"status": "Day-To-Day",
-"return_date": "2026-12-14",
-"injury": "Left Ankle Not Specified"
+"status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Ankle Sprain"
 },
 {
 "athlete_id": "4397020",
 "status": "Out",
-"return_date": "2026-12-17",
+"return_date": "2026-12-14",
 "injury": "Left Shoulder Sprain"
 },
 {
@@ -257,8 +257,8 @@
 },
 {
 "athlete_id": "3945274",
-"status": "Day-To-Day",
-"return_date": "2026-12-14",
+"status": "Out",
+"return_date": "2026-12-16",
 "injury": "Right Calf Bruise"
 },
 {
@@ -329,7 +329,7 @@
 },
 {
 "athlete_id": "5279133",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Knee Soreness"
 },
@@ -341,14 +341,14 @@
 },
 {
 "athlete_id": "4432847",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Wrist Bruise"
 },
 {
 "athlete_id": "4683634",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Foot"
 },
 {
@@ -454,9 +454,15 @@
 "injury": "Left Hamstring"
 },
 {
+"athlete_id": "5203685",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Sprain"
+},
+{
 "athlete_id": "3913174",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-16",
 "injury": "Back"
 },
 {
@@ -530,12 +536,6 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Left Lower Leg Bruise"
-},
-{
-"athlete_id": "6450",
-"status": "Out",
-"return_date": "2026-12-22",
-"injury": "Left Knee Inflammation"
 },
 {
 "athlete_id": "4431684",
@@ -612,19 +612,19 @@
 "athlete_id": "4701230",
 "name": "Jalen Johnson",
 "team_name": "Atlanta Hawks",
-"status": "Day-To-Day",
-"return_date": "2026-12-14",
-"injury": "Left Ankle Not Specified",
-"updated": "2026-12-13T15:52Z"
+"status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-14T00:06Z"
 },
 {
 "athlete_id": "4397020",
 "name": "Luguentz Dort",
 "team_name": "Atlanta Hawks",
 "status": "Out",
-"return_date": "2026-12-17",
+"return_date": "2026-12-14",
 "injury": "Left Shoulder Sprain",
-"updated": "2026-12-07T16:08Z"
+"updated": "2026-12-14T00:11Z"
 },
 {
 "athlete_id": "4712863",
@@ -963,10 +963,10 @@
 "athlete_id": "3945274",
 "name": "Luka Doncic",
 "team_name": "Los Angeles Lakers",
-"status": "Day-To-Day",
-"return_date": "2026-12-14",
+"status": "Out",
+"return_date": "2026-12-16",
 "injury": "Right Calf Bruise",
-"updated": "2026-12-11T05:55Z"
+"updated": "2026-12-14T01:05Z"
 },
 {
 "athlete_id": "5041935",
@@ -1065,16 +1065,16 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Right Hamstring Strain",
-"updated": "2026-12-13T00:10Z"
+"updated": "2026-12-13T23:54Z"
 },
 {
 "athlete_id": "5279133",
 "name": "Joan Beringer",
 "team_name": "Minnesota Timberwolves",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Knee Soreness",
-"updated": "2026-12-13T01:15Z"
+"updated": "2026-12-13T23:57Z"
 },
 {
 "athlete_id": "4432816",
@@ -1083,23 +1083,23 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-11T23:40Z"
+"updated": "2026-12-13T23:55Z"
 },
 {
 "athlete_id": "4432847",
 "name": "Terrence Shannon Jr.",
 "team_name": "Minnesota Timberwolves",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-14",
 "injury": "Left Wrist Bruise",
-"updated": "2026-12-12T23:45Z"
+"updated": "2026-12-13T23:58Z"
 },
 {
 "athlete_id": "4683634",
 "name": "Bennedict Mathurin",
 "team_name": "New Orleans Pelicans",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Foot",
 "updated": "2026-12-13T00:35Z"
 },
@@ -1257,13 +1257,22 @@
 "updated": "2026-12-13T22:14Z"
 },
 {
+"athlete_id": "5203685",
+"name": "Khaman Maluach",
+"team_name": "Phoenix Suns",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-14T00:43Z"
+},
+{
 "athlete_id": "3913174",
 "name": "Luke Kennard",
 "team_name": "Phoenix Suns",
 "status": "Out",
-"return_date": "2026-12-14",
+"return_date": "2026-12-16",
 "injury": "Back",
-"updated": "2026-12-13T23:50Z"
+"updated": "2026-12-14T00:37Z"
 },
 {
 "athlete_id": "4701232",
@@ -1374,15 +1383,6 @@
 "updated": "2026-12-13T19:13Z"
 },
 {
-"athlete_id": "6450",
-"name": "Kawhi Leonard",
-"team_name": "Toronto Raptors",
-"status": "Out",
-"return_date": "2026-12-22",
-"injury": "Left Knee Inflammation",
-"updated": "2026-12-12T17:10Z"
-},
-{
 "athlete_id": "4431684",
 "name": "Trayce Jackson-Davis",
 "team_name": "Toronto Raptors",
@@ -1398,7 +1398,7 @@
 "status": "Out",
 "return_date": "2026-12-23",
 "injury": "Right Knee Not Specified",
-"updated": "2026-12-08T19:08Z"
+"updated": "2026-12-14T00:08Z"
 },
 {
 "athlete_id": "4432811",
