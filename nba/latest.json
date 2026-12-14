@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-14T0109Z",
-"feed_timestamp": "2026-12-14T01:09:33Z",
+"collected_utc": "2026-12-14T0606Z",
+"feed_timestamp": "2026-12-14T06:06:17Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -220,12 +220,6 @@
 "injury": "Left Knee"
 },
 {
-"athlete_id": "5157066",
-"status": "Out",
-"return_date": "2026-12-16",
-"injury": "Knee"
-},
-{
 "athlete_id": "4592829",
 "status": "Out",
 "return_date": "2027-03-02",
@@ -354,8 +348,14 @@
 {
 "athlete_id": "4997538",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Achilles Soreness"
+},
+{
+"athlete_id": "3934672",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Wrist Soreness"
 },
 {
 "athlete_id": "2528426",
@@ -906,15 +906,6 @@
 "updated": "2026-10-28T21:41Z"
 },
 {
-"athlete_id": "5157066",
-"name": "Johnny Furphy",
-"team_name": "Indiana Pacers",
-"status": "Out",
-"return_date": "2026-12-16",
-"injury": "Knee",
-"updated": "2026-12-13T16:16Z"
-},
-{
 "athlete_id": "4592829",
 "name": "Quenton Jackson",
 "team_name": "Indiana Pacers",
@@ -1101,16 +1092,25 @@
 "status": "Out",
 "return_date": "2026-12-14",
 "injury": "Left Foot",
-"updated": "2026-12-13T00:35Z"
+"updated": "2026-12-14T01:08Z"
 },
 {
 "athlete_id": "4997538",
 "name": "Karlo Matkovic",
 "team_name": "New Orleans Pelicans",
 "status": "Out",
-"return_date": "2026-12-13",
+"return_date": "2026-12-14",
 "injury": "Left Achilles Soreness",
-"updated": "2026-12-13T20:22Z"
+"updated": "2026-12-14T01:07Z"
+},
+{
+"athlete_id": "3934672",
+"name": "Jalen Brunson",
+"team_name": "New York Knicks",
+"status": "Day-To-Day",
+"return_date": "2026-12-14",
+"injury": "Left Wrist Soreness",
+"updated": "2026-12-14T02:54Z"
 },
 {
 "athlete_id": "2528426",
@@ -1272,7 +1272,7 @@
 "status": "Out",
 "return_date": "2026-12-16",
 "injury": "Back",
-"updated": "2026-12-14T00:37Z"
+"updated": "2026-12-14T06:01Z"
 },
 {
 "athlete_id": "4701232",
