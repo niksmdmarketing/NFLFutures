@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-15T0609Z",
-"feed_timestamp": "2026-12-15T06:09:38Z",
+"collected_utc": "2026-12-15T1906Z",
+"feed_timestamp": "2026-12-15T19:06:28Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -12,7 +12,7 @@
 {
 "athlete_id": "2490149",
 "status": "Out",
-"return_date": "2026-12-19",
+"return_date": "2026-12-26",
 "injury": "Left Calf Strain"
 },
 {
@@ -85,6 +85,12 @@
 "athlete_id": "5044385",
 "status": "Out",
 "return_date": "2026-12-16",
+"injury": "Illness"
+},
+{
+"athlete_id": "4432158",
+"status": "Day-To-Day",
+"return_date": "2026-12-15",
 "injury": "Illness"
 },
 {
@@ -193,7 +199,7 @@
 "athlete_id": "2991230",
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
-"injury": "Right Knee"
+"injury": "Right Rest"
 },
 {
 "athlete_id": "4433076",
@@ -254,6 +260,12 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
 "injury": "Right Hamstring Strain"
+},
+{
+"athlete_id": "4596528",
+"status": "Day-To-Day",
+"return_date": "2026-12-15",
+"injury": "Right Toe Sprain"
 },
 {
 "athlete_id": "5105462",
@@ -478,6 +490,12 @@
 "injury": "Left Ankle"
 },
 {
+"athlete_id": "5217746",
+"status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Ankle Sprain"
+},
+{
 "athlete_id": "3907387",
 "status": "Out",
 "return_date": "2027-10-01",
@@ -526,10 +544,16 @@
 "injury": "Left Lower Leg Bruise"
 },
 {
+"athlete_id": "6450",
+"status": "Out",
+"return_date": "2026-12-22",
+"injury": "Left Knee Inflammation"
+},
+{
 "athlete_id": "4395625",
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
-"injury": "Hamstring"
+"injury": "Rest"
 },
 {
 "athlete_id": "4431684",
@@ -539,9 +563,9 @@
 },
 {
 "athlete_id": "5041955",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Right Thigh Not Specified"
+"status": "Out",
+"return_date": "2026-12-23",
+"injury": "Right Groin Strain"
 },
 {
 "athlete_id": "4432811",
@@ -583,7 +607,7 @@
 "name": "CJ McCollum",
 "team_name": "Atlanta Hawks",
 "status": "Out",
-"return_date": "2026-12-19",
+"return_date": "2026-12-26",
 "injury": "Left Calf Strain",
 "updated": "2026-11-17T21:08Z"
 },
@@ -694,6 +718,15 @@
 "return_date": "2026-12-16",
 "injury": "Illness",
 "updated": "2026-12-14T21:58Z"
+},
+{
+"athlete_id": "4432158",
+"name": "Evan Mobley",
+"team_name": "Cleveland Cavaliers",
+"status": "Day-To-Day",
+"return_date": "2026-12-15",
+"injury": "Illness",
+"updated": "2026-12-15T17:49Z"
 },
 {
 "athlete_id": "5106268",
@@ -854,7 +887,7 @@
 "team_name": "Houston Rockets",
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
-"injury": "Right Knee",
+"injury": "Right Rest",
 "updated": "2026-12-15T04:03Z"
 },
 {
@@ -946,6 +979,15 @@
 "return_date": "2026-12-16",
 "injury": "Right Hamstring Strain",
 "updated": "2026-12-15T03:46Z"
+},
+{
+"athlete_id": "4596528",
+"name": "Lawson Lovering",
+"team_name": "Memphis Grizzlies",
+"status": "Day-To-Day",
+"return_date": "2026-12-15",
+"injury": "Right Toe Sprain",
+"updated": "2026-12-15T15:22Z"
 },
 {
 "athlete_id": "5105462",
@@ -1224,7 +1266,7 @@
 "status": "Out",
 "return_date": "2026-12-16",
 "injury": "Back",
-"updated": "2026-12-15T06:01Z"
+"updated": "2026-12-15T18:47Z"
 },
 {
 "athlete_id": "4701232",
@@ -1279,6 +1321,15 @@
 "return_date": "2027-01-12",
 "injury": "Left Ankle",
 "updated": "2026-11-11T19:56Z"
+},
+{
+"athlete_id": "5217746",
+"name": "Yang Hansen",
+"team_name": "Portland Trail Blazers",
+"status": "Out",
+"return_date": "2026-12-17",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-15T15:02Z"
 },
 {
 "athlete_id": "3907387",
@@ -1353,12 +1404,21 @@
 "updated": "2026-12-15T02:40Z"
 },
 {
+"athlete_id": "6450",
+"name": "Kawhi Leonard",
+"team_name": "Toronto Raptors",
+"status": "Out",
+"return_date": "2026-12-22",
+"injury": "Left Knee Inflammation",
+"updated": "2026-12-15T15:07Z"
+},
+{
 "athlete_id": "4395625",
 "name": "RJ Barrett",
 "team_name": "Toronto Raptors",
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
-"injury": "Hamstring",
+"injury": "Rest",
 "updated": "2026-12-15T02:40Z"
 },
 {
@@ -1374,10 +1434,10 @@
 "athlete_id": "5041955",
 "name": "Darryn Peterson",
 "team_name": "Utah Jazz",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Right Thigh Not Specified",
-"updated": "2026-12-15T03:04Z"
+"status": "Out",
+"return_date": "2026-12-23",
+"injury": "Right Groin Strain",
+"updated": "2026-12-15T17:32Z"
 },
 {
 "athlete_id": "4432811",
