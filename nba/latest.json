@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-16T0606Z",
-"feed_timestamp": "2026-12-16T06:06:13Z",
+"collected_utc": "2026-12-16T1721Z",
+"feed_timestamp": "2026-12-16T17:21:48Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -184,6 +184,12 @@
 "injury": "Left Knee Surgery"
 },
 {
+"athlete_id": "3975",
+"status": "Day-To-Day",
+"return_date": "2026-12-16",
+"injury": "Right Elbow Inflammation"
+},
+{
 "athlete_id": "4871144",
 "status": "Day-To-Day",
 "return_date": "2026-12-16",
@@ -264,7 +270,7 @@
 {
 "athlete_id": "4596528",
 "status": "Day-To-Day",
-"return_date": "2026-12-15",
+"return_date": "2026-12-27",
 "injury": "Right Toe Sprain"
 },
 {
@@ -280,16 +286,16 @@
 "injury": "Right Hamstring Strain"
 },
 {
-"athlete_id": "4997528",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Left Elbow Soreness"
-},
-{
 "athlete_id": "4432848",
 "status": "Out",
 "return_date": "2026-12-18",
 "injury": "Left Ankle Inflammation"
+},
+{
+"athlete_id": "5214640",
+"status": "Out",
+"return_date": "2026-12-18",
+"injury": "Not Injury Related"
 },
 {
 "athlete_id": "3134907",
@@ -521,7 +527,7 @@
 },
 {
 "athlete_id": "5037871",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-16",
 "injury": "Right Ankle Soreness"
 },
@@ -539,7 +545,7 @@
 },
 {
 "athlete_id": "3064560",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-16",
 "injury": "Personal"
 },
@@ -572,12 +578,6 @@
 "status": "Out",
 "return_date": "2026-12-23",
 "injury": "Right Ankle Sprain"
-},
-{
-"athlete_id": "5160992",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Foot"
 },
 {
 "athlete_id": "4606840",
@@ -642,7 +642,7 @@
 "status": "Out",
 "return_date": "2027-01-07",
 "injury": "Left Foot Fracture",
-"updated": "2026-12-11T20:12Z"
+"updated": "2026-12-16T15:46Z"
 },
 {
 "athlete_id": "3078576",
@@ -870,6 +870,15 @@
 "updated": "2026-12-11T01:09Z"
 },
 {
+"athlete_id": "3975",
+"name": "Stephen Curry",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-16",
+"injury": "Right Elbow Inflammation",
+"updated": "2026-12-16T15:07Z"
+},
+{
 "athlete_id": "4871144",
 "name": "Alperen Sengun",
 "team_name": "Houston Rockets",
@@ -894,7 +903,7 @@
 "status": "Out",
 "return_date": "2026-12-17",
 "injury": "Knee",
-"updated": "2026-12-15T22:28Z"
+"updated": "2026-12-16T16:24Z"
 },
 {
 "athlete_id": "4592829",
@@ -939,7 +948,7 @@
 "status": "Out",
 "return_date": "2026-12-18",
 "injury": "Right Toe Soreness",
-"updated": "2026-12-15T22:05Z"
+"updated": "2026-12-16T15:57Z"
 },
 {
 "athlete_id": "4683774",
@@ -991,7 +1000,7 @@
 "name": "Lawson Lovering",
 "team_name": "Memphis Grizzlies",
 "status": "Day-To-Day",
-"return_date": "2026-12-15",
+"return_date": "2026-12-27",
 "injury": "Right Toe Sprain",
 "updated": "2026-12-15T15:22Z"
 },
@@ -1014,15 +1023,6 @@
 "updated": "2026-12-10T19:22Z"
 },
 {
-"athlete_id": "4997528",
-"name": "Nikola Jovic",
-"team_name": "Miami Heat",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Left Elbow Soreness",
-"updated": "2026-12-15T23:08Z"
-},
-{
 "athlete_id": "4432848",
 "name": "Jaime Jaquez Jr.",
 "team_name": "Milwaukee Bucks",
@@ -1030,6 +1030,15 @@
 "return_date": "2026-12-18",
 "injury": "Left Ankle Inflammation",
 "updated": "2026-12-15T22:10Z"
+},
+{
+"athlete_id": "5214640",
+"name": "Kasparas Jakucionis",
+"team_name": "Milwaukee Bucks",
+"status": "Out",
+"return_date": "2026-12-18",
+"injury": "Not Injury Related",
+"updated": "2026-12-16T15:17Z"
 },
 {
 "athlete_id": "3134907",
@@ -1290,7 +1299,7 @@
 "status": "Out",
 "return_date": "2026-12-16",
 "injury": "Back",
-"updated": "2026-12-16T05:00Z"
+"updated": "2026-12-16T17:05Z"
 },
 {
 "athlete_id": "4701232",
@@ -1377,10 +1386,10 @@
 "athlete_id": "5037871",
 "name": "Dylan Harper",
 "team_name": "San Antonio Spurs",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-16",
 "injury": "Right Ankle Soreness",
-"updated": "2026-12-15T23:38Z"
+"updated": "2026-12-16T15:02Z"
 },
 {
 "athlete_id": "5101845",
@@ -1404,10 +1413,10 @@
 "athlete_id": "3064560",
 "name": "Luke Kornet",
 "team_name": "San Antonio Spurs",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-16",
 "injury": "Personal",
-"updated": "2026-12-14T22:28Z"
+"updated": "2026-12-16T15:02Z"
 },
 {
 "athlete_id": "5093267",
@@ -1453,15 +1462,6 @@
 "return_date": "2026-12-23",
 "injury": "Right Ankle Sprain",
 "updated": "2026-12-05T21:34Z"
-},
-{
-"athlete_id": "5160992",
-"name": "Alex Sarr",
-"team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-16",
-"injury": "Foot",
-"updated": "2026-12-15T21:48Z"
 },
 {
 "athlete_id": "4606840",
