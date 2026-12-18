@@ -1,8 +1,14 @@
 {
-"collected_utc": "2026-12-18T0106Z",
-"feed_timestamp": "2026-12-18T01:06:02Z",
+"collected_utc": "2026-12-18T0531Z",
+"feed_timestamp": "2026-12-18T05:31:31Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
+{
+"athlete_id": "4397183",
+"status": "Day-To-Day",
+"return_date": "2026-12-19",
+"injury": "Left Achilles Tendinitis"
+},
 {
 "athlete_id": "4873201",
 "status": "Out",
@@ -60,7 +66,7 @@
 {
 "athlete_id": "4395651",
 "status": "Out",
-"return_date": "2026-12-18",
+"return_date": "2026-12-19",
 "injury": "Calf"
 },
 {
@@ -95,13 +101,13 @@
 },
 {
 "athlete_id": "5105806",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Right Knee"
 },
 {
 "athlete_id": "6442",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Left Knee Not Specified"
 },
@@ -125,25 +131,25 @@
 },
 {
 "athlete_id": "5106040",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Left Ankle Sprain"
 },
 {
 "athlete_id": "3936099",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related"
 },
 {
 "athlete_id": "2991139",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related"
 },
 {
 "athlete_id": "4066648",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related"
 },
@@ -245,7 +251,7 @@
 },
 {
 "athlete_id": "4396993",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-20",
 "injury": "Left Leg Soreness"
 },
@@ -306,7 +312,7 @@
 {
 "athlete_id": "4596528",
 "status": "Day-To-Day",
-"return_date": "2026-12-27",
+"return_date": "2026-12-19",
 "injury": "Right Toe Sprain"
 },
 {
@@ -396,7 +402,7 @@
 {
 "athlete_id": "5170947",
 "status": "Day-To-Day",
-"return_date": "2026-12-27",
+"return_date": "2026-12-20",
 "injury": "Right Knee Soreness"
 },
 {
@@ -503,7 +509,7 @@
 },
 {
 "athlete_id": "4432446",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-21",
 "injury": "Illness"
 },
@@ -660,6 +666,15 @@
 ],
 "rows": [
 {
+"athlete_id": "4397183",
+"name": "Aaron Wiggins",
+"team_name": "Atlanta Hawks",
+"status": "Day-To-Day",
+"return_date": "2026-12-19",
+"injury": "Left Achilles Tendinitis",
+"updated": "2026-12-18T04:43Z"
+},
+{
 "athlete_id": "4873201",
 "name": "Asa Newell",
 "team_name": "Atlanta Hawks",
@@ -745,7 +760,7 @@
 "name": "Coby White",
 "team_name": "Charlotte Hornets",
 "status": "Out",
-"return_date": "2026-12-18",
+"return_date": "2026-12-19",
 "injury": "Calf",
 "updated": "2026-12-17T22:18Z"
 },
@@ -798,19 +813,19 @@
 "athlete_id": "5105806",
 "name": "Jett Howard",
 "team_name": "Dallas Mavericks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Right Knee",
-"updated": "2026-12-17T18:22Z"
+"updated": "2026-12-18T04:17Z"
 },
 {
 "athlete_id": "6442",
 "name": "Kyrie Irving",
 "team_name": "Dallas Mavericks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Left Knee Not Specified",
-"updated": "2026-12-17T18:14Z"
+"updated": "2026-12-18T04:16Z"
 },
 {
 "athlete_id": "4278078",
@@ -843,37 +858,37 @@
 "athlete_id": "5106040",
 "name": "Tobi Lawal",
 "team_name": "Dallas Mavericks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-17T22:37Z"
+"updated": "2026-12-18T04:17Z"
 },
 {
 "athlete_id": "3936099",
 "name": "Derrick Jones Jr.",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-17T19:16Z"
+"updated": "2026-12-18T04:44Z"
 },
 {
 "athlete_id": "2991139",
 "name": "Kris Dunn",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-17T19:13Z"
+"updated": "2026-12-18T04:44Z"
 },
 {
 "athlete_id": "4066648",
 "name": "Rui Hachimura",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-17T19:18Z"
+"updated": "2026-12-18T04:44Z"
 },
 {
 "athlete_id": "4592427",
@@ -1023,10 +1038,10 @@
 "athlete_id": "4396993",
 "name": "Tyrese Haliburton",
 "team_name": "Indiana Pacers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-20",
 "injury": "Left Leg Soreness",
-"updated": "2026-12-17T18:20Z"
+"updated": "2026-12-18T04:42Z"
 },
 {
 "athlete_id": "3064290",
@@ -1114,7 +1129,7 @@
 "name": "Lawson Lovering",
 "team_name": "Memphis Grizzlies",
 "status": "Day-To-Day",
-"return_date": "2026-12-27",
+"return_date": "2026-12-19",
 "injury": "Right Toe Sprain",
 "updated": "2026-12-15T15:22Z"
 },
@@ -1249,7 +1264,7 @@
 "name": "AJ Johnson",
 "team_name": "New Orleans Pelicans",
 "status": "Day-To-Day",
-"return_date": "2026-12-27",
+"return_date": "2026-12-20",
 "injury": "Right Knee Soreness",
 "updated": "2026-12-16T17:28Z"
 },
@@ -1410,10 +1425,10 @@
 "athlete_id": "4432446",
 "name": "Jabari Walker",
 "team_name": "Philadelphia 76ers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-21",
 "injury": "Illness",
-"updated": "2026-12-17T22:20Z"
+"updated": "2026-12-18T04:18Z"
 },
 {
 "athlete_id": "4278585",
@@ -1440,7 +1455,7 @@
 "status": "Out",
 "return_date": "2026-12-20",
 "injury": "Back Sprain",
-"updated": "2026-12-18T00:03Z"
+"updated": "2026-12-18T05:01Z"
 },
 {
 "athlete_id": "4701232",
