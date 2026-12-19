@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-18T2349Z",
-"feed_timestamp": "2026-12-18T23:48:57Z",
+"collected_utc": "2026-12-19T0107Z",
+"feed_timestamp": "2026-12-19T01:06:57Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -77,8 +77,8 @@
 },
 {
 "athlete_id": "5242496",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-19",
 "injury": "Neck"
 },
 {
@@ -148,16 +148,22 @@
 "injury": "Left Thumb Sprain"
 },
 {
+"athlete_id": "4698719",
+"status": "Out",
+"return_date": "2026-12-21",
+"injury": "Right Thumb Sprain"
+},
+{
 "athlete_id": "4432166",
 "status": "Out",
 "return_date": "2026-12-27",
 "injury": "Right Knee"
 },
 {
-"athlete_id": "4395702",
+"athlete_id": "4433621",
 "status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Illness"
+"return_date": "2026-12-20",
+"injury": "Hamstring"
 },
 {
 "athlete_id": "2596112",
@@ -209,8 +215,8 @@
 },
 {
 "athlete_id": "2991235",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Back"
 },
 {
@@ -234,8 +240,8 @@
 {
 "athlete_id": "4396993",
 "status": "Out",
-"return_date": "2027-01-02",
-"injury": "Left Leg Soreness"
+"return_date": "2027-01-09",
+"injury": "Left Hamstring Strain"
 },
 {
 "athlete_id": "3064290",
@@ -268,12 +274,6 @@
 "injury": "Illness"
 },
 {
-"athlete_id": "3945274",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Calf"
-},
-{
 "athlete_id": "5041935",
 "status": "Out",
 "return_date": "2026-12-21",
@@ -299,9 +299,9 @@
 },
 {
 "athlete_id": "4593016",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Ankle"
+"status": "Out",
+"return_date": "2026-12-20",
+"injury": "Left Ankle Sprain"
 },
 {
 "athlete_id": "5105462",
@@ -329,8 +329,8 @@
 },
 {
 "athlete_id": "2991043",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Not Specified Knee"
 },
 {
@@ -353,8 +353,8 @@
 },
 {
 "athlete_id": "4395725",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Right Foot Soreness"
 },
 {
@@ -771,10 +771,10 @@
 "athlete_id": "5242496",
 "name": "Noa Essengue",
 "team_name": "Chicago Bulls",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-19",
 "injury": "Neck",
-"updated": "2026-12-18T23:04Z"
+"updated": "2026-12-18T23:48Z"
 },
 {
 "athlete_id": "5106268",
@@ -846,7 +846,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-18T04:44Z"
+"updated": "2026-12-19T00:29Z"
 },
 {
 "athlete_id": "2991139",
@@ -855,7 +855,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-18T04:44Z"
+"updated": "2026-12-19T00:12Z"
 },
 {
 "athlete_id": "4066648",
@@ -864,7 +864,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-19",
 "injury": "Not Injury Related",
-"updated": "2026-12-18T04:44Z"
+"updated": "2026-12-19T00:25Z"
 },
 {
 "athlete_id": "4592427",
@@ -876,6 +876,15 @@
 "updated": "2026-12-17T00:06Z"
 },
 {
+"athlete_id": "4698719",
+"name": "Trevon Brazile",
+"team_name": "Denver Nuggets",
+"status": "Out",
+"return_date": "2026-12-21",
+"injury": "Right Thumb Sprain",
+"updated": "2026-12-19T00:20Z"
+},
+{
 "athlete_id": "4432166",
 "name": "Cade Cunningham",
 "team_name": "Detroit Pistons",
@@ -885,13 +894,13 @@
 "updated": "2026-12-10T20:24Z"
 },
 {
-"athlete_id": "4395702",
-"name": "Isaiah Joe",
+"athlete_id": "4433621",
+"name": "Jalen Duren",
 "team_name": "Detroit Pistons",
 "status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Illness",
-"updated": "2026-12-17T22:10Z"
+"return_date": "2026-12-20",
+"injury": "Hamstring",
+"updated": "2026-12-19T00:52Z"
 },
 {
 "athlete_id": "2596112",
@@ -969,10 +978,10 @@
 "athlete_id": "2991235",
 "name": "Steven Adams",
 "team_name": "Houston Rockets",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Back",
-"updated": "2026-12-17T23:17Z"
+"updated": "2026-12-18T23:47Z"
 },
 {
 "athlete_id": "4433076",
@@ -1006,9 +1015,9 @@
 "name": "Tyrese Haliburton",
 "team_name": "Indiana Pacers",
 "status": "Out",
-"return_date": "2027-01-02",
-"injury": "Left Leg Soreness",
-"updated": "2026-12-18T20:04Z"
+"return_date": "2027-01-09",
+"injury": "Left Hamstring Strain",
+"updated": "2026-12-19T00:26Z"
 },
 {
 "athlete_id": "3064290",
@@ -1056,15 +1065,6 @@
 "updated": "2026-12-17T23:06Z"
 },
 {
-"athlete_id": "3945274",
-"name": "Luka Doncic",
-"team_name": "Los Angeles Lakers",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Calf",
-"updated": "2026-12-17T23:10Z"
-},
-{
 "athlete_id": "5041935",
 "name": "Cameron Boozer",
 "team_name": "Memphis Grizzlies",
@@ -1104,10 +1104,10 @@
 "athlete_id": "4593016",
 "name": "Quinten Post",
 "team_name": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
-"injury": "Ankle",
-"updated": "2026-12-17T23:19Z"
+"status": "Out",
+"return_date": "2026-12-20",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-19T00:32Z"
 },
 {
 "athlete_id": "5105462",
@@ -1149,10 +1149,10 @@
 "athlete_id": "2991043",
 "name": "Caris LeVert",
 "team_name": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Not Specified Knee",
-"updated": "2026-12-18T19:00Z"
+"updated": "2026-12-19T00:10Z"
 },
 {
 "athlete_id": "4432848",
@@ -1185,10 +1185,10 @@
 "athlete_id": "4395725",
 "name": "Tyler Herro",
 "team_name": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"return_date": "2026-12-18",
+"status": "Out",
+"return_date": "2026-12-20",
 "injury": "Right Foot Soreness",
-"updated": "2026-12-18T00:05Z"
+"updated": "2026-12-19T00:09Z"
 },
 {
 "athlete_id": "4594268",
@@ -1440,7 +1440,7 @@
 "status": "Out",
 "return_date": "2026-12-20",
 "injury": "Back Sprain",
-"updated": "2026-12-18T23:41Z"
+"updated": "2026-12-19T01:01Z"
 },
 {
 "athlete_id": "4701232",
