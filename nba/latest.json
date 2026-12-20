@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-20T2011Z",
-"feed_timestamp": "2026-12-20T20:11:24Z",
+"collected_utc": "2026-12-20T2209Z",
+"feed_timestamp": "2026-12-20T22:09:35Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -54,7 +54,7 @@
 {
 "athlete_id": "5061575",
 "status": "Out",
-"return_date": "2026-12-21",
+"return_date": "2026-12-23",
 "injury": "Left Hamstring Strain"
 },
 {
@@ -196,6 +196,12 @@
 "injury": "Right Elbow"
 },
 {
+"athlete_id": "4432639",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Right Ankle"
+},
+{
 "athlete_id": "2991235",
 "status": "Out",
 "return_date": "2026-12-23",
@@ -264,7 +270,7 @@
 {
 "athlete_id": "5108024",
 "status": "Out",
-"return_date": "2026-12-20",
+"return_date": "2026-12-21",
 "injury": "Right Toe"
 },
 {
@@ -314,12 +320,6 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-21",
 "injury": "Right Toe Sprain"
-},
-{
-"athlete_id": "4595400",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Head"
 },
 {
 "athlete_id": "4593016",
@@ -539,9 +539,9 @@
 },
 {
 "athlete_id": "3059318",
-"status": "Day-To-Day",
-"return_date": "2026-12-21",
-"injury": "Left Ankle"
+"status": "Out",
+"return_date": "2026-12-29",
+"injury": "Left Ankle Sprain"
 },
 {
 "athlete_id": "4278585",
@@ -560,12 +560,6 @@
 "status": "Out",
 "return_date": "2026-12-21",
 "injury": "Left Ankle Soreness"
-},
-{
-"athlete_id": "3913174",
-"status": "Out",
-"return_date": null,
-"injury": ""
 },
 {
 "athlete_id": "4701232",
@@ -766,9 +760,9 @@
 "name": "Kon Knueppel",
 "team_name": "Charlotte Hornets",
 "status": "Out",
-"return_date": "2026-12-21",
+"return_date": "2026-12-23",
 "injury": "Left Hamstring Strain",
-"updated": "2026-12-10T22:44Z"
+"updated": "2026-12-20T22:05Z"
 },
 {
 "athlete_id": "5095151",
@@ -978,6 +972,15 @@
 "updated": "2026-12-19T22:59Z"
 },
 {
+"athlete_id": "4432639",
+"name": "Jabari Smith Jr.",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Right Ankle",
+"updated": "2026-12-20T21:30Z"
+},
+{
 "athlete_id": "2991235",
 "name": "Steven Adams",
 "team_name": "Houston Rockets",
@@ -1056,7 +1059,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-20",
 "injury": "Head Bruise",
-"updated": "2026-12-20T01:29Z"
+"updated": "2026-12-20T20:27Z"
 },
 {
 "athlete_id": "4432170",
@@ -1065,7 +1068,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-20",
 "injury": "Head Bruise",
-"updated": "2026-12-20T01:36Z"
+"updated": "2026-12-20T20:26Z"
 },
 {
 "athlete_id": "4396818",
@@ -1081,9 +1084,9 @@
 "name": "Yanic Konan Niederhauser",
 "team_name": "LA Clippers",
 "status": "Out",
-"return_date": "2026-12-20",
+"return_date": "2026-12-21",
 "injury": "Right Toe",
-"updated": "2026-12-20T01:43Z"
+"updated": "2026-12-20T20:33Z"
 },
 {
 "athlete_id": "5060631",
@@ -1156,15 +1159,6 @@
 "return_date": "2026-12-21",
 "injury": "Right Toe Sprain",
 "updated": "2026-12-15T15:22Z"
-},
-{
-"athlete_id": "4595400",
-"name": "Olivier-Maxence Prosper",
-"team_name": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Head",
-"updated": "2026-12-20T19:21Z"
 },
 {
 "athlete_id": "4593016",
@@ -1494,10 +1488,10 @@
 "athlete_id": "3059318",
 "name": "Joel Embiid",
 "team_name": "Philadelphia 76ers",
-"status": "Day-To-Day",
-"return_date": "2026-12-21",
-"injury": "Left Ankle",
-"updated": "2026-12-20T17:13Z"
+"status": "Out",
+"return_date": "2026-12-29",
+"injury": "Left Ankle Sprain",
+"updated": "2026-12-20T22:00Z"
 },
 {
 "athlete_id": "4278585",
@@ -1525,15 +1519,6 @@
 "return_date": "2026-12-21",
 "injury": "Left Ankle Soreness",
 "updated": "2026-12-19T23:57Z"
-},
-{
-"athlete_id": "3913174",
-"name": "Luke Kennard",
-"team_name": "Phoenix Suns",
-"status": "Out",
-"return_date": null,
-"injury": "",
-"updated": "2026-12-20T19:53Z"
 },
 {
 "athlete_id": "4701232",
