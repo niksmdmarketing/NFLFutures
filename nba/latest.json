@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-20T1909Z",
-"feed_timestamp": "2026-12-20T19:09:46Z",
+"collected_utc": "2026-12-20T2011Z",
+"feed_timestamp": "2026-12-20T20:11:24Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -316,6 +316,12 @@
 "injury": "Right Toe Sprain"
 },
 {
+"athlete_id": "4595400",
+"status": "Day-To-Day",
+"return_date": "2026-12-20",
+"injury": "Head"
+},
+{
 "athlete_id": "4593016",
 "status": "Out",
 "return_date": "2026-12-21",
@@ -485,9 +491,9 @@
 },
 {
 "athlete_id": "4348700",
-"status": "Day-To-Day",
-"return_date": "2026-12-21",
-"injury": "Left Shoulder"
+"status": "Out",
+"return_date": "2027-10-01",
+"injury": "Left Pectoral Ruptured"
 },
 {
 "athlete_id": "5107251",
@@ -545,8 +551,8 @@
 },
 {
 "athlete_id": "3155526",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-21",
 "injury": "Left Knee Soreness"
 },
 {
@@ -558,8 +564,8 @@
 {
 "athlete_id": "3913174",
 "status": "Out",
-"return_date": "2026-12-20",
-"injury": "Back Sprain"
+"return_date": null,
+"injury": ""
 },
 {
 "athlete_id": "4701232",
@@ -623,33 +629,15 @@
 },
 {
 "athlete_id": "3134908",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-22",
 "injury": "Right Oblique Strain"
-},
-{
-"athlete_id": "4432241",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Illness"
-},
-{
-"athlete_id": "4431893",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Back Soreness"
 },
 {
 "athlete_id": "6450",
 "status": "Out",
 "return_date": "2027-02-26",
 "injury": "Left Knee Surgery"
-},
-{
-"athlete_id": "4411057",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Hamstring"
 },
 {
 "athlete_id": "4433134",
@@ -676,12 +664,6 @@
 "injury": "Right Ankle Sprain"
 },
 {
-"athlete_id": "6583",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Back"
-},
-{
 "athlete_id": "4606840",
 "status": "Out",
 "return_date": "2027-04-02",
@@ -695,8 +677,8 @@
 },
 {
 "athlete_id": "5238230",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-22",
 "injury": "Right Knee Bruise"
 },
 {
@@ -1176,6 +1158,15 @@
 "updated": "2026-12-15T15:22Z"
 },
 {
+"athlete_id": "4595400",
+"name": "Olivier-Maxence Prosper",
+"team_name": "Memphis Grizzlies",
+"status": "Day-To-Day",
+"return_date": "2026-12-20",
+"injury": "Head",
+"updated": "2026-12-20T19:21Z"
+},
+{
 "athlete_id": "4593016",
 "name": "Quinten Post",
 "team_name": "Memphis Grizzlies",
@@ -1431,10 +1422,10 @@
 "athlete_id": "4348700",
 "name": "Goga Bitadze",
 "team_name": "Orlando Magic",
-"status": "Day-To-Day",
-"return_date": "2026-12-21",
-"injury": "Left Shoulder",
-"updated": "2026-12-20T15:25Z"
+"status": "Out",
+"return_date": "2027-10-01",
+"injury": "Left Pectoral Ruptured",
+"updated": "2026-12-20T20:01Z"
 },
 {
 "athlete_id": "5107251",
@@ -1521,10 +1512,10 @@
 "athlete_id": "3155526",
 "name": "Dillon Brooks",
 "team_name": "Phoenix Suns",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-21",
 "injury": "Left Knee Soreness",
-"updated": "2026-12-19T23:52Z"
+"updated": "2026-12-20T19:47Z"
 },
 {
 "athlete_id": "5041953",
@@ -1540,9 +1531,9 @@
 "name": "Luke Kennard",
 "team_name": "Phoenix Suns",
 "status": "Out",
-"return_date": "2026-12-20",
-"injury": "Back Sprain",
-"updated": "2026-12-20T18:59Z"
+"return_date": null,
+"injury": "",
+"updated": "2026-12-20T19:53Z"
 },
 {
 "athlete_id": "4701232",
@@ -1638,28 +1629,10 @@
 "athlete_id": "3134908",
 "name": "Jakob Poeltl",
 "team_name": "Toronto Raptors",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-22",
 "injury": "Right Oblique Strain",
-"updated": "2026-12-19T21:36Z"
-},
-{
-"athlete_id": "4432241",
-"name": "Jamal Shead",
-"team_name": "Toronto Raptors",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Illness",
-"updated": "2026-12-19T21:31Z"
-},
-{
-"athlete_id": "4431893",
-"name": "Jamison Battle",
-"team_name": "Toronto Raptors",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Back Soreness",
-"updated": "2026-12-19T21:36Z"
+"updated": "2026-12-20T19:10Z"
 },
 {
 "athlete_id": "6450",
@@ -1671,22 +1644,13 @@
 "updated": "2026-12-17T19:26Z"
 },
 {
-"athlete_id": "4411057",
-"name": "Kevin McCullar Jr.",
-"team_name": "Toronto Raptors",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Hamstring",
-"updated": "2026-12-17T16:15Z"
-},
-{
 "athlete_id": "4433134",
 "name": "Scottie Barnes",
 "team_name": "Toronto Raptors",
 "status": "Out",
 "return_date": "2026-12-28",
 "injury": "Right Knee",
-"updated": "2026-12-19T21:29Z"
+"updated": "2026-12-20T19:05Z"
 },
 {
 "athlete_id": "4431684",
@@ -1716,15 +1680,6 @@
 "updated": "2026-12-05T21:34Z"
 },
 {
-"athlete_id": "6583",
-"name": "Anthony Davis",
-"team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
-"injury": "Back",
-"updated": "2026-12-19T21:50Z"
-},
-{
 "athlete_id": "4606840",
 "name": "Jamir Watkins",
 "team_name": "Washington Wizards",
@@ -1746,10 +1701,10 @@
 "athlete_id": "5238230",
 "name": "Tre Johnson",
 "team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-20",
+"status": "Out",
+"return_date": "2026-12-22",
 "injury": "Right Knee Bruise",
-"updated": "2026-12-19T21:56Z"
+"updated": "2026-12-20T19:16Z"
 },
 {
 "athlete_id": "4997537",
