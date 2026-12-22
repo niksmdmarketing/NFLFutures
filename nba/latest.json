@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-22T1906Z",
-"feed_timestamp": "2026-12-22T19:06:45Z",
+"collected_utc": "2026-12-22T2135Z",
+"feed_timestamp": "2026-12-22T21:35:12Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -83,9 +83,15 @@
 },
 {
 "athlete_id": "4397189",
+"status": "Out",
+"return_date": "2026-12-26",
+"injury": "Left Calf Strain"
+},
+{
+"athlete_id": "5242496",
 "status": "Day-To-Day",
 "return_date": "2026-12-23",
-"injury": "Left Calf Strain"
+"injury": "Hip"
 },
 {
 "athlete_id": "5106268",
@@ -138,7 +144,7 @@
 {
 "athlete_id": "5148538",
 "status": "Out",
-"return_date": "2026-12-22",
+"return_date": "2026-12-23",
 "injury": "Right Heel Inflammation"
 },
 {
@@ -173,9 +179,15 @@
 },
 {
 "athlete_id": "3213",
+"status": "Out",
+"return_date": "2026-12-23",
+"injury": "Back"
+},
+{
+"athlete_id": "4397886",
 "status": "Day-To-Day",
 "return_date": "2026-12-22",
-"injury": "Back"
+"injury": "Illness"
 },
 {
 "athlete_id": "4066436",
@@ -185,8 +197,8 @@
 },
 {
 "athlete_id": "6589",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
+"status": "Out",
+"return_date": "2026-12-23",
 "injury": "Abdomen"
 },
 {
@@ -215,8 +227,8 @@
 },
 {
 "athlete_id": "3975",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
+"status": "Out",
+"return_date": "2026-12-23",
 "injury": "Right Elbow"
 },
 {
@@ -224,6 +236,18 @@
 "status": "Out",
 "return_date": "2026-12-27",
 "injury": "Right Ankle Sprain"
+},
+{
+"athlete_id": "2990992",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Back"
+},
+{
+"athlete_id": "4433192",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Toe"
 },
 {
 "athlete_id": "4433076",
@@ -592,12 +616,6 @@
 "injury": "Right Hamstring Strain"
 },
 {
-"athlete_id": "4395630",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Right Hip"
-},
-{
 "athlete_id": "5101845",
 "status": "Out",
 "return_date": "2027-01-01",
@@ -614,12 +632,6 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
 "injury": "Left Lower Leg"
-},
-{
-"athlete_id": "5104157",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Rest"
 },
 {
 "athlete_id": "3134908",
@@ -680,12 +692,6 @@
 "status": "Out",
 "return_date": "2026-12-26",
 "injury": "Left Hip Pinched Nerve"
-},
-{
-"athlete_id": "5144126",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
-"injury": "Right Toe Soreness"
 }
 ],
 "rows": [
@@ -750,7 +756,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Right Knee Bruise",
-"updated": "2026-12-21T15:26Z"
+"updated": "2026-12-22T21:02Z"
 },
 {
 "athlete_id": "4432194",
@@ -804,16 +810,25 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Right Hand",
-"updated": "2026-12-16T22:07Z"
+"updated": "2026-12-22T19:54Z"
 },
 {
 "athlete_id": "4397189",
 "name": "Jalen Smith",
 "team_name": "Chicago Bulls",
+"status": "Out",
+"return_date": "2026-12-26",
+"injury": "Left Calf Strain",
+"updated": "2026-12-22T19:51Z"
+},
+{
+"athlete_id": "5242496",
+"name": "Noa Essengue",
+"team_name": "Chicago Bulls",
 "status": "Day-To-Day",
 "return_date": "2026-12-23",
-"injury": "Left Calf Strain",
-"updated": "2026-12-22T15:48Z"
+"injury": "Hip",
+"updated": "2026-12-22T20:08Z"
 },
 {
 "athlete_id": "5106268",
@@ -892,9 +907,9 @@
 "name": "Tarik Biberovic",
 "team_name": "Dallas Mavericks",
 "status": "Out",
-"return_date": "2026-12-22",
+"return_date": "2026-12-23",
 "injury": "Right Heel Inflammation",
-"updated": "2026-12-22T00:35Z"
+"updated": "2026-12-22T20:43Z"
 },
 {
 "athlete_id": "4698719",
@@ -945,10 +960,19 @@
 "athlete_id": "3213",
 "name": "Al Horford",
 "team_name": "Golden State Warriors",
+"status": "Out",
+"return_date": "2026-12-23",
+"injury": "Back",
+"updated": "2026-12-22T20:24Z"
+},
+{
+"athlete_id": "4397886",
+"name": "Charles Bassey",
+"team_name": "Golden State Warriors",
 "status": "Day-To-Day",
 "return_date": "2026-12-22",
-"injury": "Back",
-"updated": "2026-12-22T01:23Z"
+"injury": "Illness",
+"updated": "2026-12-22T20:27Z"
 },
 {
 "athlete_id": "4066436",
@@ -963,10 +987,10 @@
 "athlete_id": "6589",
 "name": "Draymond Green",
 "team_name": "Golden State Warriors",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
+"status": "Out",
+"return_date": "2026-12-23",
 "injury": "Abdomen",
-"updated": "2026-12-22T01:23Z"
+"updated": "2026-12-22T20:23Z"
 },
 {
 "athlete_id": "3134903",
@@ -1008,10 +1032,10 @@
 "athlete_id": "3975",
 "name": "Stephen Curry",
 "team_name": "Golden State Warriors",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
+"status": "Out",
+"return_date": "2026-12-23",
 "injury": "Right Elbow",
-"updated": "2026-12-22T15:02Z"
+"updated": "2026-12-22T20:21Z"
 },
 {
 "athlete_id": "4432639",
@@ -1021,6 +1045,24 @@
 "return_date": "2026-12-27",
 "injury": "Right Ankle Sprain",
 "updated": "2026-12-22T17:27Z"
+},
+{
+"athlete_id": "2990992",
+"name": "Marcus Smart",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Back",
+"updated": "2026-12-22T20:51Z"
+},
+{
+"athlete_id": "4433192",
+"name": "Tari Eason",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-23",
+"injury": "Toe",
+"updated": "2026-12-22T20:41Z"
 },
 {
 "athlete_id": "4433076",
@@ -1572,15 +1614,6 @@
 "updated": "2026-12-14T17:28Z"
 },
 {
-"athlete_id": "4395630",
-"name": "Devin Vassell",
-"team_name": "San Antonio Spurs",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Right Hip",
-"updated": "2026-12-22T15:54Z"
-},
-{
 "athlete_id": "5101845",
 "name": "Jayden Quaintance",
 "team_name": "San Antonio Spurs",
@@ -1606,15 +1639,6 @@
 "return_date": "2026-12-27",
 "injury": "Left Lower Leg",
 "updated": "2026-12-22T16:11Z"
-},
-{
-"athlete_id": "5104157",
-"name": "Victor Wembanyama",
-"team_name": "San Antonio Spurs",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Rest",
-"updated": "2026-12-22T15:53Z"
 },
 {
 "athlete_id": "3134908",
@@ -1705,15 +1729,6 @@
 "return_date": "2026-12-26",
 "injury": "Left Hip Pinched Nerve",
 "updated": "2026-12-02T20:48Z"
-},
-{
-"athlete_id": "5144126",
-"name": "Will Riley",
-"team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-22",
-"injury": "Right Toe Soreness",
-"updated": "2026-12-21T22:06Z"
 }
 ]
 }
