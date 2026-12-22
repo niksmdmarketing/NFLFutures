@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-22T1602Z",
-"feed_timestamp": "2026-12-22T16:02:49Z",
+"collected_utc": "2026-12-22T1906Z",
+"feed_timestamp": "2026-12-22T19:06:45Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -143,7 +143,7 @@
 },
 {
 "athlete_id": "4698719",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Right Thumb Sprain"
 },
@@ -158,6 +158,12 @@
 "status": "Out",
 "return_date": "2026-12-23",
 "injury": "Right Hamstring"
+},
+{
+"athlete_id": "3908845",
+"status": "Day-To-Day",
+"return_date": "2026-12-22",
+"injury": "Hamstring"
 },
 {
 "athlete_id": "2990962",
@@ -215,15 +221,9 @@
 },
 {
 "athlete_id": "4432639",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
+"status": "Out",
+"return_date": "2026-12-27",
 "injury": "Right Ankle Sprain"
-},
-{
-"athlete_id": "2991235",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Back"
 },
 {
 "athlete_id": "4433076",
@@ -263,13 +263,13 @@
 },
 {
 "athlete_id": "4396907",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Rest"
 },
 {
 "athlete_id": "4432170",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Illness"
 },
@@ -281,7 +281,7 @@
 },
 {
 "athlete_id": "5060631",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Left Face Bruise"
 },
@@ -402,7 +402,7 @@
 {
 "athlete_id": "2528426",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-25",
 "injury": "Right Foot Plantar Fasciitis"
 },
 {
@@ -610,6 +610,12 @@
 "injury": "Right Hamstring Strain"
 },
 {
+"athlete_id": "5105337",
+"status": "Day-To-Day",
+"return_date": "2026-12-27",
+"injury": "Left Lower Leg"
+},
+{
 "athlete_id": "5104157",
 "status": "Day-To-Day",
 "return_date": "2026-12-23",
@@ -642,13 +648,13 @@
 {
 "athlete_id": "5041955",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-26",
 "injury": "Right Groin Strain"
 },
 {
 "athlete_id": "4432811",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-26",
 "injury": "Right Ankle Sprain"
 },
 {
@@ -894,10 +900,10 @@
 "athlete_id": "4698719",
 "name": "Trevon Brazile",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Right Thumb Sprain",
-"updated": "2026-12-21T01:10Z"
+"updated": "2026-12-22T15:56Z"
 },
 {
 "athlete_id": "4432166",
@@ -916,6 +922,15 @@
 "return_date": "2026-12-23",
 "injury": "Right Hamstring",
 "updated": "2026-12-21T23:09Z"
+},
+{
+"athlete_id": "3908845",
+"name": "John Collins",
+"team_name": "Detroit Pistons",
+"status": "Day-To-Day",
+"return_date": "2026-12-22",
+"injury": "Hamstring",
+"updated": "2026-12-22T18:48Z"
 },
 {
 "athlete_id": "2990962",
@@ -1002,19 +1017,10 @@
 "athlete_id": "4432639",
 "name": "Jabari Smith Jr.",
 "team_name": "Houston Rockets",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
+"status": "Out",
+"return_date": "2026-12-27",
 "injury": "Right Ankle Sprain",
-"updated": "2026-12-20T22:10Z"
-},
-{
-"athlete_id": "2991235",
-"name": "Steven Adams",
-"team_name": "Houston Rockets",
-"status": "Day-To-Day",
-"return_date": "2026-12-23",
-"injury": "Back",
-"updated": "2026-12-21T15:19Z"
+"updated": "2026-12-22T17:27Z"
 },
 {
 "athlete_id": "4433076",
@@ -1074,19 +1080,19 @@
 "athlete_id": "4396907",
 "name": "Darius Garland",
 "team_name": "LA Clippers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Rest",
-"updated": "2026-12-21T20:33Z"
+"updated": "2026-12-22T15:57Z"
 },
 {
 "athlete_id": "4432170",
 "name": "Isaiah Jackson",
 "team_name": "LA Clippers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Illness",
-"updated": "2026-12-21T20:38Z"
+"updated": "2026-12-22T15:56Z"
 },
 {
 "athlete_id": "4396818",
@@ -1101,10 +1107,10 @@
 "athlete_id": "5060631",
 "name": "Adou Thiero",
 "team_name": "Los Angeles Lakers",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-23",
 "injury": "Left Face Bruise",
-"updated": "2026-12-21T21:13Z"
+"updated": "2026-12-22T15:56Z"
 },
 {
 "athlete_id": "5105550",
@@ -1282,7 +1288,7 @@
 "name": "Jordan Clarkson",
 "team_name": "New York Knicks",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-25",
 "injury": "Right Foot Plantar Fasciitis",
 "updated": "2026-12-16T23:48Z"
 },
@@ -1593,6 +1599,15 @@
 "updated": "2026-12-10T16:22Z"
 },
 {
+"athlete_id": "5105337",
+"name": "Maliq Brown",
+"team_name": "San Antonio Spurs",
+"status": "Day-To-Day",
+"return_date": "2026-12-27",
+"injury": "Left Lower Leg",
+"updated": "2026-12-22T16:11Z"
+},
+{
 "athlete_id": "5104157",
 "name": "Victor Wembanyama",
 "team_name": "San Antonio Spurs",
@@ -1642,7 +1657,7 @@
 "name": "Darryn Peterson",
 "team_name": "Utah Jazz",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-26",
 "injury": "Right Groin Strain",
 "updated": "2026-12-15T17:32Z"
 },
@@ -1651,9 +1666,9 @@
 "name": "Josh Green",
 "team_name": "Utah Jazz",
 "status": "Out",
-"return_date": "2026-12-23",
+"return_date": "2026-12-26",
 "injury": "Right Ankle Sprain",
-"updated": "2026-12-05T21:34Z"
+"updated": "2026-12-22T18:34Z"
 },
 {
 "athlete_id": "4606840",
