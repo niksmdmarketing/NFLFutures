@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T15:58:51+00:00",
+ "generated_utc": "2026-12-24T15:54:42+00:00",
  "season_window": [
   2016,
   2027
@@ -133,26 +133,26 @@
       "teams": "MIN",
       "season": 2016,
       "season_type": "Regular Season",
-      "o_rapm": -0.4789425516612076,
-      "d_rapm": 2.7334651711851445,
-      "rapm": 2.2545226195239367,
+      "o_rapm": -0.4789233826156954,
+      "d_rapm": 2.7333447581801535,
+      "rapm": 2.254421375564458,
       "off_poss": 1118,
       "def_poss": 1104,
-      "o_adj_rapm": -0.6539852367704025,
-      "d_adj_rapm": 3.34298971265697,
-      "adj_rapm": 2.6890044758865677,
-      "ospm": -0.13480185214240437,
-      "dspm": 0.8681195446710087,
-      "spm": 0.7333176925286043,
+      "o_adj_rapm": -0.6846870503596664,
+      "d_adj_rapm": 3.3402262224033934,
+      "adj_rapm": 2.655539172043727,
+      "ospm": -0.13441221274009152,
+      "dspm": 0.8697787803242036,
+      "spm": 0.7353665675841121,
       "min": 558.0,
       "gp": 38,
       "obpm": -2.0564340157362357,
       "dbpm": 2.1712553018649947,
       "bpm": 0.11482128612875897,
-      "war": 3.0440085175040115,
-      "boban_filtered_skill": 2.2543750409608396,
-      "boban_projected_rating": 1.9480978146935062,
-      "boban_projected_sd": 1.2872372033643402,
+      "war": 3.043936079888193,
+      "boban_filtered_skill": 2.2542814582111896,
+      "boban_projected_rating": 1.934089696067523,
+      "boban_projected_sd": 1.2858817012673684,
       "o_rapm_n": 1118,
       "d_rapm_n": 1104,
       "rapm_n": 2222,
@@ -201,12 +201,12 @@
       "boban_filtered_skill_pct": NaN,
       "boban_projected_rating_pct": NaN,
       "boban_projected_sd_pct": NaN,
-      "o_box_prior": -0.21607900867453958,
-      "d_box_prior": 1.2368414930823108,
-      "box_prior": 1.0207624844077712,
-      "o_reml_rapm": -0.5161586207489531,
-      "d_reml_rapm": 3.251477246706263,
-      "reml_rapm": 2.73531862595731
+      "o_box_prior": -0.21608966013867245,
+      "d_box_prior": 1.236829263374266,
+      "box_prior": 1.0207396032355935,
+      "o_reml_rapm": -0.5161844476658295,
+      "d_reml_rapm": 3.2513424050060182,
+      "reml_rapm": 2.7351579573401885
      },
      "null_share_over_5pct": {
       "o_rapm_rank": 0.573,
@@ -284,9 +284,9 @@
       "entity": "player",
       "category": "player_impact_playoffs",
       "metric": "adj_rapm",
-      "mean": 4.173975083901791,
-      "median": 5.424658643934732,
-      "sd": 2.790403027231954,
+      "mean": 4.177167642717336,
+      "median": 5.429226350420157,
+      "sd": 2.793282220807858,
       "n": 3,
       "qualifier_min": NaN
      },
@@ -333,7 +333,7 @@
       2026,
       2027
      ],
-     "rows": 7588480,
+     "rows": 7596027,
      "columns": [
       "game_id",
       "action_number",
@@ -377,7 +377,7 @@
   },
   "nba_stats_game_matchups": {
    "files": 10,
-   "size_mb": 550.8,
+   "size_mb": 551.0,
    "seasons": [
     2018,
     2019,
@@ -405,7 +405,7 @@
       2026,
       2027
      ],
-     "rows": 2254493,
+     "rows": 2255055,
      "columns": [
       "off_team_id",
       "off_team_city",
@@ -733,7 +733,7 @@
       2026,
       2027
      ],
-     "rows": 6436,
+     "rows": 6438,
      "columns": [
       "player_id",
       "player_name",
@@ -820,7 +820,7 @@
       2026,
       2027
      ],
-     "rows": 6436,
+     "rows": 6438,
      "columns": [
       "player_id",
       "player_name",
@@ -1214,7 +1214,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -1405,7 +1405,7 @@
       2026,
       2027
      ],
-     "rows": 7966,
+     "rows": 7969,
      "columns": [
       "player_id",
       "player_name",
@@ -1524,7 +1524,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -1643,7 +1643,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -1782,7 +1782,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -1921,7 +1921,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -2610,7 +2610,7 @@
       2026,
       2027
      ],
-     "rows": 8874,
+     "rows": 8877,
      "columns": [
       "player_id",
       "player_name",
@@ -4120,7 +4120,7 @@
       2026,
       2027
      ],
-     "rows": 1292843,
+     "rows": 1293096,
      "columns": [
       "season_id",
       "off_player_id",
@@ -4204,7 +4204,7 @@
       2026,
       2027
      ],
-     "rows": 1292843,
+     "rows": 1293096,
      "columns": [
       "season_id",
       "off_player_id",
@@ -4585,7 +4585,7 @@
   },
   "nba_stats_player_game_logs": {
    "files": 12,
-   "size_mb": 50.1,
+   "size_mb": 50.2,
    "seasons": [
     2016,
     2017,
@@ -4617,7 +4617,7 @@
       2026,
       2027
      ],
-     "rows": 310492,
+     "rows": 310835,
      "columns": [
       "season_id",
       "player_id",
@@ -4703,7 +4703,7 @@
   },
   "nba_stats_possessions": {
    "files": 12,
-   "size_mb": 83.5,
+   "size_mb": 83.6,
    "seasons": [
     2016,
     2017,
@@ -4735,7 +4735,7 @@
       2026,
       2027
      ],
-     "rows": 3037864,
+     "rows": 3040760,
      "columns": [
       "game_id",
       "period",
@@ -7761,7 +7761,7 @@
       2026,
       2027
      ],
-     "rows": 3924,
+     "rows": 3929,
      "columns": [
       "season_id",
       "player_id",
@@ -7840,7 +7840,7 @@
       2026,
       2027
      ],
-     "rows": 3924,
+     "rows": 3929,
      "columns": [
       "season_id",
       "player_id",
@@ -7919,7 +7919,7 @@
       2026,
       2027
      ],
-     "rows": 3670,
+     "rows": 3674,
      "columns": [
       "season_id",
       "player_id",
@@ -7998,7 +7998,7 @@
       2026,
       2027
      ],
-     "rows": 3670,
+     "rows": 3674,
      "columns": [
       "season_id",
       "player_id",
@@ -8077,7 +8077,7 @@
       2026,
       2027
      ],
-     "rows": 3086,
+     "rows": 3091,
      "columns": [
       "season_id",
       "player_id",
@@ -8156,7 +8156,7 @@
       2026,
       2027
      ],
-     "rows": 3086,
+     "rows": 3091,
      "columns": [
       "season_id",
       "player_id",
@@ -8235,7 +8235,7 @@
       2026,
       2027
      ],
-     "rows": 4565,
+     "rows": 4573,
      "columns": [
       "season_id",
       "player_id",
@@ -8314,7 +8314,7 @@
       2026,
       2027
      ],
-     "rows": 4565,
+     "rows": 4573,
      "columns": [
       "season_id",
       "player_id",
@@ -8393,7 +8393,7 @@
       2026,
       2027
      ],
-     "rows": 3080,
+     "rows": 3082,
      "columns": [
       "season_id",
       "player_id",
@@ -8472,7 +8472,7 @@
       2026,
       2027
      ],
-     "rows": 3080,
+     "rows": 3082,
      "columns": [
       "season_id",
       "player_id",
@@ -8551,7 +8551,7 @@
       2026,
       2027
      ],
-     "rows": 4283,
+     "rows": 4288,
      "columns": [
       "season_id",
       "player_id",
@@ -8630,7 +8630,7 @@
       2026,
       2027
      ],
-     "rows": 4283,
+     "rows": 4288,
      "columns": [
       "season_id",
       "player_id",
@@ -8709,7 +8709,7 @@
       2026,
       2027
      ],
-     "rows": 3460,
+     "rows": 3464,
      "columns": [
       "season_id",
       "player_id",
@@ -8788,7 +8788,7 @@
       2026,
       2027
      ],
-     "rows": 3460,
+     "rows": 3464,
      "columns": [
       "season_id",
       "player_id",
@@ -8867,7 +8867,7 @@
       2026,
       2027
      ],
-     "rows": 3694,
+     "rows": 3697,
      "columns": [
       "season_id",
       "player_id",
@@ -8946,7 +8946,7 @@
       2026,
       2027
      ],
-     "rows": 3694,
+     "rows": 3697,
      "columns": [
       "season_id",
       "player_id",
@@ -9183,7 +9183,7 @@
       2026,
       2027
      ],
-     "rows": 4004,
+     "rows": 4007,
      "columns": [
       "season_id",
       "player_id",
@@ -9262,7 +9262,7 @@
       2026,
       2027
      ],
-     "rows": 4004,
+     "rows": 4007,
      "columns": [
       "season_id",
       "player_id",
@@ -9341,7 +9341,7 @@
       2026,
       2027
      ],
-     "rows": 1945,
+     "rows": 1946,
      "columns": [
       "season_id",
       "player_id",
@@ -9420,7 +9420,7 @@
       2026,
       2027
      ],
-     "rows": 1945,
+     "rows": 1946,
      "columns": [
       "season_id",
       "player_id",
@@ -9499,7 +9499,7 @@
       2026,
       2027
      ],
-     "rows": 4613,
+     "rows": 4612,
      "columns": [
       "season_id",
       "player_id",
@@ -9578,7 +9578,7 @@
       2026,
       2027
      ],
-     "rows": 4613,
+     "rows": 4612,
      "columns": [
       "season_id",
       "player_id",
@@ -9657,7 +9657,7 @@
       2026,
       2027
      ],
-     "rows": 3602,
+     "rows": 3604,
      "columns": [
       "season_id",
       "player_id",
@@ -9736,7 +9736,7 @@
       2026,
       2027
      ],
-     "rows": 3602,
+     "rows": 3604,
      "columns": [
       "season_id",
       "player_id",
@@ -9815,7 +9815,7 @@
       2026,
       2027
      ],
-     "rows": 3469,
+     "rows": 3473,
      "columns": [
       "season_id",
       "player_id",
@@ -9894,7 +9894,7 @@
       2026,
       2027
      ],
-     "rows": 3469,
+     "rows": 3473,
      "columns": [
       "season_id",
       "player_id",
@@ -10131,7 +10131,7 @@
       2026,
       2027
      ],
-     "rows": 5262,
+     "rows": 5265,
      "columns": [
       "season_id",
       "player_id",
@@ -10210,7 +10210,7 @@
       2026,
       2027
      ],
-     "rows": 5262,
+     "rows": 5265,
      "columns": [
       "season_id",
       "player_id",
@@ -10289,7 +10289,7 @@
       2026,
       2027
      ],
-     "rows": 5023,
+     "rows": 5026,
      "columns": [
       "season_id",
       "player_id",
@@ -10368,7 +10368,7 @@
       2026,
       2027
      ],
-     "rows": 5023,
+     "rows": 5026,
      "columns": [
       "season_id",
       "player_id",
@@ -10447,7 +10447,7 @@
       2026,
       2027
      ],
-     "rows": 4981,
+     "rows": 4982,
      "columns": [
       "season_id",
       "player_id",
@@ -10526,7 +10526,7 @@
       2026,
       2027
      ],
-     "rows": 4981,
+     "rows": 4982,
      "columns": [
       "season_id",
       "player_id",
