@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-24T08:55:59+00:00",
- "last_attempt_at": "2026-12-24T08:55:59+00:00",
+ "generated_at": "2026-12-24T17:18:25+00:00",
+ "last_attempt_at": "2026-12-24T17:18:25+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-24T08:55:59+00:00",
- "report_first_seen_at": "2026-12-24T00:26:16+00:00",
+ "last_success_at": "2026-12-24T17:18:25+00:00",
+ "report_first_seen_at": "2026-12-24T17:18:25+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -39,6 +39,7 @@
   "PIT",
   "SEA",
   "SF",
+  "TB",
   "TEN",
   "WAS"
  ],
@@ -78,8 +79,7 @@
  ],
  "missing_teams": [
   "DET",
-  "NYG",
-  "TB"
+  "NYG"
  ],
  "source_game_dates": [
   "2026-12-24",
@@ -89,7 +89,7 @@
   "2026-12-28"
  ],
  "status_counts": {
-  "No game status": 286,
+  "No game status": 292,
   "Out": 10,
   "Questionable": 4
  },
@@ -163,6 +163,16 @@
    "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/karson-sharar/"
+  },
+  {
+   "team": "ARI",
+   "player_id": "ke-shawn-williams",
+   "player": "Ke'Shawn Williams",
+   "position": "WR",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/ke-shawn-williams/"
   },
   {
    "team": "ARI",
@@ -2925,6 +2935,56 @@
    "player_url": "https://www.nfl.com/players/upton-stout/"
   },
   {
+   "team": "TB",
+   "player_id": "alex-anzalone",
+   "player": "Alex Anzalone",
+   "position": "LB",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/alex-anzalone/"
+  },
+  {
+   "team": "TB",
+   "player_id": "antoine-winfield-jr",
+   "player": "Antoine Winfield Jr.",
+   "position": "S",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/antoine-winfield-jr/"
+  },
+  {
+   "team": "TB",
+   "player_id": "bucky-irving",
+   "player": "Bucky Irving",
+   "position": "RB",
+   "injury": null,
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/bucky-irving/"
+  },
+  {
+   "team": "TB",
+   "player_id": "evan-deckers",
+   "player": "Evan Deckers",
+   "position": "LS",
+   "injury": null,
+   "practice_status": "Full Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/evan-deckers/"
+  },
+  {
+   "team": "TB",
+   "player_id": "justin-skule",
+   "player": "Justin Skule",
+   "position": "T",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/justin-skule/"
+  },
+  {
    "team": "TEN",
    "player_id": "carnell-tate",
    "player": "Carnell Tate",
@@ -3096,6 +3156,120 @@
   }
  ],
  "recent_changes": [
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "TB",
+   "player_id": "justin-skule",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "TB",
+    "player_id": "justin-skule",
+    "player": "Justin Skule",
+    "position": "T",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/justin-skule/"
+   }
+  },
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "TB",
+   "player_id": "evan-deckers",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "TB",
+    "player_id": "evan-deckers",
+    "player": "Evan Deckers",
+    "position": "LS",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/evan-deckers/"
+   }
+  },
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "TB",
+   "player_id": "bucky-irving",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "TB",
+    "player_id": "bucky-irving",
+    "player": "Bucky Irving",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/bucky-irving/"
+   }
+  },
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "TB",
+   "player_id": "antoine-winfield-jr",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "TB",
+    "player_id": "antoine-winfield-jr",
+    "player": "Antoine Winfield Jr.",
+    "position": "S",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/antoine-winfield-jr/"
+   }
+  },
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "TB",
+   "player_id": "alex-anzalone",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "TB",
+    "player_id": "alex-anzalone",
+    "player": "Alex Anzalone",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/alex-anzalone/"
+   }
+  },
+  {
+   "observed_at": "2026-12-24T17:18:25+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "ARI",
+   "player_id": "ke-shawn-williams",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "ARI",
+    "player_id": "ke-shawn-williams",
+    "player": "Ke'Shawn Williams",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/ke-shawn-williams/"
+   }
+  },
   {
    "observed_at": "2026-12-24T00:26:16+00:00",
    "season": 2026,
@@ -3786,163 +3960,13 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/darnell-washington/"
    }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PIT",
-   "player_id": "chris-boswell",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "chris-boswell",
-    "player": "Chris Boswell",
-    "position": "K",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/chris-boswell/"
-   }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PIT",
-   "player_id": "cameron-heyward",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PIT",
-    "player_id": "cameron-heyward",
-    "player": "Cameron Heyward",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cameron-heyward/"
-   }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PHI",
-   "player_id": "will-shipley",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "will-shipley",
-    "player": "Will Shipley",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/will-shipley/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "will-shipley",
-    "player": "Will Shipley",
-    "position": "RB",
-    "injury": "Abdomen",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/will-shipley/"
-   }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PHI",
-   "player_id": "tariq-woolen",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "tariq-woolen",
-    "player": "Riq Woolen",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/tariq-woolen/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "tariq-woolen",
-    "player": "Riq Woolen",
-    "position": "CB",
-    "injury": "Quadricep",
-    "practice_status": "Limited Participation in Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/tariq-woolen/"
-   }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PHI",
-   "player_id": "saquon-barkley",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "saquon-barkley",
-    "player": "Saquon Barkley",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/saquon-barkley/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "saquon-barkley",
-    "player": "Saquon Barkley",
-    "position": "RB",
-    "injury": "Neck",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/saquon-barkley/"
-   }
-  },
-  {
-   "observed_at": "2026-12-24T00:26:16+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "PHI",
-   "player_id": "kelee-ringo",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "kelee-ringo",
-    "player": "Kelee Ringo",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/kelee-ringo/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "kelee-ringo",
-    "player": "Kelee Ringo",
-    "position": "CB",
-    "injury": "Hamstring",
-    "practice_status": "Limited Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/kelee-ringo/"
-   }
   }
  ],
- "distinct_reports": 93,
- "checks": 713,
+ "distinct_reports": 94,
+ "checks": 714,
  "failed_checks": 0,
  "warnings": [
-  "3 team(s) playing this week are not on the report yet (DET, NYG, TB). Teams usually appear as their game approaches; absence does not mean healthy."
+  "2 team(s) playing this week are not on the report yet (DET, NYG). Teams usually appear as their game approaches; absence does not mean healthy."
  ],
  "projection_effect": "none",
  "return_timeline_coverage": "not_collected",
