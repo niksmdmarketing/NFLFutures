@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-25T1957Z",
-"feed_timestamp": "2026-12-25T19:57:14Z",
+"collected_utc": "2026-12-25T2209Z",
+"feed_timestamp": "2026-12-25T22:09:47Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -158,6 +158,12 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Personal"
+},
+{
+"athlete_id": "4066648",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Illness"
 },
 {
 "athlete_id": "4592427",
@@ -508,12 +514,6 @@
 "injury": "Right Ankle Sprain"
 },
 {
-"athlete_id": "5105637",
-"status": "Day-To-Day",
-"return_date": "2026-12-25",
-"injury": "Right Hamstring Soreness"
-},
-{
 "athlete_id": "4871141",
 "status": "Out",
 "return_date": "2027-10-01",
@@ -524,12 +524,6 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Left Ankle Sprain"
-},
-{
-"athlete_id": "1966",
-"status": "Day-To-Day",
-"return_date": "2026-12-25",
-"injury": "Back"
 },
 {
 "athlete_id": "4278585",
@@ -682,9 +676,15 @@
 "injury": "Right Foot Not Specified"
 },
 {
+"athlete_id": "5174563",
+"status": "Day-To-Day",
+"return_date": "2026-12-26",
+"injury": "Right Groin Soreness"
+},
+{
 "athlete_id": "4997537",
 "status": "Out",
-"return_date": "2026-12-26",
+"return_date": "2026-12-27",
 "injury": "Left Hip Pinched Nerve"
 }
 ],
@@ -922,6 +922,15 @@
 "return_date": "2027-01-02",
 "injury": "Personal",
 "updated": "2026-12-24T23:30Z"
+},
+{
+"athlete_id": "4066648",
+"name": "Rui Hachimura",
+"team_name": "Denver Nuggets",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Illness",
+"updated": "2026-12-25T20:34Z"
 },
 {
 "athlete_id": "4592427",
@@ -1446,15 +1455,6 @@
 "updated": "2026-12-21T16:20Z"
 },
 {
-"athlete_id": "5105637",
-"name": "Adem Bona",
-"team_name": "Philadelphia 76ers",
-"status": "Day-To-Day",
-"return_date": "2026-12-25",
-"injury": "Right Hamstring Soreness",
-"updated": "2026-12-25T01:23Z"
-},
-{
 "athlete_id": "4871141",
 "name": "Ariel Hukporti",
 "team_name": "Philadelphia 76ers",
@@ -1471,15 +1471,6 @@
 "return_date": "2026-12-29",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-25T16:11Z"
-},
-{
-"athlete_id": "1966",
-"name": "LeBron James",
-"team_name": "Philadelphia 76ers",
-"status": "Day-To-Day",
-"return_date": "2026-12-25",
-"injury": "Back",
-"updated": "2026-12-25T01:07Z"
 },
 {
 "athlete_id": "4278585",
@@ -1623,7 +1614,7 @@
 "status": "Out",
 "return_date": "2026-12-26",
 "injury": "Right Oblique Strain",
-"updated": "2026-12-23T23:39Z"
+"updated": "2026-12-25T21:55Z"
 },
 {
 "athlete_id": "4431893",
@@ -1686,7 +1677,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-26",
 "injury": "Back Soreness",
-"updated": "2026-12-25T15:44Z"
+"updated": "2026-12-25T21:54Z"
 },
 {
 "athlete_id": "4606840",
@@ -1707,11 +1698,20 @@
 "updated": "2026-10-28T18:38Z"
 },
 {
+"athlete_id": "5174563",
+"name": "Kyshawn George",
+"team_name": "Washington Wizards",
+"status": "Day-To-Day",
+"return_date": "2026-12-26",
+"injury": "Right Groin Soreness",
+"updated": "2026-12-25T21:52Z"
+},
+{
 "athlete_id": "4997537",
 "name": "Tristan Vukcevic",
 "team_name": "Washington Wizards",
 "status": "Out",
-"return_date": "2026-12-26",
+"return_date": "2026-12-27",
 "injury": "Left Hip Pinched Nerve",
 "updated": "2026-12-02T20:48Z"
 }
