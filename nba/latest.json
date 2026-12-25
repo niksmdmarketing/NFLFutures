@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-24T2303Z",
-"feed_timestamp": "2026-12-24T23:03:15Z",
+"collected_utc": "2026-12-25T0107Z",
+"feed_timestamp": "2026-12-25T01:07:34Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -154,9 +154,21 @@
 "injury": "Right Ankle"
 },
 {
+"athlete_id": "3978",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Personal"
+},
+{
+"athlete_id": "4592427",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Left Thumb Sprain"
+},
+{
 "athlete_id": "4698719",
 "status": "Out",
-"return_date": "2026-12-25",
+"return_date": "2026-12-27",
 "injury": "Right Thumb Sprain"
 },
 {
@@ -180,8 +192,14 @@
 {
 "athlete_id": "4066436",
 "status": "Out",
-"return_date": "2026-12-25",
+"return_date": "2026-12-27",
 "injury": "Left Knee Soreness"
+},
+{
+"athlete_id": "6589",
+"status": "Out",
+"return_date": "2026-12-25",
+"injury": "Left Abdomen"
 },
 {
 "athlete_id": "6430",
@@ -200,6 +218,12 @@
 "status": "Out",
 "return_date": "2027-01-15",
 "injury": "Left Knee Surgery"
+},
+{
+"athlete_id": "3975",
+"status": "Day-To-Day",
+"return_date": "2026-12-25",
+"injury": "Right Elbow"
 },
 {
 "athlete_id": "4432639",
@@ -340,15 +364,33 @@
 "injury": "Right Knee Surgery"
 },
 {
+"athlete_id": "4592492",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Right Ankle Sprain"
+},
+{
+"athlete_id": "3934673",
+"status": "Out",
+"return_date": "2026-12-25",
+"injury": "Right Achilles Surgery"
+},
+{
 "athlete_id": "5279133",
 "status": "Out",
 "return_date": "2026-12-27",
 "injury": "Left Knee Sprain"
 },
 {
-"athlete_id": "4432847",
+"athlete_id": "4433247",
 "status": "Day-To-Day",
 "return_date": "2026-12-25",
+"injury": "Foot"
+},
+{
+"athlete_id": "4432847",
+"status": "Out",
+"return_date": "2026-12-27",
 "injury": "Left Wrist Bruise"
 },
 {
@@ -873,13 +915,31 @@
 "updated": "2026-12-23T23:36Z"
 },
 {
+"athlete_id": "3978",
+"name": "DeMar DeRozan",
+"team_name": "Denver Nuggets",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Personal",
+"updated": "2026-12-24T23:30Z"
+},
+{
+"athlete_id": "4592427",
+"name": "Spencer Jones",
+"team_name": "Denver Nuggets",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Left Thumb Sprain",
+"updated": "2026-12-25T00:56Z"
+},
+{
 "athlete_id": "4698719",
 "name": "Trevon Brazile",
 "team_name": "Denver Nuggets",
 "status": "Out",
-"return_date": "2026-12-25",
+"return_date": "2026-12-27",
 "injury": "Right Thumb Sprain",
-"updated": "2026-12-23T01:03Z"
+"updated": "2026-12-25T00:53Z"
 },
 {
 "athlete_id": "4432166",
@@ -913,9 +973,18 @@
 "name": "De'Anthony Melton",
 "team_name": "Golden State Warriors",
 "status": "Out",
-"return_date": "2026-12-25",
+"return_date": "2026-12-27",
 "injury": "Left Knee Soreness",
 "updated": "2026-12-23T20:54Z"
+},
+{
+"athlete_id": "6589",
+"name": "Draymond Green",
+"team_name": "Golden State Warriors",
+"status": "Out",
+"return_date": "2026-12-25",
+"injury": "Left Abdomen",
+"updated": "2026-12-25T00:48Z"
 },
 {
 "athlete_id": "6430",
@@ -943,6 +1012,15 @@
 "return_date": "2027-01-15",
 "injury": "Left Knee Surgery",
 "updated": "2026-12-11T01:09Z"
+},
+{
+"athlete_id": "3975",
+"name": "Stephen Curry",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-25",
+"injury": "Right Elbow",
+"updated": "2026-12-25T00:43Z"
 },
 {
 "athlete_id": "4432639",
@@ -1152,22 +1230,49 @@
 "updated": "2026-12-24T19:06Z"
 },
 {
+"athlete_id": "4592492",
+"name": "Bones Hyland",
+"team_name": "Minnesota Timberwolves",
+"status": "Out",
+"return_date": "2026-12-27",
+"injury": "Right Ankle Sprain",
+"updated": "2026-12-24T23:09Z"
+},
+{
+"athlete_id": "3934673",
+"name": "Donte DiVincenzo",
+"team_name": "Minnesota Timberwolves",
+"status": "Out",
+"return_date": "2026-12-25",
+"injury": "Right Achilles Surgery",
+"updated": "2026-12-24T23:22Z"
+},
+{
 "athlete_id": "5279133",
 "name": "Joan Beringer",
 "team_name": "Minnesota Timberwolves",
 "status": "Out",
 "return_date": "2026-12-27",
 "injury": "Left Knee Sprain",
-"updated": "2026-12-16T17:45Z"
+"updated": "2026-12-24T23:06Z"
+},
+{
+"athlete_id": "4433247",
+"name": "Jonathan Kuminga",
+"team_name": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"return_date": "2026-12-25",
+"injury": "Foot",
+"updated": "2026-12-24T23:06Z"
 },
 {
 "athlete_id": "4432847",
 "name": "Terrence Shannon Jr.",
 "team_name": "Minnesota Timberwolves",
-"status": "Day-To-Day",
-"return_date": "2026-12-25",
+"status": "Out",
+"return_date": "2026-12-27",
 "injury": "Left Wrist Bruise",
-"updated": "2026-12-24T18:39Z"
+"updated": "2026-12-24T23:12Z"
 },
 {
 "athlete_id": "4683634",
