@@ -1,0 +1,71 @@
+{
+ "checked_utc": "2026-12-26T06:25:05Z",
+ "sports": [
+  {
+   "sport": "NFL",
+   "season": 2026,
+   "results_through": "week 15 (+4 games of week 16)",
+   "games_awaiting": 0,
+   "games_overdue": 0,
+   "oldest_overdue": null,
+   "status": "current",
+   "note": "",
+   "model_updated_utc": "2026-12-26T06:14+00:00"
+  },
+  {
+   "sport": "NBA",
+   "season": 2027,
+   "results_through": "2026-12-23",
+   "games_awaiting": 5,
+   "games_overdue": 0,
+   "oldest_overdue": null,
+   "status": "current",
+   "note": "5 games dated 2026-12-25 not in yet (normal: still being played, or waiting on the source's daily update)",
+   "model_updated_utc": "2026-12-26T06:22+00:00"
+  },
+  {
+   "sport": "NHL",
+   "season": 2026,
+   "results_through": null,
+   "games_awaiting": null,
+   "games_overdue": null,
+   "oldest_overdue": null,
+   "status": "unknown",
+   "note": "schedule.json unreadable (FileNotFoundError); games_2026.json unreadable (FileNotFoundError)",
+   "model_updated_utc": "2026-12-26T06:20+00:00"
+  },
+  {
+   "sport": "NBL",
+   "season": 2026,
+   "results_through": "2026-12-25",
+   "games_awaiting": 0,
+   "games_overdue": 0,
+   "oldest_overdue": null,
+   "status": "current",
+   "note": "",
+   "model_updated_utc": "2026-12-26T06:22+00:00"
+  },
+  {
+   "sport": "AFL",
+   "season": 2026,
+   "results_through": "2026-09-26",
+   "games_awaiting": 0,
+   "games_overdue": 0,
+   "oldest_overdue": null,
+   "status": "off-season",
+   "note": "",
+   "model_updated_utc": "2026-12-26T06:22+00:00"
+  },
+  {
+   "sport": "CFB",
+   "season": 2026,
+   "results_through": "2026-12-25",
+   "games_awaiting": null,
+   "games_overdue": null,
+   "oldest_overdue": null,
+   "status": "current",
+   "note": "no fixture list: judged on the last result being 1 day old",
+   "model_updated_utc": "2026-12-26T06:25:04.317454+00:00"
+  }
+ ]
+}
