@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-25T22:03:04+00:00",
- "last_attempt_at": "2026-12-25T22:03:04+00:00",
+ "generated_at": "2026-12-26T00:04:37+00:00",
+ "last_attempt_at": "2026-12-26T00:04:37+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-25T22:03:04+00:00",
- "report_first_seen_at": "2026-12-24T22:59:54+00:00",
+ "last_success_at": "2026-12-26T00:04:37+00:00",
+ "report_first_seen_at": "2026-12-26T00:04:37+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -88,9 +88,9 @@
   "2026-12-28"
  ],
  "status_counts": {
-  "No game status": 282,
+  "No game status": 283,
   "Out": 37,
-  "Questionable": 20
+  "Questionable": 19
  },
  "rows": [
   {
@@ -1568,9 +1568,9 @@
    "player_id": "akeem-davis-gaither",
    "player": "Akeem Davis-Gaither",
    "position": "LB",
-   "injury": "Knee",
+   "injury": null,
    "practice_status": "Full Participation in Practice",
-   "game_status": "Questionable",
+   "game_status": null,
    "player_url": "https://www.nfl.com/players/akeem-davis-gaither/"
   },
   {
@@ -3486,6 +3486,34 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2026-12-26T00:04:37+00:00",
+   "season": 2026,
+   "week": 16,
+   "team": "IND",
+   "player_id": "akeem-davis-gaither",
+   "kind": "updated",
+   "before": {
+    "team": "IND",
+    "player_id": "akeem-davis-gaither",
+    "player": "Akeem Davis-Gaither",
+    "position": "LB",
+    "injury": "Knee",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/akeem-davis-gaither/"
+   },
+   "after": {
+    "team": "IND",
+    "player_id": "akeem-davis-gaither",
+    "player": "Akeem Davis-Gaither",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/akeem-davis-gaither/"
+   }
+  },
+  {
    "observed_at": "2026-12-24T22:59:54+00:00",
    "season": 2026,
    "week": 16,
@@ -4468,29 +4496,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/demario-douglas/"
    }
-  },
-  {
-   "observed_at": "2026-12-24T22:59:54+00:00",
-   "season": 2026,
-   "week": 16,
-   "team": "NE",
-   "player_id": "andres-borregales",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "NE",
-    "player_id": "andres-borregales",
-    "player": "Andy Borregales",
-    "position": "K",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/andres-borregales/"
-   }
   }
  ],
- "distinct_reports": 95,
- "checks": 725,
+ "distinct_reports": 96,
+ "checks": 726,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
