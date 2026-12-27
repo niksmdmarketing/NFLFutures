@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-26T2349Z",
-"feed_timestamp": "2026-12-26T23:49:47Z",
+"collected_utc": "2026-12-27T0109Z",
+"feed_timestamp": "2026-12-27T01:09:41Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -78,14 +78,8 @@
 {
 "athlete_id": "4397189",
 "status": "Out",
-"return_date": "2026-12-29",
+"return_date": "2027-01-04",
 "injury": "Left Calf Strain"
-},
-{
-"athlete_id": "5242496",
-"status": "Day-To-Day",
-"return_date": "2026-12-26",
-"injury": "Left Hip Bruise"
 },
 {
 "athlete_id": "4431687",
@@ -131,8 +125,8 @@
 },
 {
 "athlete_id": "5106040",
-"status": "Day-To-Day",
-"return_date": "2026-12-26",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Ankle Pinched Nerve"
 },
 {
@@ -156,7 +150,7 @@
 {
 "athlete_id": "4698719",
 "status": "Out",
-"return_date": "2026-12-27",
+"return_date": "2026-12-28",
 "injury": "Right Thumb Sprain"
 },
 {
@@ -180,7 +174,7 @@
 {
 "athlete_id": "4066436",
 "status": "Out",
-"return_date": "2026-12-27",
+"return_date": "2026-12-28",
 "injury": "Left Knee Soreness"
 },
 {
@@ -200,6 +194,12 @@
 "status": "Out",
 "return_date": "2027-01-15",
 "injury": "Left Knee Surgery"
+},
+{
+"athlete_id": "3975",
+"status": "Day-To-Day",
+"return_date": "2026-12-27",
+"injury": "Elbow"
 },
 {
 "athlete_id": "4432639",
@@ -466,6 +466,12 @@
 "injury": "Left Knee Not Specified"
 },
 {
+"athlete_id": "4397140",
+"status": "Day-To-Day",
+"return_date": "2026-12-26",
+"injury": "Right Hip Soreness"
+},
+{
 "athlete_id": "5214637",
 "status": "Out",
 "return_date": "2027-01-06",
@@ -488,12 +494,6 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Left Ankle Sprain"
-},
-{
-"athlete_id": "4278585",
-"status": "Out",
-"return_date": "2026-12-26",
-"injury": "Right Ankle Sprain"
 },
 {
 "athlete_id": "3155526",
@@ -766,18 +766,9 @@
 "name": "Jalen Smith",
 "team_name": "Chicago Bulls",
 "status": "Out",
-"return_date": "2026-12-29",
+"return_date": "2027-01-04",
 "injury": "Left Calf Strain",
-"updated": "2026-12-25T23:13Z"
-},
-{
-"athlete_id": "5242496",
-"name": "Noa Essengue",
-"team_name": "Chicago Bulls",
-"status": "Day-To-Day",
-"return_date": "2026-12-26",
-"injury": "Left Hip Bruise",
-"updated": "2026-12-26T17:50Z"
+"updated": "2026-12-27T00:30Z"
 },
 {
 "athlete_id": "4431687",
@@ -846,10 +837,10 @@
 "athlete_id": "5106040",
 "name": "Tobi Lawal",
 "team_name": "Dallas Mavericks",
-"status": "Day-To-Day",
-"return_date": "2026-12-26",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Ankle Pinched Nerve",
-"updated": "2026-12-26T17:53Z"
+"updated": "2026-12-27T00:20Z"
 },
 {
 "athlete_id": "3978",
@@ -867,7 +858,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
 "injury": "Illness",
-"updated": "2026-12-26T16:31Z"
+"updated": "2026-12-27T00:10Z"
 },
 {
 "athlete_id": "4592427",
@@ -883,9 +874,9 @@
 "name": "Trevon Brazile",
 "team_name": "Denver Nuggets",
 "status": "Out",
-"return_date": "2026-12-27",
+"return_date": "2026-12-28",
 "injury": "Right Thumb Sprain",
-"updated": "2026-12-25T00:53Z"
+"updated": "2026-12-27T00:11Z"
 },
 {
 "athlete_id": "4432166",
@@ -919,7 +910,7 @@
 "name": "De'Anthony Melton",
 "team_name": "Golden State Warriors",
 "status": "Out",
-"return_date": "2026-12-27",
+"return_date": "2026-12-28",
 "injury": "Left Knee Soreness",
 "updated": "2026-12-25T00:52Z"
 },
@@ -949,6 +940,15 @@
 "return_date": "2027-01-15",
 "injury": "Left Knee Surgery",
 "updated": "2026-12-11T01:09Z"
+},
+{
+"athlete_id": "3975",
+"name": "Stephen Curry",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-27",
+"injury": "Elbow",
+"updated": "2026-12-27T00:52Z"
 },
 {
 "athlete_id": "4432639",
@@ -1347,6 +1347,15 @@
 "updated": "2026-12-15T22:34Z"
 },
 {
+"athlete_id": "4397140",
+"name": "Kevin Porter Jr.",
+"team_name": "Orlando Magic",
+"status": "Day-To-Day",
+"return_date": "2026-12-26",
+"injury": "Right Hip Soreness",
+"updated": "2026-12-27T01:04Z"
+},
+{
 "athlete_id": "5214637",
 "name": "Noah Penda",
 "team_name": "Orlando Magic",
@@ -1381,15 +1390,6 @@
 "return_date": "2026-12-29",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-25T16:11Z"
-},
-{
-"athlete_id": "4278585",
-"name": "Collin Gillespie",
-"team_name": "Phoenix Suns",
-"status": "Out",
-"return_date": "2026-12-26",
-"injury": "Right Ankle Sprain",
-"updated": "2026-12-25T23:48Z"
 },
 {
 "athlete_id": "3155526",
