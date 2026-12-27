@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-27T1857Z",
-"feed_timestamp": "2026-12-27T18:57:43Z",
+"collected_utc": "2026-12-27T1912Z",
+"feed_timestamp": "2026-12-27T19:12:18Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -20,6 +20,12 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Left Calf Strain"
+},
+{
+"athlete_id": "4280151",
+"status": "Out",
+"return_date": "2026-12-29",
+"injury": "Personal"
 },
 {
 "athlete_id": "5105571",
@@ -212,12 +218,6 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
 "injury": "Elbow"
-},
-{
-"athlete_id": "4432639",
-"status": "Day-To-Day",
-"return_date": null,
-"injury": ""
 },
 {
 "athlete_id": "4433076",
@@ -481,7 +481,7 @@
 "athlete_id": "4397140",
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
-"injury": "Left Hip Soreness"
+"injury": "Right Hip Soreness"
 },
 {
 "athlete_id": "5214637",
@@ -705,6 +705,15 @@
 "updated": "2026-12-15T18:49Z"
 },
 {
+"athlete_id": "4280151",
+"name": "Corey Kispert",
+"team_name": "Atlanta Hawks",
+"status": "Out",
+"return_date": "2026-12-29",
+"injury": "Personal",
+"updated": "2026-12-27T19:02Z"
+},
+{
 "athlete_id": "5105571",
 "name": "Henri Veesaar",
 "team_name": "Atlanta Hawks",
@@ -828,7 +837,7 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Right Foot Surgery",
-"updated": "2026-12-21T15:08Z"
+"updated": "2026-12-27T18:55Z"
 },
 {
 "athlete_id": "5105806",
@@ -991,15 +1000,6 @@
 "return_date": "2026-12-27",
 "injury": "Elbow",
 "updated": "2026-12-27T00:52Z"
-},
-{
-"athlete_id": "4432639",
-"name": "Jabari Smith Jr.",
-"team_name": "Houston Rockets",
-"status": "Day-To-Day",
-"return_date": null,
-"injury": "",
-"updated": "2026-12-26T23:14Z"
 },
 {
 "athlete_id": "4433076",
@@ -1394,7 +1394,7 @@
 "team_name": "Orlando Magic",
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
-"injury": "Left Hip Soreness",
+"injury": "Right Hip Soreness",
 "updated": "2026-12-27T16:53Z"
 },
 {
