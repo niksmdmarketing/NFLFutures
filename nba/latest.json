@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-28T0005Z",
-"feed_timestamp": "2026-12-28T00:05:41Z",
+"collected_utc": "2026-12-28T0107Z",
+"feed_timestamp": "2026-12-28T01:07:34Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -208,12 +208,6 @@
 "injury": "Left Knee Surgery"
 },
 {
-"athlete_id": "3975",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Elbow"
-},
-{
 "athlete_id": "4396909",
 "status": "Out",
 "return_date": "2026-12-29",
@@ -244,12 +238,6 @@
 "injury": "Foot Fracture"
 },
 {
-"athlete_id": "2530530",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Left Hamstring"
-},
-{
 "athlete_id": "4396993",
 "status": "Out",
 "return_date": "2027-01-09",
@@ -257,8 +245,8 @@
 },
 {
 "athlete_id": "5075626",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Foot Soreness"
 },
 {
@@ -292,15 +280,21 @@
 "injury": "Left Shoulder Surgery"
 },
 {
-"athlete_id": "5113969",
+"athlete_id": "4066457",
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
+"injury": "Illness"
+},
+{
+"athlete_id": "5113969",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Hip Bruise"
 },
 {
 "athlete_id": "3945274",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Quadriceps Bruise"
 },
 {
@@ -404,12 +398,6 @@
 "status": "Out",
 "return_date": "2026-12-28",
 "injury": "Left Knee Sprain"
-},
-{
-"athlete_id": "4433247",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Foot"
 },
 {
 "athlete_id": "4432847",
@@ -674,6 +662,12 @@
 "status": "Out",
 "return_date": "2026-12-30",
 "injury": "Right Ankle Sprain"
+},
+{
+"athlete_id": "4065663",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Back"
 },
 {
 "athlete_id": "3102530",
@@ -1014,15 +1008,6 @@
 "updated": "2026-12-11T01:09Z"
 },
 {
-"athlete_id": "3975",
-"name": "Stephen Curry",
-"team_name": "Golden State Warriors",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Elbow",
-"updated": "2026-12-27T00:52Z"
-},
-{
 "athlete_id": "4396909",
 "name": "Aaron Nesmith",
 "team_name": "Indiana Pacers",
@@ -1047,7 +1032,7 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Right Knee",
-"updated": "2026-12-27T23:47Z"
+"updated": "2026-12-27T23:52Z"
 },
 {
 "athlete_id": "3149673",
@@ -1068,15 +1053,6 @@
 "updated": "2026-12-04T18:42Z"
 },
 {
-"athlete_id": "2530530",
-"name": "T.J. McConnell",
-"team_name": "Indiana Pacers",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Left Hamstring",
-"updated": "2026-12-27T20:24Z"
-},
-{
 "athlete_id": "4396993",
 "name": "Tyrese Haliburton",
 "team_name": "Indiana Pacers",
@@ -1089,10 +1065,10 @@
 "athlete_id": "5075626",
 "name": "Baba Miller",
 "team_name": "LA Clippers",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Foot Soreness",
-"updated": "2026-12-27T21:26Z"
+"updated": "2026-12-28T00:17Z"
 },
 {
 "athlete_id": "6580",
@@ -1140,22 +1116,31 @@
 "updated": "2026-08-26T20:04Z"
 },
 {
-"athlete_id": "5113969",
-"name": "Cameron Carr",
+"athlete_id": "4066457",
+"name": "Austin Reaves",
 "team_name": "Los Angeles Lakers",
 "status": "Day-To-Day",
 "return_date": "2026-12-27",
+"injury": "Illness",
+"updated": "2026-12-28T00:07Z"
+},
+{
+"athlete_id": "5113969",
+"name": "Cameron Carr",
+"team_name": "Los Angeles Lakers",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Hip Bruise",
-"updated": "2026-12-27T01:13Z"
+"updated": "2026-12-28T00:10Z"
 },
 {
 "athlete_id": "3945274",
 "name": "Luka Doncic",
 "team_name": "Los Angeles Lakers",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
+"status": "Out",
+"return_date": "2026-12-29",
 "injury": "Right Quadriceps Bruise",
-"updated": "2026-12-27T01:11Z"
+"updated": "2026-12-28T00:10Z"
 },
 {
 "athlete_id": "5105550",
@@ -1309,15 +1294,6 @@
 "return_date": "2026-12-28",
 "injury": "Left Knee Sprain",
 "updated": "2026-12-27T01:18Z"
-},
-{
-"athlete_id": "4433247",
-"name": "Jonathan Kuminga",
-"team_name": "Minnesota Timberwolves",
-"status": "Day-To-Day",
-"return_date": "2026-12-27",
-"injury": "Foot",
-"updated": "2026-12-27T01:23Z"
 },
 {
 "athlete_id": "4432847",
@@ -1506,7 +1482,7 @@
 "status": "Out",
 "return_date": "2026-12-27",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-27T01:16Z"
+"updated": "2026-12-28T00:37Z"
 },
 {
 "athlete_id": "1966",
@@ -1714,6 +1690,15 @@
 "return_date": "2026-12-30",
 "injury": "Right Ankle Sprain",
 "updated": "2026-12-26T20:08Z"
+},
+{
+"athlete_id": "4065663",
+"name": "Josh Okogie",
+"team_name": "Utah Jazz",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Back",
+"updated": "2026-12-28T00:34Z"
 },
 {
 "athlete_id": "3102530",
