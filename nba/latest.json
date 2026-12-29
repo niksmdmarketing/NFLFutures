@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-29T1241Z",
-"feed_timestamp": "2026-12-29T12:41:18Z",
+"collected_utc": "2026-12-29T1907Z",
+"feed_timestamp": "2026-12-29T19:07:50Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -88,6 +88,12 @@
 "injury": "Foot"
 },
 {
+"athlete_id": "4066650",
+"status": "Day-To-Day",
+"return_date": "2026-12-29",
+"injury": "Illness"
+},
+{
 "athlete_id": "4683747",
 "status": "Out",
 "return_date": "2026-12-31",
@@ -167,8 +173,8 @@
 },
 {
 "athlete_id": "3908845",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
+"status": "Out",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -185,9 +191,15 @@
 },
 {
 "athlete_id": "3213",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Rest"
+},
+{
+"athlete_id": "6583",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Not Injury Related"
 },
 {
 "athlete_id": "4066436",
@@ -196,38 +208,20 @@
 "injury": "Left Knee Soreness"
 },
 {
-"athlete_id": "6589",
-"status": "Out",
-"return_date": "2026-12-30",
-"injury": "Rest"
-},
-{
 "athlete_id": "6430",
 "status": "Out",
 "return_date": "2027-01-15",
 "injury": "Right Knee Surgery"
 },
 {
-"athlete_id": "3102531",
-"status": "Out",
-"return_date": "2027-01-06",
-"injury": "Illness"
-},
-{
-"athlete_id": "4432171",
-"status": "Out",
-"return_date": "2027-01-15",
-"injury": "Left Knee Surgery"
-},
-{
 "athlete_id": "3975",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Right Knee Bruise"
 },
 {
 "athlete_id": "4897262",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Back"
 },
@@ -312,7 +306,7 @@
 {
 "athlete_id": "5231919",
 "status": "Out",
-"return_date": "2027-01-02",
+"return_date": "2027-01-05",
 "injury": "Right Hamstring Strain"
 },
 {
@@ -330,7 +324,7 @@
 {
 "athlete_id": "4593016",
 "status": "Out",
-"return_date": "2027-01-03",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -364,6 +358,12 @@
 "injury": "Right Knee Sprain"
 },
 {
+"athlete_id": "4591725",
+"status": "Out",
+"return_date": "2026-12-31",
+"injury": "Back"
+},
+{
 "athlete_id": "4594268",
 "status": "Out",
 "return_date": "2027-01-18",
@@ -377,7 +377,7 @@
 },
 {
 "athlete_id": "4432247",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-31",
 "injury": "Right Hamstring Strain"
 },
@@ -502,6 +502,12 @@
 "injury": "Right Achilles Surgery"
 },
 {
+"athlete_id": "3917376",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Left Hamstring"
+},
+{
 "athlete_id": "3059318",
 "status": "Day-To-Day",
 "return_date": "2026-12-29",
@@ -571,7 +577,7 @@
 "athlete_id": "4395650",
 "status": "Out",
 "return_date": "2026-12-31",
-"injury": "Left Ankle Soreness"
+"injury": "Left Foot Soreness"
 },
 {
 "athlete_id": "4066259",
@@ -624,7 +630,7 @@
 {
 "athlete_id": "4431684",
 "status": "Out",
-"return_date": "2026-12-30",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain"
 },
 {
@@ -652,6 +658,12 @@
 "injury": "Right Foot"
 },
 {
+"athlete_id": "6589",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Not Injury Related"
+},
+{
 "athlete_id": "4606840",
 "status": "Out",
 "return_date": "2027-04-02",
@@ -664,10 +676,22 @@
 "injury": "Right Foot Not Specified"
 },
 {
+"athlete_id": "3102531",
+"status": "Out",
+"return_date": "2027-01-15",
+"injury": "Illness"
+},
+{
 "athlete_id": "5174563",
 "status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Right Groin Soreness"
+},
+{
+"athlete_id": "4432171",
+"status": "Out",
+"return_date": "2027-01-15",
+"injury": "Left Knee Surgery"
 },
 {
 "athlete_id": "4997537",
@@ -708,7 +732,7 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Left Calf Strain",
-"updated": "2026-12-28T22:17Z"
+"updated": "2026-12-29T17:06Z"
 },
 {
 "athlete_id": "4280151",
@@ -807,7 +831,16 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-29",
 "injury": "Foot",
-"updated": "2026-12-28T20:13Z"
+"updated": "2026-12-29T16:19Z"
+},
+{
+"athlete_id": "4066650",
+"name": "Zach Collins",
+"team_name": "Chicago Bulls",
+"status": "Day-To-Day",
+"return_date": "2026-12-29",
+"injury": "Illness",
+"updated": "2026-12-29T16:21Z"
 },
 {
 "athlete_id": "4683747",
@@ -879,7 +912,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-31",
 "injury": "Right Groin Strain",
-"updated": "2026-12-29T04:42Z"
+"updated": "2026-12-29T15:42Z"
 },
 {
 "athlete_id": "4066648",
@@ -930,10 +963,10 @@
 "athlete_id": "3908845",
 "name": "John Collins",
 "team_name": "Detroit Pistons",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
+"status": "Out",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-28T15:26Z"
+"updated": "2026-12-29T18:12Z"
 },
 {
 "athlete_id": "2990962",
@@ -957,10 +990,19 @@
 "athlete_id": "3213",
 "name": "Al Horford",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Rest",
-"updated": "2026-12-28T04:38Z"
+"updated": "2026-12-29T15:23Z"
+},
+{
+"athlete_id": "6583",
+"name": "Anthony Davis",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Not Injury Related",
+"updated": "2026-12-29T18:41Z"
 },
 {
 "athlete_id": "4066436",
@@ -972,15 +1014,6 @@
 "updated": "2026-12-28T04:40Z"
 },
 {
-"athlete_id": "6589",
-"name": "Draymond Green",
-"team_name": "Golden State Warriors",
-"status": "Out",
-"return_date": "2026-12-30",
-"injury": "Rest",
-"updated": "2026-12-28T04:58Z"
-},
-{
 "athlete_id": "6430",
 "name": "Jimmy Butler III",
 "team_name": "Golden State Warriors",
@@ -990,40 +1023,22 @@
 "updated": "2026-12-11T01:02Z"
 },
 {
-"athlete_id": "3102531",
-"name": "Kristaps Porzingis",
-"team_name": "Golden State Warriors",
-"status": "Out",
-"return_date": "2027-01-06",
-"injury": "Illness",
-"updated": "2026-11-06T21:26Z"
-},
-{
-"athlete_id": "4432171",
-"name": "Moses Moody",
-"team_name": "Golden State Warriors",
-"status": "Out",
-"return_date": "2027-01-15",
-"injury": "Left Knee Surgery",
-"updated": "2026-12-11T01:09Z"
-},
-{
 "athlete_id": "3975",
 "name": "Stephen Curry",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Right Knee Bruise",
-"updated": "2026-12-29T00:40Z"
+"updated": "2026-12-29T15:23Z"
 },
 {
 "athlete_id": "4897262",
 "name": "Will Richard",
 "team_name": "Golden State Warriors",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Back",
-"updated": "2026-12-29T03:54Z"
+"updated": "2026-12-29T15:08Z"
 },
 {
 "athlete_id": "4433076",
@@ -1077,7 +1092,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-29",
 "injury": "Right Foot Soreness",
-"updated": "2026-12-28T22:07Z"
+"updated": "2026-12-29T17:51Z"
 },
 {
 "athlete_id": "6580",
@@ -1095,7 +1110,7 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-29",
 "injury": "Left Ankle Sprain",
-"updated": "2026-12-28T22:06Z"
+"updated": "2026-12-29T17:43Z"
 },
 {
 "athlete_id": "4432170",
@@ -1104,7 +1119,7 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Illness",
-"updated": "2026-12-28T22:09Z"
+"updated": "2026-12-29T17:47Z"
 },
 {
 "athlete_id": "4396818",
@@ -1147,7 +1162,7 @@
 "name": "Karim Lopez",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2027-01-02",
+"return_date": "2027-01-05",
 "injury": "Right Hamstring Strain",
 "updated": "2026-12-21T19:11Z"
 },
@@ -1174,7 +1189,7 @@
 "name": "Quinten Post",
 "team_name": "Memphis Grizzlies",
 "status": "Out",
-"return_date": "2027-01-03",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-28T23:28Z"
 },
@@ -1224,6 +1239,15 @@
 "updated": "2026-11-30T19:18Z"
 },
 {
+"athlete_id": "4591725",
+"name": "Ryan Rollins",
+"team_name": "Milwaukee Bucks",
+"status": "Out",
+"return_date": "2026-12-31",
+"injury": "Back",
+"updated": "2026-12-29T18:08Z"
+},
+{
 "athlete_id": "4594268",
 "name": "Anthony Edwards",
 "team_name": "Minnesota Timberwolves",
@@ -1245,10 +1269,10 @@
 "athlete_id": "4432247",
 "name": "Jaylen Clark",
 "team_name": "Minnesota Timberwolves",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2026-12-31",
 "injury": "Right Hamstring Strain",
-"updated": "2026-12-28T20:11Z"
+"updated": "2026-12-29T15:28Z"
 },
 {
 "athlete_id": "5279133",
@@ -1431,6 +1455,15 @@
 "updated": "2026-10-06T19:17Z"
 },
 {
+"athlete_id": "3917376",
+"name": "Jaylen Brown",
+"team_name": "Philadelphia 76ers",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Left Hamstring",
+"updated": "2026-12-29T18:06Z"
+},
+{
 "athlete_id": "3059318",
 "name": "Joel Embiid",
 "team_name": "Philadelphia 76ers",
@@ -1482,7 +1515,7 @@
 "status": "Out",
 "return_date": "2026-12-29",
 "injury": "Right Calf Soreness",
-"updated": "2026-12-29T01:24Z"
+"updated": "2026-12-29T17:46Z"
 },
 {
 "athlete_id": "5105565",
@@ -1535,7 +1568,7 @@
 "team_name": "Sacramento Kings",
 "status": "Out",
 "return_date": "2026-12-31",
-"injury": "Left Ankle Soreness",
+"injury": "Left Foot Soreness",
 "updated": "2026-12-29T00:58Z"
 },
 {
@@ -1615,7 +1648,7 @@
 "name": "Trayce Jackson-Davis",
 "team_name": "Toronto Raptors",
 "status": "Out",
-"return_date": "2026-12-30",
+"return_date": "2027-01-05",
 "injury": "Left Ankle Sprain",
 "updated": "2026-12-27T21:19Z"
 },
@@ -1656,6 +1689,15 @@
 "updated": "2026-12-28T15:24Z"
 },
 {
+"athlete_id": "6589",
+"name": "Draymond Green",
+"team_name": "Washington Wizards",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Not Injury Related",
+"updated": "2026-12-29T18:30Z"
+},
+{
 "athlete_id": "4606840",
 "name": "Jamir Watkins",
 "team_name": "Washington Wizards",
@@ -1674,6 +1716,15 @@
 "updated": "2026-10-28T18:38Z"
 },
 {
+"athlete_id": "3102531",
+"name": "Kristaps Porzingis",
+"team_name": "Washington Wizards",
+"status": "Out",
+"return_date": "2027-01-15",
+"injury": "Illness",
+"updated": "2026-12-29T18:50Z"
+},
+{
 "athlete_id": "5174563",
 "name": "Kyshawn George",
 "team_name": "Washington Wizards",
@@ -1681,6 +1732,15 @@
 "return_date": "2026-12-30",
 "injury": "Right Groin Soreness",
 "updated": "2026-12-28T15:18Z"
+},
+{
+"athlete_id": "4432171",
+"name": "Moses Moody",
+"team_name": "Washington Wizards",
+"status": "Out",
+"return_date": "2027-01-15",
+"injury": "Left Knee Surgery",
+"updated": "2026-12-29T18:35Z"
 },
 {
 "athlete_id": "4997537",
