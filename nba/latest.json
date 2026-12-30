@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-30T1944Z",
-"feed_timestamp": "2026-12-30T19:44:22Z",
+"collected_utc": "2026-12-30T2207Z",
+"feed_timestamp": "2026-12-30T22:07:54Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -125,14 +125,14 @@
 },
 {
 "athlete_id": "3936099",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Right Groin Strain"
 },
 {
 "athlete_id": "4066648",
 "status": "Out",
-"return_date": "2026-12-31",
+"return_date": "2027-01-02",
 "injury": "Illness"
 },
 {
@@ -196,6 +196,12 @@
 "injury": "Left Knee Soreness"
 },
 {
+"athlete_id": "3134903",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Knee"
+},
+{
 "athlete_id": "6430",
 "status": "Out",
 "return_date": "2027-01-15",
@@ -214,10 +220,28 @@
 "injury": "Back"
 },
 {
+"athlete_id": "4871144",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Hand"
+},
+{
+"athlete_id": "2991230",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Knee"
+},
+{
 "athlete_id": "5105553",
 "status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Hamstring Strain"
+},
+{
+"athlete_id": "3202",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Rest"
 },
 {
 "athlete_id": "4433192",
@@ -317,8 +341,8 @@
 },
 {
 "athlete_id": "3134907",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-01",
 "injury": "Not Specified Abdomen Soreness"
 },
 {
@@ -329,8 +353,8 @@
 },
 {
 "athlete_id": "4591725",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-01",
 "injury": "Back"
 },
 {
@@ -478,10 +502,16 @@
 "injury": "Right Achilles Surgery"
 },
 {
-"athlete_id": "3917376",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
-"injury": "Hamstring"
+"athlete_id": "3059318",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Ankle"
+},
+{
+"athlete_id": "1966",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Back"
 },
 {
 "athlete_id": "3155526",
@@ -861,19 +891,19 @@
 "athlete_id": "3936099",
 "name": "Derrick Jones Jr.",
 "team_name": "Denver Nuggets",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Right Groin Strain",
-"updated": "2026-12-29T15:42Z"
+"updated": "2026-12-30T19:45Z"
 },
 {
 "athlete_id": "4066648",
 "name": "Rui Hachimura",
 "team_name": "Denver Nuggets",
 "status": "Out",
-"return_date": "2026-12-31",
+"return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2026-12-29T02:05Z"
+"updated": "2026-12-30T20:30Z"
 },
 {
 "athlete_id": "4592427",
@@ -966,6 +996,15 @@
 "updated": "2026-12-30T00:37Z"
 },
 {
+"athlete_id": "3134903",
+"name": "Gary Payton II",
+"team_name": "Golden State Warriors",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Knee",
+"updated": "2026-12-30T20:34Z"
+},
+{
 "athlete_id": "6430",
 "name": "Jimmy Butler III",
 "team_name": "Golden State Warriors",
@@ -993,6 +1032,24 @@
 "updated": "2026-12-30T00:48Z"
 },
 {
+"athlete_id": "4871144",
+"name": "Alperen Sengun",
+"team_name": "Houston Rockets",
+"status": "Day-To-Day",
+"return_date": "2026-12-30",
+"injury": "Hand",
+"updated": "2026-12-30T21:21Z"
+},
+{
+"athlete_id": "2991230",
+"name": "Fred VanVleet",
+"team_name": "Houston Rockets",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Knee",
+"updated": "2026-12-30T21:23Z"
+},
+{
 "athlete_id": "5105553",
 "name": "Julian Phillips",
 "team_name": "Houston Rockets",
@@ -1002,13 +1059,22 @@
 "updated": "2026-12-30T16:59Z"
 },
 {
+"athlete_id": "3202",
+"name": "Kevin Durant",
+"team_name": "Houston Rockets",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Rest",
+"updated": "2026-12-30T21:19Z"
+},
+{
 "athlete_id": "4433192",
 "name": "Tari Eason",
 "team_name": "Houston Rockets",
 "status": "Day-To-Day",
 "return_date": "2026-12-30",
 "injury": "Left Thigh",
-"updated": "2026-12-30T06:24Z"
+"updated": "2026-12-30T21:26Z"
 },
 {
 "athlete_id": "4433076",
@@ -1149,10 +1215,10 @@
 "athlete_id": "3134907",
 "name": "Kyle Kuzma",
 "team_name": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-01",
 "injury": "Not Specified Abdomen Soreness",
-"updated": "2026-12-30T03:46Z"
+"updated": "2026-12-30T21:51Z"
 },
 {
 "athlete_id": "3133628",
@@ -1167,10 +1233,10 @@
 "athlete_id": "4591725",
 "name": "Ryan Rollins",
 "team_name": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-01",
 "injury": "Back",
-"updated": "2026-12-30T03:46Z"
+"updated": "2026-12-30T21:53Z"
 },
 {
 "athlete_id": "4594268",
@@ -1389,13 +1455,22 @@
 "updated": "2026-10-06T19:17Z"
 },
 {
-"athlete_id": "3917376",
-"name": "Jaylen Brown",
+"athlete_id": "3059318",
+"name": "Joel Embiid",
 "team_name": "Philadelphia 76ers",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
-"injury": "Hamstring",
-"updated": "2026-12-30T05:58Z"
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Ankle",
+"updated": "2026-12-30T20:06Z"
+},
+{
+"athlete_id": "1966",
+"name": "LeBron James",
+"team_name": "Philadelphia 76ers",
+"status": "Out",
+"return_date": "2027-01-01",
+"injury": "Back",
+"updated": "2026-12-30T20:04Z"
 },
 {
 "athlete_id": "3155526",
