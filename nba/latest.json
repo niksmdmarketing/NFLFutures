@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-31T0609Z",
-"feed_timestamp": "2026-12-31T06:09:35Z",
+"collected_utc": "2026-12-31T1800Z",
+"feed_timestamp": "2026-12-31T18:00:29Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -52,6 +52,12 @@
 "injury": "Left Groin Strain"
 },
 {
+"athlete_id": "4066218",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Personal"
+},
+{
 "athlete_id": "5061575",
 "status": "Out",
 "return_date": "2027-01-07",
@@ -62,6 +68,12 @@
 "status": "Out",
 "return_date": "2027-01-04",
 "injury": "Left Calf Strain"
+},
+{
+"athlete_id": "5105555",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Right Shoulder Sprain"
 },
 {
 "athlete_id": "4683747",
@@ -79,7 +91,7 @@
 "athlete_id": "5041939",
 "status": "Day-To-Day",
 "return_date": "2027-01-01",
-"injury": "Right Arm Not Specified"
+"injury": "Right Arm Strain"
 },
 {
 "athlete_id": "4683688",
@@ -232,6 +244,12 @@
 "injury": "Foot Fracture"
 },
 {
+"athlete_id": "2530530",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Left Hamstring"
+},
+{
 "athlete_id": "4396993",
 "status": "Out",
 "return_date": "2027-01-09",
@@ -272,6 +290,12 @@
 "status": "Day-To-Day",
 "return_date": "2026-12-31",
 "injury": "Right Hip Bruise"
+},
+{
+"athlete_id": "4702972",
+"status": "Day-To-Day",
+"return_date": "2027-01-03",
+"injury": "Left Knee"
 },
 {
 "athlete_id": "5105550",
@@ -610,10 +634,22 @@
 "injury": "Left Ankle Sprain"
 },
 {
+"athlete_id": "4590360",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Undisclosed"
+},
+{
 "athlete_id": "5041955",
 "status": "Out",
 "return_date": "2027-01-04",
 "injury": "Right Groin Strain"
+},
+{
+"athlete_id": "4433618",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Undisclosed"
 },
 {
 "athlete_id": "4397077",
@@ -638,12 +674,6 @@
 "status": "Out",
 "return_date": "2027-01-05",
 "injury": "Not Injury Related"
-},
-{
-"athlete_id": "5105841",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
-"injury": "Right Foot"
 },
 {
 "athlete_id": "4606840",
@@ -762,6 +792,15 @@
 "updated": "2026-12-29T19:29Z"
 },
 {
+"athlete_id": "4066218",
+"name": "Grant Williams",
+"team_name": "Charlotte Hornets",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Personal",
+"updated": "2026-12-31T15:06Z"
+},
+{
 "athlete_id": "5061575",
 "name": "Kon Knueppel",
 "team_name": "Charlotte Hornets",
@@ -778,6 +817,15 @@
 "return_date": "2027-01-04",
 "injury": "Left Calf Strain",
 "updated": "2026-12-27T00:30Z"
+},
+{
+"athlete_id": "5105555",
+"name": "Tobe Awaka",
+"team_name": "Chicago Bulls",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Right Shoulder Sprain",
+"updated": "2026-12-31T16:14Z"
 },
 {
 "athlete_id": "4683747",
@@ -803,8 +851,8 @@
 "team_name": "Dallas Mavericks",
 "status": "Day-To-Day",
 "return_date": "2027-01-01",
-"injury": "Right Arm Not Specified",
-"updated": "2026-12-30T15:16Z"
+"injury": "Right Arm Strain",
+"updated": "2026-12-31T16:07Z"
 },
 {
 "athlete_id": "4683688",
@@ -813,7 +861,7 @@
 "status": "Out",
 "return_date": "2027-01-01",
 "injury": "Right Foot Surgery",
-"updated": "2026-12-30T17:41Z"
+"updated": "2026-12-31T15:43Z"
 },
 {
 "athlete_id": "5105806",
@@ -1032,6 +1080,15 @@
 "updated": "2026-12-04T18:42Z"
 },
 {
+"athlete_id": "2530530",
+"name": "T.J. McConnell",
+"team_name": "Indiana Pacers",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Left Hamstring",
+"updated": "2026-12-31T15:09Z"
+},
+{
 "athlete_id": "4396993",
 "name": "Tyrese Haliburton",
 "team_name": "Indiana Pacers",
@@ -1093,6 +1150,15 @@
 "return_date": "2026-12-31",
 "injury": "Right Hip Bruise",
 "updated": "2026-12-30T23:03Z"
+},
+{
+"athlete_id": "4702972",
+"name": "Chris Manon",
+"team_name": "Los Angeles Lakers",
+"status": "Day-To-Day",
+"return_date": "2027-01-03",
+"injury": "Left Knee",
+"updated": "2026-12-31T17:08Z"
 },
 {
 "athlete_id": "5105550",
@@ -1599,6 +1665,15 @@
 "updated": "2026-12-27T21:19Z"
 },
 {
+"athlete_id": "4590360",
+"name": "Chucky Hepburn",
+"team_name": "Utah Jazz",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Undisclosed",
+"updated": "2026-12-31T16:39Z"
+},
+{
 "athlete_id": "5041955",
 "name": "Darryn Peterson",
 "team_name": "Utah Jazz",
@@ -1606,6 +1681,15 @@
 "return_date": "2027-01-04",
 "injury": "Right Groin Strain",
 "updated": "2026-12-26T20:06Z"
+},
+{
+"athlete_id": "4433618",
+"name": "Harrison Ingram",
+"team_name": "Utah Jazz",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Undisclosed",
+"updated": "2026-12-31T16:25Z"
 },
 {
 "athlete_id": "4397077",
@@ -1642,15 +1726,6 @@
 "return_date": "2027-01-05",
 "injury": "Not Injury Related",
 "updated": "2026-12-30T19:12Z"
-},
-{
-"athlete_id": "5105841",
-"name": "Felix Okpara",
-"team_name": "Washington Wizards",
-"status": "Day-To-Day",
-"return_date": "2026-12-30",
-"injury": "Right Foot",
-"updated": "2026-12-30T16:00Z"
 },
 {
 "athlete_id": "4606840",
