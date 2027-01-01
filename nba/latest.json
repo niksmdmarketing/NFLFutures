@@ -1,6 +1,6 @@
 {
-"collected_utc": "2027-01-01T0109Z",
-"feed_timestamp": "2027-01-01T01:09:41Z",
+"collected_utc": "2027-01-01T0609Z",
+"feed_timestamp": "2027-01-01T06:09:42Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -155,7 +155,7 @@
 },
 {
 "athlete_id": "3936099",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Groin Strain"
 },
@@ -341,7 +341,7 @@
 },
 {
 "athlete_id": "2528210",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Illness"
 },
@@ -407,25 +407,31 @@
 },
 {
 "athlete_id": "4277813",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Ankle Soreness"
 },
 {
 "athlete_id": "4278104",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Illness"
 },
 {
 "athlete_id": "4395628",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Back"
 },
 {
+"athlete_id": "2528426",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Right Foot"
+},
+{
 "athlete_id": "3914044",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Calf"
 },
@@ -443,7 +449,7 @@
 },
 {
 "athlete_id": "3934719",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Toe"
 },
@@ -540,7 +546,7 @@
 {
 "athlete_id": "3907497",
 "status": "Day-To-Day",
-"return_date": "2026-12-31",
+"return_date": "2027-01-02",
 "injury": "Illness"
 },
 {
@@ -587,15 +593,9 @@
 },
 {
 "athlete_id": "4065732",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Hip Soreness"
-},
-{
-"athlete_id": "3155942",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Face"
 },
 {
 "athlete_id": "3137259",
@@ -990,10 +990,10 @@
 "athlete_id": "3936099",
 "name": "Derrick Jones Jr.",
 "team_name": "Denver Nuggets",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Groin Strain",
-"updated": "2026-12-30T19:45Z"
+"updated": "2027-01-01T05:22Z"
 },
 {
 "athlete_id": "4066648",
@@ -1269,10 +1269,10 @@
 "athlete_id": "2528210",
 "name": "Tim Hardaway Jr.",
 "team_name": "Miami Heat",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2026-12-31T23:37Z"
+"updated": "2027-01-01T05:24Z"
 },
 {
 "athlete_id": "4432848",
@@ -1368,37 +1368,46 @@
 "athlete_id": "4277813",
 "name": "Herbert Jones",
 "team_name": "New Orleans Pelicans",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Ankle Soreness",
-"updated": "2027-01-01T00:23Z"
+"updated": "2027-01-01T05:24Z"
 },
 {
 "athlete_id": "4278104",
 "name": "Michael Porter Jr.",
 "team_name": "New Orleans Pelicans",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2027-01-01T00:19Z"
+"updated": "2027-01-01T05:24Z"
 },
 {
 "athlete_id": "4395628",
 "name": "Zion Williamson",
 "team_name": "New Orleans Pelicans",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Back",
-"updated": "2026-12-31T19:09Z"
+"updated": "2027-01-01T05:24Z"
+},
+{
+"athlete_id": "2528426",
+"name": "Jordan Clarkson",
+"team_name": "New York Knicks",
+"status": "Day-To-Day",
+"return_date": "2027-01-02",
+"injury": "Right Foot",
+"updated": "2027-01-01T05:24Z"
 },
 {
 "athlete_id": "3914044",
 "name": "Landry Shamet",
 "team_name": "New York Knicks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Calf",
-"updated": "2026-12-31T20:07Z"
+"updated": "2027-01-01T05:24Z"
 },
 {
 "athlete_id": "4431823",
@@ -1422,10 +1431,10 @@
 "athlete_id": "3934719",
 "name": "OG Anunoby",
 "team_name": "New York Knicks",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Toe",
-"updated": "2026-12-31T20:04Z"
+"updated": "2027-01-01T05:25Z"
 },
 {
 "athlete_id": "4838721",
@@ -1567,9 +1576,9 @@
 "name": "Dejounte Murray",
 "team_name": "Phoenix Suns",
 "status": "Day-To-Day",
-"return_date": "2026-12-31",
+"return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2027-01-01T00:26Z"
+"updated": "2027-01-01T05:25Z"
 },
 {
 "athlete_id": "3155526",
@@ -1638,19 +1647,10 @@
 "athlete_id": "4065732",
 "name": "De'Andre Hunter",
 "team_name": "Sacramento Kings",
-"status": "Out",
+"status": "Day-To-Day",
 "return_date": "2027-01-02",
 "injury": "Right Hip Soreness",
-"updated": "2026-12-31T18:19Z"
-},
-{
-"athlete_id": "3155942",
-"name": "Domantas Sabonis",
-"team_name": "Sacramento Kings",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Face",
-"updated": "2027-01-01T00:53Z"
+"updated": "2027-01-01T05:23Z"
 },
 {
 "athlete_id": "3137259",
