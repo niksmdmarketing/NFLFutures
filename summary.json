@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2026-12-31T23:40:36+00:00",
- "last_attempt_at": "2026-12-31T23:40:36+00:00",
+ "generated_at": "2027-01-01T01:03:01+00:00",
+ "last_attempt_at": "2027-01-01T01:03:01+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2026-12-31T23:40:36+00:00",
- "report_first_seen_at": "2026-12-31T23:40:36+00:00",
+ "last_success_at": "2027-01-01T01:03:01+00:00",
+ "report_first_seen_at": "2027-01-01T01:03:01+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -87,7 +87,7 @@
   "2027-01-04"
  ],
  "status_counts": {
-  "No game status": 336,
+  "No game status": 338,
   "Out": 21,
   "Questionable": 12
  },
@@ -598,7 +598,7 @@
    "player": "Chuba Hubbard",
    "position": "RB",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/chuba-hubbard/"
   },
@@ -618,9 +618,29 @@
    "player": "Darren Waller",
    "position": "TE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/darren-waller/"
+  },
+  {
+   "team": "CAR",
+   "player_id": "devin-lloyd",
+   "player": "Devin Lloyd",
+   "position": "LB",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/devin-lloyd/"
+  },
+  {
+   "team": "CAR",
+   "player_id": "jaelan-phillips",
+   "player": "Jaelan Phillips",
+   "position": "LB",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/jaelan-phillips/"
   },
   {
    "team": "CAR",
@@ -3785,6 +3805,100 @@
  ],
  "recent_changes": [
   {
+   "observed_at": "2027-01-01T01:03:01+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "CAR",
+   "player_id": "jaelan-phillips",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "CAR",
+    "player_id": "jaelan-phillips",
+    "player": "Jaelan Phillips",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jaelan-phillips/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T01:03:01+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "CAR",
+   "player_id": "devin-lloyd",
+   "kind": "appeared",
+   "before": null,
+   "after": {
+    "team": "CAR",
+    "player_id": "devin-lloyd",
+    "player": "Devin Lloyd",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/devin-lloyd/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T01:03:01+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "CAR",
+   "player_id": "darren-waller",
+   "kind": "updated",
+   "before": {
+    "team": "CAR",
+    "player_id": "darren-waller",
+    "player": "Darren Waller",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/darren-waller/"
+   },
+   "after": {
+    "team": "CAR",
+    "player_id": "darren-waller",
+    "player": "Darren Waller",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/darren-waller/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T01:03:01+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "CAR",
+   "player_id": "chuba-hubbard",
+   "kind": "updated",
+   "before": {
+    "team": "CAR",
+    "player_id": "chuba-hubbard",
+    "player": "Chuba Hubbard",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/chuba-hubbard/"
+   },
+   "after": {
+    "team": "CAR",
+    "player_id": "chuba-hubbard",
+    "player": "Chuba Hubbard",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/chuba-hubbard/"
+   }
+  },
+  {
    "observed_at": "2026-12-31T23:40:36+00:00",
    "season": 2026,
    "week": 17,
@@ -4746,104 +4860,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/darius-cooper/"
    }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "chance-campbell",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PHI",
-    "player_id": "chance-campbell",
-    "player": "Chance Campbell",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/chance-campbell/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "a-j-dillon",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PHI",
-    "player_id": "a-j-dillon",
-    "player": "AJ Dillon",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/a-j-dillon/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "NYJ",
-   "player_id": "josh-myers",
-   "kind": "updated",
-   "before": {
-    "team": "NYJ",
-    "player_id": "josh-myers",
-    "player": "Josh Myers",
-    "position": "C",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/josh-myers/"
-   },
-   "after": {
-    "team": "NYJ",
-    "player_id": "josh-myers",
-    "player": "Josh Myers",
-    "position": "C",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/josh-myers/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "NYG",
-   "player_id": "paulson-adebo",
-   "kind": "updated",
-   "before": {
-    "team": "NYG",
-    "player_id": "paulson-adebo",
-    "player": "Paulson Adebo",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/paulson-adebo/"
-   },
-   "after": {
-    "team": "NYG",
-    "player_id": "paulson-adebo",
-    "player": "Paulson Adebo",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/paulson-adebo/"
-   }
   }
  ],
- "distinct_reports": 101,
- "checks": 776,
+ "distinct_reports": 102,
+ "checks": 777,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
