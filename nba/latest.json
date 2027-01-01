@@ -1,6 +1,6 @@
 {
-"collected_utc": "2026-12-31T2344Z",
-"feed_timestamp": "2026-12-31T23:44:37Z",
+"collected_utc": "2027-01-01T0109Z",
+"feed_timestamp": "2027-01-01T01:09:41Z",
 "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
 "key": [
 {
@@ -44,6 +44,18 @@
 "status": "Day-To-Day",
 "return_date": "2027-01-01",
 "injury": "Right Wrist Sprain"
+},
+{
+"athlete_id": "4065648",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Rest"
+},
+{
+"athlete_id": "4351852",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Rest"
 },
 {
 "athlete_id": "5279130",
@@ -395,20 +407,14 @@
 },
 {
 "athlete_id": "4277813",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Right Ankle Soreness"
 },
 {
 "athlete_id": "4278104",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Illness"
-},
-{
-"athlete_id": "4397136",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Illness"
 },
 {
@@ -416,12 +422,6 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Back"
-},
-{
-"athlete_id": "3934672",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Right Neck"
 },
 {
 "athlete_id": "3914044",
@@ -538,6 +538,12 @@
 "injury": "Not Specified Back"
 },
 {
+"athlete_id": "3907497",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Illness"
+},
+{
 "athlete_id": "3155526",
 "status": "Out",
 "return_date": "2027-01-08",
@@ -584,6 +590,12 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Right Hip Soreness"
+},
+{
+"athlete_id": "3155942",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Face"
 },
 {
 "athlete_id": "3137259",
@@ -652,6 +664,12 @@
 "injury": "Left Ankle Sprain"
 },
 {
+"athlete_id": "4873138",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Right Hip Soreness"
+},
+{
 "athlete_id": "4590360",
 "status": "Day-To-Day",
 "return_date": "2027-01-02",
@@ -671,8 +689,8 @@
 },
 {
 "athlete_id": "4397077",
-"status": "Day-To-Day",
-"return_date": "2027-01-01",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Left Knee Tendinitis"
 },
 {
@@ -684,7 +702,7 @@
 {
 "athlete_id": "3102530",
 "status": "Out",
-"return_date": "2027-01-01",
+"return_date": "2027-01-02",
 "injury": "Right Foot"
 },
 {
@@ -804,7 +822,25 @@
 "status": "Day-To-Day",
 "return_date": "2027-01-01",
 "injury": "Right Wrist Sprain",
-"updated": "2026-12-31T03:59Z"
+"updated": "2027-01-01T00:16Z"
+},
+{
+"athlete_id": "4065648",
+"name": "Jayson Tatum",
+"team_name": "Boston Celtics",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Rest",
+"updated": "2027-01-01T00:13Z"
+},
+{
+"athlete_id": "4351852",
+"name": "Mitchell Robinson",
+"team_name": "Boston Celtics",
+"status": "Day-To-Day",
+"return_date": "2027-01-01",
+"injury": "Rest",
+"updated": "2027-01-01T00:18Z"
 },
 {
 "athlete_id": "5279130",
@@ -1236,7 +1272,7 @@
 "status": "Out",
 "return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2026-12-31T23:36Z"
+"updated": "2026-12-31T23:37Z"
 },
 {
 "athlete_id": "4432848",
@@ -1332,28 +1368,19 @@
 "athlete_id": "4277813",
 "name": "Herbert Jones",
 "team_name": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Right Ankle Soreness",
-"updated": "2026-12-31T19:18Z"
+"updated": "2027-01-01T00:23Z"
 },
 {
 "athlete_id": "4278104",
 "name": "Michael Porter Jr.",
 "team_name": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Illness",
-"updated": "2026-12-31T19:04Z"
-},
-{
-"athlete_id": "4397136",
-"name": "Saddiq Bey",
-"team_name": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Illness",
-"updated": "2026-12-31T19:06Z"
+"updated": "2027-01-01T00:19Z"
 },
 {
 "athlete_id": "4395628",
@@ -1363,15 +1390,6 @@
 "return_date": "2027-01-02",
 "injury": "Back",
 "updated": "2026-12-31T19:09Z"
-},
-{
-"athlete_id": "3934672",
-"name": "Jalen Brunson",
-"team_name": "New York Knicks",
-"status": "Day-To-Day",
-"return_date": "2026-12-31",
-"injury": "Right Neck",
-"updated": "2026-12-31T20:04Z"
 },
 {
 "athlete_id": "3914044",
@@ -1545,6 +1563,15 @@
 "updated": "2026-12-31T23:08Z"
 },
 {
+"athlete_id": "3907497",
+"name": "Dejounte Murray",
+"team_name": "Phoenix Suns",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Illness",
+"updated": "2027-01-01T00:26Z"
+},
+{
 "athlete_id": "3155526",
 "name": "Dillon Brooks",
 "team_name": "Phoenix Suns",
@@ -1615,6 +1642,15 @@
 "return_date": "2027-01-02",
 "injury": "Right Hip Soreness",
 "updated": "2026-12-31T18:19Z"
+},
+{
+"athlete_id": "3155942",
+"name": "Domantas Sabonis",
+"team_name": "Sacramento Kings",
+"status": "Day-To-Day",
+"return_date": "2026-12-31",
+"injury": "Face",
+"updated": "2027-01-01T00:53Z"
 },
 {
 "athlete_id": "3137259",
@@ -1716,6 +1752,15 @@
 "updated": "2026-12-27T21:19Z"
 },
 {
+"athlete_id": "4873138",
+"name": "Ace Bailey",
+"team_name": "Utah Jazz",
+"status": "Out",
+"return_date": "2027-01-02",
+"injury": "Right Hip Soreness",
+"updated": "2027-01-01T00:09Z"
+},
+{
 "athlete_id": "4590360",
 "name": "Chucky Hepburn",
 "team_name": "Utah Jazz",
@@ -1746,10 +1791,10 @@
 "athlete_id": "4397077",
 "name": "Jaxson Hayes",
 "team_name": "Utah Jazz",
-"status": "Day-To-Day",
-"return_date": "2027-01-01",
+"status": "Out",
+"return_date": "2027-01-02",
 "injury": "Left Knee Tendinitis",
-"updated": "2026-12-31T05:37Z"
+"updated": "2027-01-01T00:06Z"
 },
 {
 "athlete_id": "4432811",
@@ -1758,16 +1803,16 @@
 "status": "Out",
 "return_date": "2027-01-04",
 "injury": "Right Ankle Sprain",
-"updated": "2026-12-26T20:08Z"
+"updated": "2027-01-01T00:13Z"
 },
 {
 "athlete_id": "3102530",
 "name": "Jusuf Nurkic",
 "team_name": "Utah Jazz",
 "status": "Out",
-"return_date": "2027-01-01",
+"return_date": "2027-01-02",
 "injury": "Right Foot",
-"updated": "2026-12-30T00:05Z"
+"updated": "2027-01-01T00:02Z"
 },
 {
 "athlete_id": "5160992",
