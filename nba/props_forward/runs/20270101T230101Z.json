@@ -1,0 +1,41 @@
+{
+ "run_utc": "2027-01-01T23:01:01.320810+00:00",
+ "generated_utc": "2027-01-01T23:01:01.320832+00:00",
+ "targets": [
+  [
+   401910236,
+   60,
+   "2027-01-01T23:30:00+00:00"
+  ],
+  [
+   401910237,
+   60,
+   "2027-01-01T23:30:00+00:00"
+  ]
+ ],
+ "params_id": "b",
+ "box": {
+  "release_games_2027": 506,
+  "espn_filled": [],
+  "espn_failed": [],
+  "player_box_sha256": "e3c6dbf0e5fe0629f52b728fb642b556eb5c7d4c0410df026da32175643f92f5",
+  "team_box_sha256": "e8759f23215ebbb6d0589bcba7606ff0f942cede0f830d2eba4d67f5a1a87bea"
+ },
+ "report": {
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_00PM.pdf",
+  "label": "2027-01-01 06_00PM",
+  "sha256": "83e68d65a7756fbb340f428755705dccbd006f050f9415c1f2ee121297c8a16a",
+  "rows": 133,
+  "retrieved_utc": "2027-01-01T23:01:04.302369+00:00"
+ },
+ "report_rows_matched_via_last_season": 16016,
+ "fast_memory_written": [
+  "nba/props_forward/challengers/fast-minutes-hl2-dev1/2027-01-01/401910236_60_20270101T230101320810Z.json.gz",
+  "nba/props_forward/challengers/fast-minutes-hl2-dev1/2027-01-01/401910237_60_20270101T230101320810Z.json.gz"
+ ],
+ "written": [
+  "nba/props_forward/2027-01-01/401910236_60_20270101T230101320810Z.json.gz",
+  "nba/props_forward/2027-01-01/401910237_60_20270101T230101320810Z.json.gz"
+ ],
+ "seconds": 62.253255
+}
