@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2027-01-01T13:03:01+00:00",
- "last_attempt_at": "2027-01-01T13:03:01+00:00",
+ "generated_at": "2027-01-01T16:45:05+00:00",
+ "last_attempt_at": "2027-01-01T16:45:05+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2027-01-01T13:03:01+00:00",
- "report_first_seen_at": "2027-01-01T01:03:01+00:00",
+ "last_success_at": "2027-01-01T16:45:05+00:00",
+ "report_first_seen_at": "2027-01-01T16:45:05+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -3168,7 +3168,7 @@
    "player": "Derick Hall",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/derick-hall/"
   },
@@ -3178,7 +3178,7 @@
    "player": "Emanuel Wilson",
    "position": "RB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/emanuel-wilson/"
   },
@@ -3198,7 +3198,7 @@
    "player": "Irvin Charles",
    "position": "WR",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/irvin-charles/"
   },
@@ -3208,7 +3208,7 @@
    "player": "Jaxon Smith-Njigba",
    "position": "WR",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jaxon-smith-njigba/"
   },
@@ -3218,7 +3218,7 @@
    "player": "Josh Jobe",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/joshua-jobe/"
   },
@@ -3804,6 +3804,146 @@
   }
  ],
  "recent_changes": [
+  {
+   "observed_at": "2027-01-01T16:45:05+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SEA",
+   "player_id": "joshua-jobe",
+   "kind": "updated",
+   "before": {
+    "team": "SEA",
+    "player_id": "joshua-jobe",
+    "player": "Josh Jobe",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/joshua-jobe/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "joshua-jobe",
+    "player": "Josh Jobe",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/joshua-jobe/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T16:45:05+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SEA",
+   "player_id": "jaxon-smith-njigba",
+   "kind": "updated",
+   "before": {
+    "team": "SEA",
+    "player_id": "jaxon-smith-njigba",
+    "player": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jaxon-smith-njigba/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "jaxon-smith-njigba",
+    "player": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jaxon-smith-njigba/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T16:45:05+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SEA",
+   "player_id": "irvin-charles",
+   "kind": "updated",
+   "before": {
+    "team": "SEA",
+    "player_id": "irvin-charles",
+    "player": "Irvin Charles",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/irvin-charles/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "irvin-charles",
+    "player": "Irvin Charles",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/irvin-charles/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T16:45:05+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SEA",
+   "player_id": "emanuel-wilson",
+   "kind": "updated",
+   "before": {
+    "team": "SEA",
+    "player_id": "emanuel-wilson",
+    "player": "Emanuel Wilson",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/emanuel-wilson/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "emanuel-wilson",
+    "player": "Emanuel Wilson",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/emanuel-wilson/"
+   }
+  },
+  {
+   "observed_at": "2027-01-01T16:45:05+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SEA",
+   "player_id": "derick-hall",
+   "kind": "updated",
+   "before": {
+    "team": "SEA",
+    "player_id": "derick-hall",
+    "player": "Derick Hall",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/derick-hall/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "derick-hall",
+    "player": "Derick Hall",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/derick-hall/"
+   }
+  },
   {
    "observed_at": "2027-01-01T01:03:01+00:00",
    "season": 2026,
@@ -4729,141 +4869,10 @@
     "game_status": null,
     "player_url": "https://www.nfl.com/players/tariq-woolen/"
    }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "moro-ojomo",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "moro-ojomo",
-    "player": "Moro Ojomo",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/moro-ojomo/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "moro-ojomo",
-    "player": "Moro Ojomo",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/moro-ojomo/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "keyshawn-james-newby",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "PHI",
-    "player_id": "keyshawn-james-newby",
-    "player": "Keyshawn James-Newby",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/keyshawn-james-newby/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "jihaad-campbell",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "jihaad-campbell",
-    "player": "Jihaad Campbell",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jihaad-campbell/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "jihaad-campbell",
-    "player": "Jihaad Campbell",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jihaad-campbell/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "jalen-carter",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "jalen-carter",
-    "player": "Jalen Carter",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jalen-carter/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "jalen-carter",
-    "player": "Jalen Carter",
-    "position": "DT",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jalen-carter/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "PHI",
-   "player_id": "darius-cooper",
-   "kind": "updated",
-   "before": {
-    "team": "PHI",
-    "player_id": "darius-cooper",
-    "player": "Darius Cooper",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darius-cooper/"
-   },
-   "after": {
-    "team": "PHI",
-    "player_id": "darius-cooper",
-    "player": "Darius Cooper",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darius-cooper/"
-   }
   }
  ],
- "distinct_reports": 102,
- "checks": 780,
+ "distinct_reports": 103,
+ "checks": 781,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
