@@ -1,12 +1,12 @@
 {
  "schema_version": 2,
  "source_url": "https://www.nfl.com/injuries/",
- "generated_at": "2027-01-02T01:03:01+00:00",
- "last_attempt_at": "2027-01-02T01:03:01+00:00",
+ "generated_at": "2027-01-02T06:02:58+00:00",
+ "last_attempt_at": "2027-01-02T06:02:58+00:00",
  "last_attempt_ok": true,
  "last_error": null,
- "last_success_at": "2027-01-02T01:03:01+00:00",
- "report_first_seen_at": "2027-01-01T22:02:49+00:00",
+ "last_success_at": "2027-01-02T06:02:58+00:00",
+ "report_first_seen_at": "2027-01-02T06:02:58+00:00",
  "collection_status": "ok",
  "stale_after_hours": 6,
  "report_season": 2026,
@@ -87,9 +87,10 @@
   "2027-01-04"
  ],
  "status_counts": {
-  "No game status": 329,
-  "Out": 28,
-  "Questionable": 18
+  "Questionable": 79,
+  "No game status": 218,
+  "Out": 82,
+  "Doubtful": 5
  },
  "rows": [
   {
@@ -97,9 +98,9 @@
    "player_id": "andrew-wingard",
    "player": "Andrew Wingard",
    "position": "S",
-   "injury": null,
+   "injury": "Back, Elbow",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/andrew-wingard/"
   },
   {
@@ -127,9 +128,9 @@
    "player_id": "denzel-burke",
    "player": "Denzel Burke",
    "position": "CB",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/denzel-burke/"
   },
   {
@@ -147,9 +148,9 @@
    "player_id": "jedrick-wills",
    "player": "Jedrick Wills",
    "position": "T",
-   "injury": null,
+   "injury": "Foot",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/jedrick-wills/"
   },
   {
@@ -157,9 +158,9 @@
    "player_id": "josh-sweat",
    "player": "Josh Sweat",
    "position": "LB",
-   "injury": null,
+   "injury": "Foot, Shoulder",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/josh-sweat/"
   },
   {
@@ -177,9 +178,9 @@
    "player_id": "kedon-slovis",
    "player": "Kedon Slovis",
    "position": "QB",
-   "injury": null,
+   "injury": "Chest",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/kedon-slovis/"
   },
   {
@@ -228,7 +229,7 @@
    "player": "Cameron Thomas",
    "position": "DE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/cameron-thomas/"
   },
@@ -237,9 +238,9 @@
    "player_id": "corey-levin",
    "player": "Corey Levin",
    "position": "C",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/corey-levin/"
   },
   {
@@ -267,10 +268,20 @@
    "player_id": "gervon-dexter",
    "player": "Gervon Dexter Sr.",
    "position": "DT",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Knee",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/gervon-dexter/"
+  },
+  {
+   "team": "ATL",
+   "player_id": "jake-matthews",
+   "player": "Jake Matthews",
+   "position": "T",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/jake-matthews/"
   },
   {
    "team": "ATL",
@@ -298,7 +309,7 @@
    "player": "Kendal Daniels",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/kendal-daniels/"
   },
@@ -318,7 +329,7 @@
    "player": "Za'Darius Smith",
    "position": "DE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/za-darius-smith/"
   },
@@ -327,9 +338,9 @@
    "player_id": "zach-harrison",
    "player": "Zach Harrison",
    "position": "DE",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/zach-harrison/"
   },
   {
@@ -477,9 +488,9 @@
    "player_id": "d-j-moore",
    "player": "DJ Moore",
    "position": "WR",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/d-j-moore/"
   },
   {
@@ -487,9 +498,9 @@
    "player_id": "dalton-kincaid",
    "player": "Dalton Kincaid",
    "position": "TE",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Hip",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/dalton-kincaid/"
   },
   {
@@ -497,9 +508,9 @@
    "player_id": "dawson-knox",
    "player": "Dawson Knox",
    "position": "TE",
-   "injury": null,
+   "injury": "Ankle, Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/dawson-knox/"
   },
   {
@@ -507,10 +518,20 @@
    "player_id": "dewayne-carter",
    "player": "DeWayne Carter",
    "position": "DT",
+   "injury": "Calf",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
+   "player_url": "https://www.nfl.com/players/dewayne-carter/"
+  },
+  {
+   "team": "BUF",
+   "player_id": "ed-oliver",
+   "player": "Ed Oliver",
+   "position": "DE",
    "injury": null,
    "practice_status": "Did Not Participate In Practice",
    "game_status": null,
-   "player_url": "https://www.nfl.com/players/dewayne-carter/"
+   "player_url": "https://www.nfl.com/players/ed-oliver/"
   },
   {
    "team": "BUF",
@@ -518,7 +539,7 @@
    "player": "Greg Rousseau",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/gregory-rousseau/"
   },
@@ -527,9 +548,9 @@
    "player_id": "javon-solomon",
    "player": "Javon Solomon",
    "position": "LB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Groin",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/javon-solomon/"
   },
   {
@@ -537,9 +558,9 @@
    "player_id": "keleki-latu",
    "player": "Keleki Latu",
    "position": "TE",
-   "injury": null,
+   "injury": "Thumb",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/keleki-latu/"
   },
   {
@@ -547,9 +568,9 @@
    "player_id": "landon-jackson",
    "player": "Landon Jackson",
    "position": "DE",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Concussion",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/landon-jackson/"
   },
   {
@@ -568,7 +589,7 @@
    "player": "Terrel Bernard",
    "position": "LB",
    "injury": null,
-   "practice_status": "Full Participation in Practice",
+   "practice_status": "Did Not Participate In Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/terrel-bernard/"
   },
@@ -577,9 +598,9 @@
    "player_id": "zane-durant",
    "player": "Zane Durant",
    "position": "DE",
-   "injury": null,
+   "injury": "Neck",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/zane-durant/"
   },
   {
@@ -607,9 +628,9 @@
    "player_id": "damien-lewis",
    "player": "Damien Lewis",
    "position": "G",
-   "injury": null,
+   "injury": "Knee, Ankle",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/damien-lewis/"
   },
   {
@@ -617,9 +638,9 @@
    "player_id": "darren-waller",
    "player": "Darren Waller",
    "position": "TE",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/darren-waller/"
   },
   {
@@ -628,7 +649,7 @@
    "player": "Devin Lloyd",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/devin-lloyd/"
   },
@@ -638,7 +659,7 @@
    "player": "Jaelan Phillips",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jaelan-phillips/"
   },
@@ -647,9 +668,9 @@
    "player_id": "jaycee-horn",
    "player": "Jaycee Horn",
    "position": "CB",
-   "injury": null,
+   "injury": "Quadricep",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jaycee-horn/"
   },
   {
@@ -658,7 +679,7 @@
    "player": "Patrick Jones II",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/patrick-jones-ii/"
   },
@@ -667,9 +688,9 @@
    "player_id": "torricelli-simpkins-iii",
    "player": "Torricelli Simpkins III",
    "position": "G",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/torricelli-simpkins-iii/"
   },
   {
@@ -914,6 +935,16 @@
   },
   {
    "team": "CLE",
+   "player_id": "blake-whiteheart",
+   "player": "Blake Whiteheart",
+   "position": "TE",
+   "injury": "Illness",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
+   "player_url": "https://www.nfl.com/players/blake-whiteheart/"
+  },
+  {
+   "team": "CLE",
    "player_id": "denzel-boston",
    "player": "Denzel Boston",
    "position": "WR",
@@ -928,7 +959,7 @@
    "player": "Elgton Jenkins",
    "position": "C",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/elgton-jenkins/"
   },
@@ -938,7 +969,7 @@
    "player": "Emmanuel McNeil-Warren",
    "position": "S",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/emmanuel-mcneil-warren/"
   },
@@ -947,9 +978,9 @@
    "player_id": "grant-delpit",
    "player": "Grant Delpit",
    "position": "S",
-   "injury": null,
+   "injury": "Rib",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/grant-delpit/"
   },
   {
@@ -958,7 +989,7 @@
    "player": "Jared Verse",
    "position": "DE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jared-verse/"
   },
@@ -968,7 +999,7 @@
    "player": "Mason Graham",
    "position": "DT",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/mason-graham/"
   },
@@ -998,7 +1029,7 @@
    "player": "Myles Harden",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/myles-harden/"
   },
@@ -1027,9 +1058,9 @@
    "player_id": "tyson-campbell",
    "player": "Tyson Campbell",
    "position": "CB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/tyson-campbell/"
   },
   {
@@ -1038,7 +1069,7 @@
    "player": "Tytus Howard",
    "position": "T",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/tytus-howard-x1979/"
   },
@@ -1047,9 +1078,9 @@
    "player_id": "ameer-speed",
    "player": "Ameer Speed",
    "position": "CB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Knee",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/ameer-speed/"
   },
   {
@@ -1057,9 +1088,9 @@
    "player_id": "ceedee-lamb",
    "player": "CeeDee Lamb",
    "position": "WR",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/ceedee-lamb/"
   },
   {
@@ -1108,7 +1139,7 @@
    "player": "Malik Hooker",
    "position": "S",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/malik-hooker/"
   },
@@ -1127,9 +1158,9 @@
    "player_id": "otito-ogbonnia",
    "player": "Otito Ogbonnia",
    "position": "DE",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/otito-ogbonnia/"
   },
   {
@@ -1138,7 +1169,7 @@
    "player": "Quinnen Williams",
    "position": "DT",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/quinnen-williams/"
   },
@@ -1158,7 +1189,7 @@
    "player": "Tyler Goodson",
    "position": "RB",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/tyler-goodson/"
   },
@@ -1167,9 +1198,9 @@
    "player_id": "tyler-guyton",
    "player": "Tyler Guyton",
    "position": "T",
-   "injury": null,
+   "injury": "Shoulder, Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/tyler-guyton/"
   },
   {
@@ -1187,9 +1218,9 @@
    "player_id": "alex-singleton",
    "player": "Alex Singleton",
    "position": "LB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/alex-singleton/"
   },
   {
@@ -1197,9 +1228,9 @@
    "player_id": "frank-crum",
    "player": "Frank Crum",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/frank-crum/"
   },
   {
@@ -1207,9 +1238,9 @@
    "player_id": "jonathon-cooper",
    "player": "Jonathon Cooper",
    "position": "LB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jonathon-cooper/"
   },
   {
@@ -1227,9 +1258,9 @@
    "player_id": "nick-gargiulo",
    "player": "Nick Gargiulo",
    "position": "G",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/nick-gargiulo/"
   },
   {
@@ -1237,9 +1268,9 @@
    "player_id": "sai-vion-jones",
    "player": "Sai'vion Jones",
    "position": "DE",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/sai-vion-jones/"
   },
   {
@@ -1277,9 +1308,9 @@
    "player_id": "brian-branch",
    "player": "Brian Branch",
    "position": "S",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/brian-branch/"
   },
   {
@@ -1287,9 +1318,9 @@
    "player_id": "chris-hubbard",
    "player": "Chris Hubbard",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/chris-hubbard/"
   },
   {
@@ -1297,9 +1328,9 @@
    "player_id": "d-j-wonnum",
    "player": "DJ Wonnum",
    "position": "DE",
-   "injury": null,
+   "injury": "Back",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/d-j-wonnum/"
   },
   {
@@ -1327,9 +1358,9 @@
    "player_id": "giovanni-manu",
    "player": "Giovanni Manu",
    "position": "T",
-   "injury": null,
+   "injury": "Achilles",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/giovanni-manu/"
   },
   {
@@ -1347,9 +1378,9 @@
    "player_id": "jahmyr-gibbs",
    "player": "Jahmyr Gibbs",
    "position": "RB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jahmyr-gibbs/"
   },
   {
@@ -1367,9 +1398,9 @@
    "player_id": "kelvin-beachum",
    "player": "Kelvin Beachum",
    "position": "T",
-   "injury": null,
+   "injury": "Triceps",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/kelvin-beachum/"
   },
   {
@@ -1377,9 +1408,9 @@
    "player_id": "kerby-joseph",
    "player": "Kerby Joseph",
    "position": "S",
-   "injury": null,
+   "injury": "Not injury related - personal matter",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/kerby-joseph/"
   },
   {
@@ -1387,9 +1418,9 @@
    "player_id": "larry-borom",
    "player": "Larry Borom",
    "position": "T",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/larry-borom/"
   },
   {
@@ -1397,9 +1428,9 @@
    "player_id": "malcolm-rodriguez",
    "player": "Malcolm Rodriguez",
    "position": "LB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/malcolm-rodriguez/"
   },
   {
@@ -1407,9 +1438,9 @@
    "player_id": "sione-vaki",
    "player": "Sione Vaki",
    "position": "RB",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ribs",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/sione-vaki/"
   },
   {
@@ -1417,9 +1448,9 @@
    "player_id": "thomas-harper",
    "player": "Thomas Harper",
    "position": "S",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/thomas-harper/"
   },
   {
@@ -1461,6 +1492,16 @@
    "practice_status": "Limited Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/kevin-zeitler/"
+  },
+  {
+   "team": "GB",
+   "player_id": "sean-rhyan",
+   "player": "Sean Rhyan",
+   "position": "C",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/sean-rhyan/"
   },
   {
    "team": "HOU",
@@ -1958,7 +1999,7 @@
    "player": "Colby Parkinson",
    "position": "TE",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/colby-parkinson/"
   },
@@ -1967,9 +2008,9 @@
    "player_id": "davante-adams",
    "player": "Davante Adams",
    "position": "WR",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/davante-adams/"
   },
   {
@@ -1988,7 +2029,7 @@
    "player": "Emmanuel Forbes",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/emmanuel-forbes/"
   },
@@ -2007,9 +2048,9 @@
    "player_id": "myles-garrett",
    "player": "Myles Garrett",
    "position": "LB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/myles-garrett/"
   },
   {
@@ -2017,9 +2058,9 @@
    "player_id": "omar-speights",
    "player": "Omar Speights",
    "position": "LB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/omar-speights/"
   },
   {
@@ -2117,10 +2158,20 @@
    "player_id": "adam-butler",
    "player": "Adam Butler",
    "position": "DT",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Back",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/adam-butler/"
+  },
+  {
+   "team": "LV",
+   "player_id": "dont-e-thornton-jr",
+   "player": "Dont'e Thornton Jr.",
+   "position": "WR",
+   "injury": "Concussion",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Out",
+   "player_url": "https://www.nfl.com/players/dont-e-thornton-jr/"
   },
   {
    "team": "LV",
@@ -2128,7 +2179,7 @@
    "player": "Folorunso Fatukasi",
    "position": "DT",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/foley-fatukasi/"
   },
@@ -2137,9 +2188,9 @@
    "player_id": "ian-thomas",
    "player": "Ian Thomas",
    "position": "TE",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/ian-thomas/"
   },
   {
@@ -2147,9 +2198,9 @@
    "player_id": "jalen-nailor",
    "player": "Jalen Nailor",
    "position": "WR",
-   "injury": null,
-   "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "injury": "Not injury related - personal matter, Illness",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jalen-nailor/"
   },
   {
@@ -2157,9 +2208,9 @@
    "player_id": "jeremy-chinn",
    "player": "Jeremy Chinn",
    "position": "S",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Back",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jeremy-chinn/"
   },
   {
@@ -2167,9 +2218,9 @@
    "player_id": "maxx-crosby-x6606",
    "player": "Maxx Crosby",
    "position": "DE",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Shoulder",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/maxx-crosby-x6606/"
   },
   {
@@ -2177,9 +2228,9 @@
    "player_id": "mike-washington-jr",
    "player": "Mike Washington Jr.",
    "position": "RB",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/mike-washington-jr/"
   },
   {
@@ -2187,9 +2238,9 @@
    "player_id": "taron-johnson",
    "player": "Taron Johnson",
    "position": "CB",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/taron-johnson/"
   },
   {
@@ -2197,9 +2248,9 @@
    "player_id": "tim-keenan-iii",
    "player": "Tim Keenan III",
    "position": "DT",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/tim-keenan-iii/"
   },
   {
@@ -2247,9 +2298,9 @@
    "player_id": "jarrett-kingston",
    "player": "Jarrett Kingston",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/jarrett-kingston/"
   },
   {
@@ -2287,9 +2338,9 @@
    "player_id": "michael-taaffe",
    "player": "Michael Taaffe",
    "position": "S",
-   "injury": null,
+   "injury": "Elbow",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/michael-taaffe/"
   },
   {
@@ -2318,7 +2369,7 @@
    "player": "Blake Brandel",
    "position": "C",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/blake-brandel/"
   },
@@ -2327,9 +2378,9 @@
    "player_id": "bo-richter",
    "player": "Bo Richter",
    "position": "LB",
-   "injury": null,
+   "injury": "Foot",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/bo-richter/"
   },
   {
@@ -2347,9 +2398,9 @@
    "player_id": "christian-darrisaw",
    "player": "Christian Darrisaw",
    "position": "T",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/christian-darrisaw/"
   },
   {
@@ -2358,7 +2409,7 @@
    "player": "DeeJay Dallas",
    "position": "RB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/deejay-dallas/"
   },
@@ -2374,11 +2425,21 @@
   },
   {
    "team": "MIN",
+   "player_id": "harrison-smith",
+   "player": "Harrison Smith",
+   "position": "S",
+   "injury": null,
+   "practice_status": "Limited Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/harrison-smith/"
+  },
+  {
+   "team": "MIN",
    "player_id": "jalen-redmond",
    "player": "Jalen Redmond",
    "position": "DT",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jalen-redmond/"
   },
@@ -2394,12 +2455,22 @@
   },
   {
    "team": "MIN",
+   "player_id": "joe-huber",
+   "player": "Joe Huber",
+   "position": "G",
+   "injury": "Knee",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
+   "player_url": "https://www.nfl.com/players/joe-huber/"
+  },
+  {
+   "team": "MIN",
    "player_id": "josh-oliver",
    "player": "Josh Oliver",
    "position": "TE",
-   "injury": null,
+   "injury": "Biceps",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/josh-oliver/"
   },
   {
@@ -2407,9 +2478,9 @@
    "player_id": "kyle-van-noy",
    "player": "Kyle Van Noy",
    "position": "LB",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/kyle-van-noy/"
   },
   {
@@ -2417,9 +2488,9 @@
    "player_id": "ryan-van-demark",
    "player": "Ryan Van Demark",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/ryan-van-demark/"
   },
   {
@@ -2428,7 +2499,7 @@
    "player": "Tyrion Ingram-Dawkins",
    "position": "DT",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/tyrion-ingram-dawkins/"
   },
@@ -2437,9 +2508,9 @@
    "player_id": "zemaiah-vaughn",
    "player": "Zemaiah Vaughn",
    "position": "CB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/zemaiah-vaughn/"
   },
   {
@@ -2447,9 +2518,9 @@
    "player_id": "charles-woods",
    "player": "Charles Woods",
    "position": "CB",
-   "injury": null,
-   "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/charles-woods/"
   },
   {
@@ -2457,9 +2528,9 @@
    "player_id": "christian-elliss",
    "player": "Christian Elliss",
    "position": "LB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Concussion",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/christian-elliss/"
   },
   {
@@ -2467,9 +2538,9 @@
    "player_id": "cory-durden",
    "player": "Cory Durden",
    "position": "DT",
-   "injury": null,
+   "injury": "Illness",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/cory-durden/"
   },
   {
@@ -2477,9 +2548,9 @@
    "player_id": "darius-muasau",
    "player": "Darius Muasau",
    "position": "LB",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/darius-muasau/"
   },
   {
@@ -2487,9 +2558,9 @@
    "player_id": "drake-maye",
    "player": "Drake Maye",
    "position": "QB",
-   "injury": null,
+   "injury": "Fibula",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/drake-maye/"
   },
   {
@@ -2497,9 +2568,9 @@
    "player_id": "eric-gregory",
    "player": "Eric Gregory",
    "position": "DT",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/eric-gregory/"
   },
   {
@@ -2507,9 +2578,9 @@
    "player_id": "erick-hunter",
    "player": "Erick Hunter",
    "position": "LB",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/erick-hunter/"
   },
   {
@@ -2518,7 +2589,7 @@
    "player": "Kyle Williams",
    "position": "WR",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/kyle-williams-5/"
   },
@@ -2528,7 +2599,7 @@
    "player": "Morgan Moses",
    "position": "T",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/morgan-moses/"
   },
@@ -2537,9 +2608,9 @@
    "player_id": "namdi-obiazor",
    "player": "Namdi Obiazor",
    "position": "LB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/namdi-obiazor/"
   },
   {
@@ -2547,9 +2618,9 @@
    "player_id": "rhamondre-stevenson",
    "player": "Rhamondre Stevenson",
    "position": "RB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Knee",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/rhamondre-stevenson/"
   },
   {
@@ -2557,9 +2628,9 @@
    "player_id": "tommy-devito",
    "player": "Tommy DeVito",
    "position": "QB",
-   "injury": null,
+   "injury": "Chest",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/tommy-devito/"
   },
   {
@@ -2567,9 +2638,9 @@
    "player_id": "treveyon-henderson",
    "player": "TreVeyon Henderson",
    "position": "RB",
-   "injury": null,
+   "injury": "Illness",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/treveyon-henderson/"
   },
   {
@@ -2588,7 +2659,7 @@
    "player": "Anfernee Jennings",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/anfernee-jennings/"
   },
@@ -2597,9 +2668,9 @@
    "player_id": "audric-estime",
    "player": "Audric Estime",
    "position": "RB",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Illness",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/audric-estime/"
   },
   {
@@ -2608,7 +2679,7 @@
    "player": "Barion Brown",
    "position": "WR",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/barion-brown/"
   },
@@ -2618,7 +2689,7 @@
    "player": "David Edwards",
    "position": "G",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/david-edwards-x1290/"
   },
@@ -2668,7 +2739,7 @@
    "player": "Darnell Mooney",
    "position": "WR",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/darnell-mooney/"
   },
@@ -2677,9 +2748,9 @@
    "player_id": "dawuane-smoot",
    "player": "Dawuane Smoot",
    "position": "DE",
-   "injury": null,
+   "injury": "Hip",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/dawuane-smoot/"
   },
   {
@@ -2687,9 +2758,9 @@
    "player_id": "deonte-banks",
    "player": "Deonte Banks",
    "position": "CB",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/deonte-banks/"
   },
   {
@@ -2697,9 +2768,9 @@
    "player_id": "elijah-campbell",
    "player": "Elijah Campbell",
    "position": "S",
-   "injury": null,
+   "injury": "Calf",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/elijah-campbell/"
   },
   {
@@ -2707,9 +2778,9 @@
    "player_id": "francis-mauigoa",
    "player": "Francis Mauigoa",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/francis-mauigoa/"
   },
   {
@@ -2717,9 +2788,9 @@
    "player_id": "greg-newsome-ii",
    "player": "Greg Newsome II",
    "position": "CB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/greg-newsome-ii/"
   },
   {
@@ -2727,9 +2798,9 @@
    "player_id": "j-j-mccarthy",
    "player": "J.J. McCarthy",
    "position": "QB",
-   "injury": null,
+   "injury": "Thumb",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/j-j-mccarthy/"
   },
   {
@@ -2747,9 +2818,9 @@
    "player_id": "korie-black",
    "player": "Korie Black",
    "position": "CB",
-   "injury": null,
-   "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "injury": "Calf",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/korie-black/"
   },
   {
@@ -2758,7 +2829,7 @@
    "player": "Paulson Adebo",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/paulson-adebo/"
   },
@@ -2777,9 +2848,9 @@
    "player_id": "dylan-parham",
    "player": "Dylan Parham",
    "position": "G",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Knee",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/dylan-parham/"
   },
   {
@@ -2787,9 +2858,9 @@
    "player_id": "geno-smith",
    "player": "Geno Smith",
    "position": "QB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/geno-smith/"
   },
   {
@@ -2807,9 +2878,9 @@
    "player_id": "tyler-baron",
    "player": "Tyler Baron",
    "position": "DE",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/tyler-baron/"
   },
   {
@@ -2837,9 +2908,9 @@
    "player_id": "darius-cooper",
    "player": "Darius Cooper",
    "position": "WR",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/darius-cooper/"
   },
   {
@@ -2847,9 +2918,9 @@
    "player_id": "devonta-smith",
    "player": "DeVonta Smith",
    "position": "WR",
-   "injury": null,
+   "injury": "Calf",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/devonta-smith/"
   },
   {
@@ -2877,9 +2948,9 @@
    "player_id": "jalen-carter",
    "player": "Jalen Carter",
    "position": "DT",
-   "injury": null,
+   "injury": "Hand, Neck",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Doubtful",
    "player_url": "https://www.nfl.com/players/jalen-carter/"
   },
   {
@@ -2897,9 +2968,9 @@
    "player_id": "jonathan-jones",
    "player": "Jonathan Jones",
    "position": "CB",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jonathan-jones/"
   },
   {
@@ -2907,9 +2978,9 @@
    "player_id": "jordan-mailata",
    "player": "Jordan Mailata",
    "position": "T",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/jordan-mailata/"
   },
   {
@@ -2917,9 +2988,9 @@
    "player_id": "kenny-moore",
    "player": "Kenny Moore II",
    "position": "CB",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Foot",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/kenny-moore/"
   },
   {
@@ -2954,6 +3025,16 @@
   },
   {
    "team": "PHI",
+   "player_id": "markel-bell",
+   "player": "Markel Bell",
+   "position": "T",
+   "injury": null,
+   "practice_status": "Full Participation in Practice",
+   "game_status": null,
+   "player_url": "https://www.nfl.com/players/markel-bell/"
+  },
+  {
+   "team": "PHI",
    "player_id": "moro-ojomo",
    "player": "Moro Ojomo",
    "position": "DT",
@@ -2968,7 +3049,7 @@
    "player": "Nolan Smith",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/nolan-smith/"
   },
@@ -2977,9 +3058,9 @@
    "player_id": "quinyon-mitchell",
    "player": "Quinyon Mitchell",
    "position": "CB",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/quinyon-mitchell/"
   },
   {
@@ -3007,9 +3088,9 @@
    "player_id": "will-shipley",
    "player": "Will Shipley",
    "position": "RB",
-   "injury": null,
+   "injury": "Abdomen",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/will-shipley/"
   },
   {
@@ -3018,7 +3099,7 @@
    "player": "Cameron Heyward",
    "position": "DT",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/cameron-heyward/"
   },
@@ -3028,7 +3109,7 @@
    "player": "Chris Boswell",
    "position": "K",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/chris-boswell/"
   },
@@ -3058,7 +3139,7 @@
    "player": "Jalen Ramsey",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/jalen-ramsey/"
   },
@@ -3067,9 +3148,9 @@
    "player_id": "jamel-dean",
    "player": "Jamel Dean",
    "position": "CB",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Quadricep",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/jamel-dean/"
   },
   {
@@ -3077,9 +3158,9 @@
    "player_id": "mason-mccormick",
    "player": "Mason McCormick",
    "position": "G",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ankle",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/mason-mccormick/"
   },
   {
@@ -3087,9 +3168,9 @@
    "player_id": "mason-rudolph",
    "player": "Mason Rudolph",
    "position": "QB",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/mason-rudolph/"
   },
   {
@@ -3098,7 +3179,7 @@
    "player": "Nick Herbig",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/nick-herbig/"
   },
@@ -3108,7 +3189,7 @@
    "player": "Pat Freiermuth",
    "position": "TE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/pat-freiermuth/"
   },
@@ -3118,7 +3199,7 @@
    "player": "Patrick Queen",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/patrick-queen/"
   },
@@ -3128,7 +3209,7 @@
    "player": "Robert Tonyan",
    "position": "TE",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/robert-tonyan/"
   },
@@ -3138,7 +3219,7 @@
    "player": "T.J. Watt",
    "position": "LB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/t-j-watt/"
   },
@@ -3148,7 +3229,7 @@
    "player": "Abraham Lucas",
    "position": "T",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/abraham-lucas/"
   },
@@ -3167,9 +3248,9 @@
    "player_id": "demarcus-lawrence",
    "player": "DeMarcus Lawrence",
    "position": "LB",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/demarcus-lawrence/"
   },
   {
@@ -3197,9 +3278,9 @@
    "player_id": "george-holani",
    "player": "George Holani",
    "position": "RB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/george-holani/"
   },
   {
@@ -3207,10 +3288,20 @@
    "player_id": "irvin-charles",
    "player": "Irvin Charles",
    "position": "WR",
-   "injury": null,
-   "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "injury": "Ribs",
+   "practice_status": "Full Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/irvin-charles/"
+  },
+  {
+   "team": "SEA",
+   "player_id": "jalen-milroe",
+   "player": "Jalen Milroe",
+   "position": "QB",
+   "injury": "Oblique",
+   "practice_status": "Did Not Participate In Practice",
+   "game_status": "Questionable",
+   "player_url": "https://www.nfl.com/players/jalen-milroe/"
   },
   {
    "team": "SEA",
@@ -3227,9 +3318,9 @@
    "player_id": "joshua-jobe",
    "player": "Josh Jobe",
    "position": "CB",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/joshua-jobe/"
   },
   {
@@ -3237,9 +3328,9 @@
    "player_id": "julian-neal",
    "player": "Julian Neal",
    "position": "CB",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/julian-neal/"
   },
   {
@@ -3258,7 +3349,7 @@
    "player": "Quenton Nelson",
    "position": "G",
    "injury": null,
-   "practice_status": "Did Not Participate In Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/quenton-nelson/"
   },
@@ -3277,9 +3368,9 @@
    "player_id": "christian-mccaffrey",
    "player": "Christian McCaffrey",
    "position": "RB",
-   "injury": null,
+   "injury": "kidney",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/christian-mccaffrey/"
   },
   {
@@ -3287,9 +3378,9 @@
    "player_id": "de-zhaun-stribling",
    "player": "De'Zhaun Stribling",
    "position": "WR",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/de-zhaun-stribling/"
   },
   {
@@ -3297,9 +3388,9 @@
    "player_id": "deebo-samuel",
    "player": "Deebo Samuel Sr.",
    "position": "WR",
-   "injury": null,
+   "injury": "Shoulder",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/deebo-samuel/"
   },
   {
@@ -3318,7 +3409,7 @@
    "player": "Deommodore Lenoir",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/deommodore-lenoir/"
   },
@@ -3327,9 +3418,9 @@
    "player_id": "dominick-puni",
    "player": "Dominick Puni",
    "position": "G",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/dominick-puni/"
   },
   {
@@ -3337,9 +3428,9 @@
    "player_id": "dre-greenlaw-x9042",
    "player": "Dre Greenlaw",
    "position": "LB",
-   "injury": null,
+   "injury": "Neck, Not injury related - resting player",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/dre-greenlaw-x9042/"
   },
   {
@@ -3357,9 +3448,9 @@
    "player_id": "isaac-guerendo",
    "player": "Isaac Guerendo",
    "position": "RB",
-   "injury": null,
+   "injury": "Pectoral",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/isaac-guerendo/"
   },
   {
@@ -3377,9 +3468,9 @@
    "player_id": "ji-ayir-brown",
    "player": "Ji'Ayir Brown",
    "position": "S",
-   "injury": null,
-   "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "injury": "Groin",
+   "practice_status": "Limited Participation in Practice",
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/ji-ayir-brown/"
   },
   {
@@ -3397,9 +3488,9 @@
    "player_id": "mike-evans",
    "player": "Mike Evans",
    "position": "WR",
-   "injury": null,
+   "injury": "Achilles",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/mike-evans/"
   },
   {
@@ -3407,9 +3498,9 @@
    "player_id": "mykel-williams",
    "player": "Mykel Williams",
    "position": "DE",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/mykel-williams/"
   },
   {
@@ -3418,7 +3509,7 @@
    "player": "Nate Hobbs",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/nate-hobbs/"
   },
@@ -3438,7 +3529,7 @@
    "player": "Renardo Green",
    "position": "CB",
    "injury": null,
-   "practice_status": "Limited Participation in Practice",
+   "practice_status": "Full Participation in Practice",
    "game_status": null,
    "player_url": "https://www.nfl.com/players/renardo-green/"
   },
@@ -3467,9 +3558,9 @@
    "player_id": "upton-stout",
    "player": "Upton Stout",
    "position": "CB",
-   "injury": null,
+   "injury": "Shoulder, Achilles",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/upton-stout/"
   },
   {
@@ -3607,9 +3698,9 @@
    "player_id": "carnell-tate",
    "player": "Carnell Tate",
    "position": "WR",
-   "injury": null,
+   "injury": "Ankle",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/carnell-tate/"
   },
   {
@@ -3617,9 +3708,9 @@
    "player_id": "cordale-flott",
    "player": "Cordale Flott",
    "position": "CB",
-   "injury": null,
+   "injury": "Concussion",
    "practice_status": "Did Not Participate In Practice",
-   "game_status": null,
+   "game_status": "Out",
    "player_url": "https://www.nfl.com/players/cordale-flott/"
   },
   {
@@ -3627,9 +3718,9 @@
    "player_id": "james-williams-8",
    "player": "James Williams",
    "position": "LB",
-   "injury": null,
+   "injury": "Groin",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/james-williams-8/"
   },
   {
@@ -3647,9 +3738,9 @@
    "player_id": "kevin-winston-jr",
    "player": "Kevin Winston Jr.",
    "position": "S",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/kevin-winston-jr/"
   },
   {
@@ -3657,9 +3748,9 @@
    "player_id": "solomon-thomas",
    "player": "Solomon Thomas",
    "position": "DT",
-   "injury": null,
+   "injury": "Knee",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/solomon-thomas/"
   },
   {
@@ -3667,9 +3758,9 @@
    "player_id": "tommy-townsend",
    "player": "Tommy Townsend",
    "position": "P",
-   "injury": null,
+   "injury": "Knee, Achilles",
    "practice_status": "Limited Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/tommy-townsend/"
   },
   {
@@ -3687,9 +3778,9 @@
    "player_id": "truman-jones",
    "player": "Truman Jones",
    "position": "DE",
-   "injury": null,
+   "injury": "Hamstring",
    "practice_status": "Full Participation in Practice",
-   "game_status": null,
+   "game_status": "Questionable",
    "player_url": "https://www.nfl.com/players/truman-jones/"
   },
   {
@@ -3845,7 +3936,7 @@
  ],
  "recent_changes": [
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "TEN",
@@ -3857,7 +3948,7 @@
     "player": "Truman Jones",
     "position": "DE",
     "injury": null,
-    "practice_status": "Limited Participation in Practice",
+    "practice_status": "Full Participation in Practice",
     "game_status": null,
     "player_url": "https://www.nfl.com/players/truman-jones/"
    },
@@ -3866,42 +3957,42 @@
     "player_id": "truman-jones",
     "player": "Truman Jones",
     "position": "DE",
-    "injury": null,
+    "injury": "Hamstring",
     "practice_status": "Full Participation in Practice",
-    "game_status": null,
+    "game_status": "Questionable",
     "player_url": "https://www.nfl.com/players/truman-jones/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "TEN",
-   "player_id": "tony-pollard",
+   "player_id": "tommy-townsend",
    "kind": "updated",
    "before": {
     "team": "TEN",
-    "player_id": "tony-pollard",
-    "player": "Tony Pollard",
-    "position": "RB",
+    "player_id": "tommy-townsend",
+    "player": "Tommy Townsend",
+    "position": "P",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Limited Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/tony-pollard/"
+    "player_url": "https://www.nfl.com/players/tommy-townsend/"
    },
    "after": {
     "team": "TEN",
-    "player_id": "tony-pollard",
-    "player": "Tony Pollard",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/tony-pollard/"
+    "player_id": "tommy-townsend",
+    "player": "Tommy Townsend",
+    "position": "P",
+    "injury": "Knee, Achilles",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/tommy-townsend/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "TEN",
@@ -3913,7 +4004,7 @@
     "player": "Solomon Thomas",
     "position": "DT",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Full Participation in Practice",
     "game_status": null,
     "player_url": "https://www.nfl.com/players/solomon-thomas/"
    },
@@ -3922,14 +4013,14 @@
     "player_id": "solomon-thomas",
     "player": "Solomon Thomas",
     "position": "DT",
-    "injury": null,
+    "injury": "Knee",
     "practice_status": "Full Participation in Practice",
-    "game_status": null,
+    "game_status": "Questionable",
     "player_url": "https://www.nfl.com/players/solomon-thomas/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "TEN",
@@ -3941,7 +4032,7 @@
     "player": "Kevin Winston Jr.",
     "position": "S",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Full Participation in Practice",
     "game_status": null,
     "player_url": "https://www.nfl.com/players/kevin-winston-jr/"
    },
@@ -3950,650 +4041,518 @@
     "player_id": "kevin-winston-jr",
     "player": "Kevin Winston Jr.",
     "position": "S",
-    "injury": null,
+    "injury": "Hamstring",
     "practice_status": "Full Participation in Practice",
-    "game_status": null,
+    "game_status": "Questionable",
     "player_url": "https://www.nfl.com/players/kevin-winston-jr/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "TB",
-   "player_id": "jacob-parrish",
+   "team": "TEN",
+   "player_id": "james-williams-8",
    "kind": "updated",
    "before": {
-    "team": "TB",
-    "player_id": "jacob-parrish",
-    "player": "Jacob Parrish",
-    "position": "CB",
+    "team": "TEN",
+    "player_id": "james-williams-8",
+    "player": "James Williams",
+    "position": "LB",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/jacob-parrish/"
+    "player_url": "https://www.nfl.com/players/james-williams-8/"
    },
    "after": {
-    "team": "TB",
-    "player_id": "jacob-parrish",
-    "player": "Jacob Parrish",
-    "position": "CB",
-    "injury": "Concussion",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/jacob-parrish/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "TB",
-   "player_id": "graham-barton",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "graham-barton",
-    "player": "Graham Barton",
-    "position": "C",
-    "injury": "Concussion",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/graham-barton/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "TB",
-   "player_id": "elijah-simmons",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "elijah-simmons",
-    "player": "Elijah Simmons",
-    "position": "DT",
-    "injury": "Toe",
+    "team": "TEN",
+    "player_id": "james-williams-8",
+    "player": "James Williams",
+    "position": "LB",
+    "injury": "Groin",
     "practice_status": "Full Participation in Practice",
     "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/elijah-simmons/"
+    "player_url": "https://www.nfl.com/players/james-williams-8/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "TB",
-   "player_id": "cody-mauch",
+   "team": "TEN",
+   "player_id": "cordale-flott",
    "kind": "updated",
    "before": {
-    "team": "TB",
-    "player_id": "cody-mauch",
-    "player": "Cody Mauch",
-    "position": "G",
+    "team": "TEN",
+    "player_id": "cordale-flott",
+    "player": "Cordale Flott",
+    "position": "CB",
     "injury": null,
-    "practice_status": "Limited Participation in Practice",
+    "practice_status": "Did Not Participate In Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/cody-mauch/"
+    "player_url": "https://www.nfl.com/players/cordale-flott/"
    },
    "after": {
-    "team": "TB",
-    "player_id": "cody-mauch",
-    "player": "Cody Mauch",
-    "position": "G",
+    "team": "TEN",
+    "player_id": "cordale-flott",
+    "player": "Cordale Flott",
+    "position": "CB",
+    "injury": "Concussion",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/cordale-flott/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "TEN",
+   "player_id": "carnell-tate",
+   "kind": "updated",
+   "before": {
+    "team": "TEN",
+    "player_id": "carnell-tate",
+    "player": "Carnell Tate",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/carnell-tate/"
+   },
+   "after": {
+    "team": "TEN",
+    "player_id": "carnell-tate",
+    "player": "Carnell Tate",
+    "position": "WR",
     "injury": "Ankle",
     "practice_status": "Did Not Participate In Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/cody-mauch/"
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/carnell-tate/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "TB",
-   "player_id": "bucky-irving",
+   "team": "SF",
+   "player_id": "upton-stout",
    "kind": "updated",
    "before": {
-    "team": "TB",
-    "player_id": "bucky-irving",
-    "player": "Bucky Irving",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/bucky-irving/"
-   },
-   "after": {
-    "team": "TB",
-    "player_id": "bucky-irving",
-    "player": "Bucky Irving",
-    "position": "RB",
-    "injury": "Ankle, Not injury related - personal matter",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/bucky-irving/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "TB",
-   "player_id": "a-shawn-robinson",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "TB",
-    "player_id": "a-shawn-robinson",
-    "player": "A'Shawn Robinson",
-    "position": "DT",
-    "injury": "Knee",
-    "practice_status": "Limited Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/a-shawn-robinson/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "IND",
-   "player_id": "cam-taylor-britt",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "IND",
-    "player_id": "cam-taylor-britt",
-    "player": "Cam Taylor-Britt",
+    "team": "SF",
+    "player_id": "upton-stout",
+    "player": "Upton Stout",
     "position": "CB",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Limited Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/cam-taylor-britt/"
+    "player_url": "https://www.nfl.com/players/upton-stout/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "upton-stout",
+    "player": "Upton Stout",
+    "position": "CB",
+    "injury": "Shoulder, Achilles",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/upton-stout/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "CHI",
-   "player_id": "zavier-scott",
+   "team": "SF",
+   "player_id": "renardo-green",
    "kind": "updated",
    "before": {
-    "team": "CHI",
-    "player_id": "zavier-scott",
-    "player": "Zavier Scott",
+    "team": "SF",
+    "player_id": "renardo-green",
+    "player": "Renardo Green",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/renardo-green/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "renardo-green",
+    "player": "Renardo Green",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/renardo-green/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "nate-hobbs",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "nate-hobbs",
+    "player": "Nate Hobbs",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/nate-hobbs/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "nate-hobbs",
+    "player": "Nate Hobbs",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/nate-hobbs/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "mykel-williams",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "mykel-williams",
+    "player": "Mykel Williams",
+    "position": "DE",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mykel-williams/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "mykel-williams",
+    "player": "Mykel Williams",
+    "position": "DE",
+    "injury": "Concussion",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/mykel-williams/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "mike-evans",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "mike-evans",
+    "player": "Mike Evans",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mike-evans/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "mike-evans",
+    "player": "Mike Evans",
+    "position": "WR",
+    "injury": "Achilles",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/mike-evans/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "ji-ayir-brown",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "ji-ayir-brown",
+    "player": "Ji'Ayir Brown",
+    "position": "S",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/ji-ayir-brown/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "ji-ayir-brown",
+    "player": "Ji'Ayir Brown",
+    "position": "S",
+    "injury": "Groin",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/ji-ayir-brown/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "isaac-guerendo",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "isaac-guerendo",
+    "player": "Isaac Guerendo",
     "position": "RB",
     "injury": null,
     "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/zavier-scott/"
+    "player_url": "https://www.nfl.com/players/isaac-guerendo/"
    },
    "after": {
-    "team": "CHI",
-    "player_id": "zavier-scott",
-    "player": "Zavier Scott",
+    "team": "SF",
+    "player_id": "isaac-guerendo",
+    "player": "Isaac Guerendo",
     "position": "RB",
-    "injury": "Thumb",
+    "injury": "Pectoral",
     "practice_status": "Full Participation in Practice",
     "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/zavier-scott/"
+    "player_url": "https://www.nfl.com/players/isaac-guerendo/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "CHI",
-   "player_id": "sam-roush",
+   "team": "SF",
+   "player_id": "dre-greenlaw-x9042",
    "kind": "updated",
    "before": {
-    "team": "CHI",
-    "player_id": "sam-roush",
-    "player": "Sam Roush",
-    "position": "TE",
+    "team": "SF",
+    "player_id": "dre-greenlaw-x9042",
+    "player": "Dre Greenlaw",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/dre-greenlaw-x9042/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "dre-greenlaw-x9042",
+    "player": "Dre Greenlaw",
+    "position": "LB",
+    "injury": "Neck, Not injury related - resting player",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/dre-greenlaw-x9042/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "dominick-puni",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "dominick-puni",
+    "player": "Dominick Puni",
+    "position": "G",
     "injury": null,
     "practice_status": "Did Not Participate In Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/sam-roush/"
+    "player_url": "https://www.nfl.com/players/dominick-puni/"
    },
    "after": {
-    "team": "CHI",
-    "player_id": "sam-roush",
-    "player": "Sam Roush",
-    "position": "TE",
+    "team": "SF",
+    "player_id": "dominick-puni",
+    "player": "Dominick Puni",
+    "position": "G",
+    "injury": "Knee",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/dominick-puni/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "deommodore-lenoir",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "deommodore-lenoir",
+    "player": "Deommodore Lenoir",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/deommodore-lenoir/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "deommodore-lenoir",
+    "player": "Deommodore Lenoir",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/deommodore-lenoir/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "deebo-samuel",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "deebo-samuel",
+    "player": "Deebo Samuel Sr.",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/deebo-samuel/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "deebo-samuel",
+    "player": "Deebo Samuel Sr.",
+    "position": "WR",
+    "injury": "Shoulder",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/deebo-samuel/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "de-zhaun-stribling",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "de-zhaun-stribling",
+    "player": "De'Zhaun Stribling",
+    "position": "WR",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/de-zhaun-stribling/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "de-zhaun-stribling",
+    "player": "De'Zhaun Stribling",
+    "position": "WR",
+    "injury": "Ankle",
+    "practice_status": "Limited Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/de-zhaun-stribling/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "SF",
+   "player_id": "christian-mccaffrey",
+   "kind": "updated",
+   "before": {
+    "team": "SF",
+    "player_id": "christian-mccaffrey",
+    "player": "Christian McCaffrey",
+    "position": "RB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/christian-mccaffrey/"
+   },
+   "after": {
+    "team": "SF",
+    "player_id": "christian-mccaffrey",
+    "player": "Christian McCaffrey",
+    "position": "RB",
     "injury": "kidney",
     "practice_status": "Did Not Participate In Practice",
     "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/sam-roush/"
+    "player_url": "https://www.nfl.com/players/christian-mccaffrey/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "CHI",
-   "player_id": "kyler-gordon",
+   "team": "SEA",
+   "player_id": "quenton-nelson",
    "kind": "updated",
    "before": {
-    "team": "CHI",
-    "player_id": "kyler-gordon",
-    "player": "Kyler Gordon",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/kyler-gordon/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "kyler-gordon",
-    "player": "Kyler Gordon",
-    "position": "CB",
-    "injury": "Hamstring",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/kyler-gordon/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "kyle-monangai",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "kyle-monangai",
-    "player": "Kyle Monangai",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/kyle-monangai/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "kyle-monangai",
-    "player": "Kyle Monangai",
-    "position": "RB",
-    "injury": "Knee",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/kyle-monangai/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "jonah-jackson",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "jonah-jackson",
-    "player": "Jonah Jackson",
+    "team": "SEA",
+    "player_id": "quenton-nelson",
+    "player": "Quenton Nelson",
     "position": "G",
     "injury": null,
     "practice_status": "Did Not Participate In Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/jonah-jackson/"
+    "player_url": "https://www.nfl.com/players/quenton-nelson/"
    },
    "after": {
-    "team": "CHI",
-    "player_id": "jonah-jackson",
-    "player": "Jonah Jackson",
+    "team": "SEA",
+    "player_id": "quenton-nelson",
+    "player": "Quenton Nelson",
     "position": "G",
     "injury": null,
     "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/jonah-jackson/"
+    "player_url": "https://www.nfl.com/players/quenton-nelson/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "CHI",
-   "player_id": "garrett-bradbury",
+   "team": "SEA",
+   "player_id": "julian-neal",
    "kind": "updated",
    "before": {
-    "team": "CHI",
-    "player_id": "garrett-bradbury",
-    "player": "Garrett Bradbury",
-    "position": "C",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/garrett-bradbury/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "garrett-bradbury",
-    "player": "Garrett Bradbury",
-    "position": "C",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/garrett-bradbury/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "dillon-thieneman",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "dillon-thieneman",
-    "player": "Dillon Thieneman",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/dillon-thieneman/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "dillon-thieneman",
-    "player": "Dillon Thieneman",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/dillon-thieneman/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "darnell-wright",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "darnell-wright",
-    "player": "Darnell Wright",
-    "position": "T",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darnell-wright/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "darnell-wright",
-    "player": "Darnell Wright",
-    "position": "T",
-    "injury": "Back",
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/darnell-wright/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "coby-bryant",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "coby-bryant",
-    "player": "Coby Bryant",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/coby-bryant/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "coby-bryant",
-    "player": "Coby Bryant",
-    "position": "S",
-    "injury": "Knee",
-    "practice_status": "Full Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/coby-bryant/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "clark-phillips-iii",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "clark-phillips-iii",
-    "player": "Clark Phillips III",
-    "position": "CB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/clark-phillips-iii/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "clark-phillips-iii",
-    "player": "Clark Phillips III",
+    "team": "SEA",
+    "player_id": "julian-neal",
+    "player": "Julian Neal",
     "position": "CB",
     "injury": null,
     "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/clark-phillips-iii/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "cam-lewis",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "cam-lewis",
-    "player": "Cam Lewis",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cam-lewis/"
+    "player_url": "https://www.nfl.com/players/julian-neal/"
    },
    "after": {
-    "team": "CHI",
-    "player_id": "cam-lewis",
-    "player": "Cam Lewis",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cam-lewis/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CHI",
-   "player_id": "buddy-johnson",
-   "kind": "updated",
-   "before": {
-    "team": "CHI",
-    "player_id": "buddy-johnson",
-    "player": "Buddy Johnson",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/buddy-johnson/"
-   },
-   "after": {
-    "team": "CHI",
-    "player_id": "buddy-johnson",
-    "player": "Buddy Johnson",
-    "position": "LB",
+    "team": "SEA",
+    "player_id": "julian-neal",
+    "player": "Julian Neal",
+    "position": "CB",
     "injury": "Hamstring",
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Full Participation in Practice",
     "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/buddy-johnson/"
+    "player_url": "https://www.nfl.com/players/julian-neal/"
    }
   },
   {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "ARI",
-   "player_id": "wydett-williams-jr",
-   "kind": "updated",
-   "before": {
-    "team": "ARI",
-    "player_id": "wydett-williams-jr",
-    "player": "Wydett Williams Jr.",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/wydett-williams-jr/"
-   },
-   "after": {
-    "team": "ARI",
-    "player_id": "wydett-williams-jr",
-    "player": "Wydett Williams Jr.",
-    "position": "S",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/wydett-williams-jr/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "ARI",
-   "player_id": "trey-mcbride",
-   "kind": "updated",
-   "before": {
-    "team": "ARI",
-    "player_id": "trey-mcbride",
-    "player": "Trey McBride",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/trey-mcbride/"
-   },
-   "after": {
-    "team": "ARI",
-    "player_id": "trey-mcbride",
-    "player": "Trey McBride",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/trey-mcbride/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "ARI",
-   "player_id": "josh-sweat",
-   "kind": "updated",
-   "before": {
-    "team": "ARI",
-    "player_id": "josh-sweat",
-    "player": "Josh Sweat",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/josh-sweat/"
-   },
-   "after": {
-    "team": "ARI",
-    "player_id": "josh-sweat",
-    "player": "Josh Sweat",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/josh-sweat/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "ARI",
-   "player_id": "jedrick-wills",
-   "kind": "updated",
-   "before": {
-    "team": "ARI",
-    "player_id": "jedrick-wills",
-    "player": "Jedrick Wills",
-    "position": "T",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jedrick-wills/"
-   },
-   "after": {
-    "team": "ARI",
-    "player_id": "jedrick-wills",
-    "player": "Jedrick Wills",
-    "position": "T",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jedrick-wills/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T22:02:49+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "ARI",
-   "player_id": "cody-simon",
-   "kind": "updated",
-   "before": {
-    "team": "ARI",
-    "player_id": "cody-simon",
-    "player": "Cody Simon",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cody-simon/"
-   },
-   "after": {
-    "team": "ARI",
-    "player_id": "cody-simon",
-    "player": "Cody Simon",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/cody-simon/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T16:45:05+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "SEA",
@@ -4605,7 +4564,7 @@
     "player": "Josh Jobe",
     "position": "CB",
     "injury": null,
-    "practice_status": "Limited Participation in Practice",
+    "practice_status": "Did Not Participate In Practice",
     "game_status": null,
     "player_url": "https://www.nfl.com/players/joshua-jobe/"
    },
@@ -4614,42 +4573,33 @@
     "player_id": "joshua-jobe",
     "player": "Josh Jobe",
     "position": "CB",
-    "injury": null,
+    "injury": "Knee",
     "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
+    "game_status": "Out",
     "player_url": "https://www.nfl.com/players/joshua-jobe/"
    }
   },
   {
-   "observed_at": "2027-01-01T16:45:05+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "SEA",
-   "player_id": "jaxon-smith-njigba",
-   "kind": "updated",
-   "before": {
-    "team": "SEA",
-    "player_id": "jaxon-smith-njigba",
-    "player": "Jaxon Smith-Njigba",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jaxon-smith-njigba/"
-   },
+   "player_id": "jalen-milroe",
+   "kind": "appeared",
+   "before": null,
    "after": {
     "team": "SEA",
-    "player_id": "jaxon-smith-njigba",
-    "player": "Jaxon Smith-Njigba",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jaxon-smith-njigba/"
+    "player_id": "jalen-milroe",
+    "player": "Jalen Milroe",
+    "position": "QB",
+    "injury": "Oblique",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/jalen-milroe/"
    }
   },
   {
-   "observed_at": "2027-01-01T16:45:05+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "SEA",
@@ -4661,7 +4611,7 @@
     "player": "Irvin Charles",
     "position": "WR",
     "injury": null,
-    "practice_status": "Did Not Participate In Practice",
+    "practice_status": "Limited Participation in Practice",
     "game_status": null,
     "player_url": "https://www.nfl.com/players/irvin-charles/"
    },
@@ -4670,249 +4620,435 @@
     "player_id": "irvin-charles",
     "player": "Irvin Charles",
     "position": "WR",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
+    "injury": "Ribs",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Questionable",
     "player_url": "https://www.nfl.com/players/irvin-charles/"
    }
   },
   {
-   "observed_at": "2027-01-01T16:45:05+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "SEA",
-   "player_id": "emanuel-wilson",
+   "player_id": "george-holani",
    "kind": "updated",
    "before": {
     "team": "SEA",
-    "player_id": "emanuel-wilson",
-    "player": "Emanuel Wilson",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/emanuel-wilson/"
-   },
-   "after": {
-    "team": "SEA",
-    "player_id": "emanuel-wilson",
-    "player": "Emanuel Wilson",
+    "player_id": "george-holani",
+    "player": "George Holani",
     "position": "RB",
     "injury": null,
     "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/emanuel-wilson/"
+    "player_url": "https://www.nfl.com/players/george-holani/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "george-holani",
+    "player": "George Holani",
+    "position": "RB",
+    "injury": "Knee",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/george-holani/"
    }
   },
   {
-   "observed_at": "2027-01-01T16:45:05+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
    "team": "SEA",
-   "player_id": "derick-hall",
+   "player_id": "demarcus-lawrence",
    "kind": "updated",
    "before": {
     "team": "SEA",
-    "player_id": "derick-hall",
-    "player": "Derick Hall",
+    "player_id": "demarcus-lawrence",
+    "player": "DeMarcus Lawrence",
     "position": "LB",
     "injury": null,
-    "practice_status": "Limited Participation in Practice",
+    "practice_status": "Did Not Participate In Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/derick-hall/"
+    "player_url": "https://www.nfl.com/players/demarcus-lawrence/"
    },
    "after": {
     "team": "SEA",
-    "player_id": "derick-hall",
-    "player": "Derick Hall",
+    "player_id": "demarcus-lawrence",
+    "player": "DeMarcus Lawrence",
     "position": "LB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/derick-hall/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T01:03:01+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CAR",
-   "player_id": "jaelan-phillips",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "CAR",
-    "player_id": "jaelan-phillips",
-    "player": "Jaelan Phillips",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/jaelan-phillips/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T01:03:01+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CAR",
-   "player_id": "devin-lloyd",
-   "kind": "appeared",
-   "before": null,
-   "after": {
-    "team": "CAR",
-    "player_id": "devin-lloyd",
-    "player": "Devin Lloyd",
-    "position": "LB",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/devin-lloyd/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T01:03:01+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CAR",
-   "player_id": "darren-waller",
-   "kind": "updated",
-   "before": {
-    "team": "CAR",
-    "player_id": "darren-waller",
-    "player": "Darren Waller",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Limited Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darren-waller/"
-   },
-   "after": {
-    "team": "CAR",
-    "player_id": "darren-waller",
-    "player": "Darren Waller",
-    "position": "TE",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/darren-waller/"
-   }
-  },
-  {
-   "observed_at": "2027-01-01T01:03:01+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "CAR",
-   "player_id": "chuba-hubbard",
-   "kind": "updated",
-   "before": {
-    "team": "CAR",
-    "player_id": "chuba-hubbard",
-    "player": "Chuba Hubbard",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/chuba-hubbard/"
-   },
-   "after": {
-    "team": "CAR",
-    "player_id": "chuba-hubbard",
-    "player": "Chuba Hubbard",
-    "position": "RB",
-    "injury": null,
-    "practice_status": "Full Participation in Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/chuba-hubbard/"
-   }
-  },
-  {
-   "observed_at": "2026-12-31T23:40:36+00:00",
-   "season": 2026,
-   "week": 17,
-   "team": "WAS",
-   "player_id": "treylon-burks",
-   "kind": "updated",
-   "before": {
-    "team": "WAS",
-    "player_id": "treylon-burks",
-    "player": "Treylon Burks",
-    "position": "WR",
-    "injury": null,
-    "practice_status": "Did Not Participate In Practice",
-    "game_status": null,
-    "player_url": "https://www.nfl.com/players/treylon-burks/"
-   },
-   "after": {
-    "team": "WAS",
-    "player_id": "treylon-burks",
-    "player": "Treylon Burks",
-    "position": "WR",
-    "injury": "Quadricep",
+    "injury": "Shoulder",
     "practice_status": "Did Not Participate In Practice",
     "game_status": "Out",
-    "player_url": "https://www.nfl.com/players/treylon-burks/"
+    "player_url": "https://www.nfl.com/players/demarcus-lawrence/"
    }
   },
   {
-   "observed_at": "2026-12-31T23:40:36+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "WAS",
-   "player_id": "tim-settle",
+   "team": "SEA",
+   "player_id": "abraham-lucas",
    "kind": "updated",
    "before": {
-    "team": "WAS",
-    "player_id": "tim-settle",
-    "player": "Tim Settle",
+    "team": "SEA",
+    "player_id": "abraham-lucas",
+    "player": "Abraham Lucas",
+    "position": "T",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/abraham-lucas/"
+   },
+   "after": {
+    "team": "SEA",
+    "player_id": "abraham-lucas",
+    "player": "Abraham Lucas",
+    "position": "T",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/abraham-lucas/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "t-j-watt",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "t-j-watt",
+    "player": "T.J. Watt",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/t-j-watt/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "t-j-watt",
+    "player": "T.J. Watt",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/t-j-watt/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "robert-tonyan",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "robert-tonyan",
+    "player": "Robert Tonyan",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/robert-tonyan/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "robert-tonyan",
+    "player": "Robert Tonyan",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/robert-tonyan/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "patrick-queen",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "patrick-queen",
+    "player": "Patrick Queen",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/patrick-queen/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "patrick-queen",
+    "player": "Patrick Queen",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/patrick-queen/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "pat-freiermuth",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "pat-freiermuth",
+    "player": "Pat Freiermuth",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/pat-freiermuth/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "pat-freiermuth",
+    "player": "Pat Freiermuth",
+    "position": "TE",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/pat-freiermuth/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "nick-herbig",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "nick-herbig",
+    "player": "Nick Herbig",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/nick-herbig/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "nick-herbig",
+    "player": "Nick Herbig",
+    "position": "LB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/nick-herbig/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "mason-rudolph",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "mason-rudolph",
+    "player": "Mason Rudolph",
+    "position": "QB",
+    "injury": null,
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mason-rudolph/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "mason-rudolph",
+    "player": "Mason Rudolph",
+    "position": "QB",
+    "injury": "Hamstring",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/mason-rudolph/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "mason-mccormick",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "mason-mccormick",
+    "player": "Mason McCormick",
+    "position": "G",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/mason-mccormick/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "mason-mccormick",
+    "player": "Mason McCormick",
+    "position": "G",
+    "injury": "Ankle",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/mason-mccormick/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "jamel-dean",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "jamel-dean",
+    "player": "Jamel Dean",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jamel-dean/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "jamel-dean",
+    "player": "Jamel Dean",
+    "position": "CB",
+    "injury": "Quadricep",
+    "practice_status": "Full Participation in Practice",
+    "game_status": "Questionable",
+    "player_url": "https://www.nfl.com/players/jamel-dean/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "jalen-ramsey",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "jalen-ramsey",
+    "player": "Jalen Ramsey",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jalen-ramsey/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "jalen-ramsey",
+    "player": "Jalen Ramsey",
+    "position": "CB",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/jalen-ramsey/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "chris-boswell",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "chris-boswell",
+    "player": "Chris Boswell",
+    "position": "K",
+    "injury": null,
+    "practice_status": "Limited Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/chris-boswell/"
+   },
+   "after": {
+    "team": "PIT",
+    "player_id": "chris-boswell",
+    "player": "Chris Boswell",
+    "position": "K",
+    "injury": null,
+    "practice_status": "Full Participation in Practice",
+    "game_status": null,
+    "player_url": "https://www.nfl.com/players/chris-boswell/"
+   }
+  },
+  {
+   "observed_at": "2027-01-02T06:02:58+00:00",
+   "season": 2026,
+   "week": 17,
+   "team": "PIT",
+   "player_id": "cameron-heyward",
+   "kind": "updated",
+   "before": {
+    "team": "PIT",
+    "player_id": "cameron-heyward",
+    "player": "Cameron Heyward",
     "position": "DT",
     "injury": null,
     "practice_status": "Limited Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/tim-settle/"
+    "player_url": "https://www.nfl.com/players/cameron-heyward/"
    },
    "after": {
-    "team": "WAS",
-    "player_id": "tim-settle",
-    "player": "Tim Settle",
+    "team": "PIT",
+    "player_id": "cameron-heyward",
+    "player": "Cameron Heyward",
     "position": "DT",
     "injury": null,
     "practice_status": "Full Participation in Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/tim-settle/"
+    "player_url": "https://www.nfl.com/players/cameron-heyward/"
    }
   },
   {
-   "observed_at": "2026-12-31T23:40:36+00:00",
+   "observed_at": "2027-01-02T06:02:58+00:00",
    "season": 2026,
    "week": 17,
-   "team": "WAS",
-   "player_id": "stefon-diggs",
+   "team": "PHI",
+   "player_id": "will-shipley",
    "kind": "updated",
    "before": {
-    "team": "WAS",
-    "player_id": "stefon-diggs",
-    "player": "Stefon Diggs",
-    "position": "WR",
+    "team": "PHI",
+    "player_id": "will-shipley",
+    "player": "Will Shipley",
+    "position": "RB",
     "injury": null,
     "practice_status": "Did Not Participate In Practice",
     "game_status": null,
-    "player_url": "https://www.nfl.com/players/stefon-diggs/"
+    "player_url": "https://www.nfl.com/players/will-shipley/"
    },
    "after": {
-    "team": "WAS",
-    "player_id": "stefon-diggs",
-    "player": "Stefon Diggs",
-    "position": "WR",
-    "injury": "Illness",
-    "practice_status": "Limited Participation in Practice",
-    "game_status": "Questionable",
-    "player_url": "https://www.nfl.com/players/stefon-diggs/"
+    "team": "PHI",
+    "player_id": "will-shipley",
+    "player": "Will Shipley",
+    "position": "RB",
+    "injury": "Abdomen",
+    "practice_status": "Did Not Participate In Practice",
+    "game_status": "Out",
+    "player_url": "https://www.nfl.com/players/will-shipley/"
    }
   }
  ],
- "distinct_reports": 104,
- "checks": 785,
+ "distinct_reports": 105,
+ "checks": 786,
  "failed_checks": 0,
  "warnings": [],
  "projection_effect": "none",
